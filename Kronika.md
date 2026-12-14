@@ -907,8 +907,8 @@ Daty publikacji odróżniamy od dat opisanych wydarzeń. Przy jednostkach oznacz
 66. [Uchwały nr 19 i 20 Wojewódzkiej Rady Narodowej w Koszalinie z 30 IX 1959 r.](https://archive.org/details/jbc.bj.uj.edu.pl.0011_NDIGCZAS038477_106109977) · PL  
    Dziennik Urzędowy WRN 1959, nr 10 z 16 XII, poz. 52 i 53, § 3: z gromady Bińcze wieś Biernatka do gromady Wyczechy. W życie z dniem 31 XII 1959 r. — Sprawdzono na obrazie strony przy Kronice Bińcza · XII 2026
 
-67. [Uchwała nr XIII/39/71 Wojewódzkiej Rady Narodowej w Koszalinie](https://archive.org/details/jbc.bj.uj.edu.pl.0010_NDIGCZAS038527_106118410) · PL  
-   29 IX 1971. Dziennik Urzędowy WRN 1971, nr 9, poz. 81: zniesienie gromad Sierpowo i Wyczechy, utworzenie gromady Czarne, Gockowo, Gockówko i Zalesie do gromady Rzeczenica. — Odczytano XII 2026 · ustęp o gromadzie Wyczechy: tekst rozpoznany maszynowo · inny ustęp tej uchwały oglądano na obrazie przy Kronice Bińcza
+67. [Uchwały nr XIII/38/71 i XIII/39/71 Wojewódzkiej Rady Narodowej w Koszalinie](https://archive.org/details/jbc.bj.uj.edu.pl.0010_NDIGCZAS038527_106118410) · PL  
+   29 IX 1971. Dziennik Urzędowy WRN 1971, nr 9. Poz. 82, § 2 pkt 5: z gromad Sierpowo i Wyczechy tworzy się gromadę Czarne. Poz. 81: Gockowo, Gockówko i Zalesie z gromady Wyczechy do gromady Rzeczenica. — Poz. 82 sprawdzono na obrazie strony przy Kronice Raciniewa · numery uchwał i poz. 81 odczytano z tekstu rozpoznanego maszynowo · XII 2026
 
 68. [Uchwała nr XXIII/77/72 Wojewódzkiej Rady Narodowej w Koszalinie](https://archive.org/details/jbc.bj.uj.edu.pl.0014_NDIGCZAS038527_106118430) · PL  
    9 XII 1972. Dziennik Urzędowy WRN 1972, nr 13, poz. 76, § 3: gmina Czarne z dziewięciu sołectw, wśród nich Wyczechy. Łoży jako osobnego sołectwa brak. — Obraz strony sprawdzony w XII 2026 przez drugą osobę z zespołu
