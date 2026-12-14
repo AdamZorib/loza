@@ -1,4 +1,4 @@
-# Bińcze. Historia wsi od średniowiecza do 2026 roku
+# Łoża. Historia wsi od średniowiecza do 2026 roku
 
 Kronika lokalna wsi w gminie Czarne. Kopia tekstu strony, utworzona skryptem `narzedzia/eksport.py` z pliku `index.html`.
 
