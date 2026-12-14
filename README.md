@@ -1,6 +1,6 @@
 # Kronika Łoży
 
-Strona w języku polskim o Łoży, gm. Czarne, pow. człuchowski. Obejmuje sześć rozdziałów, mapę schematyczną, kalendarium, indeks osób, streszczenie niemieckie, 29 materiałów w czytelni i bibliografię. Działa bez instalowania pakietów. Do czytania lokalnego otwórz plik `index.html` w przeglądarce. Połączenie z internetem jest potrzebne tylko do otwierania zewnętrznych źródeł.
+Strona w języku polskim o Łoży, gm. Czarne, pow. człuchowski. Obejmuje sześć rozdziałów, mapę schematyczną, kalendarium, indeks osób, streszczenie niemieckie, 36 materiałów w czytelni, wykaz tropów do sprawdzenia i bibliografię z 77 pozycji. Przy każdej pozycji zaznaczono, jak źródło odczytano. Działa bez instalowania pakietów. Do czytania lokalnego otwórz plik `index.html` w przeglądarce. Połączenie z internetem jest potrzebne tylko do otwierania zewnętrznych źródeł.
 
 ## Publikacja na GitHub Pages
 
@@ -22,6 +22,6 @@ Strona w języku polskim o Łoży, gm. Czarne, pow. człuchowski. Obejmuje sześ
 - Ilustracja z aleją klonową jest współczesną wizją wykonaną z użyciem AI. Mapa jest schematem. Pod każdym skanem umieszczono odesłanie do publikacji źródłowej. Zachowaj te podpisy przy dalszej redakcji.
 - Pliki krojów Cormorant Garamond, Lora i DM Sans są dostarczane z odpowiednimi licencjami OFL w katalogu `assets`.
 
-Wersja z grudnia 2026 r.
+Wydanie drugie, grudzień 2026 r. Numery źródeł 1–77 są stałe. Nowe pozycje dopisuj na końcu. `Kronika.md` i `Zrodla.csv` odtwarza polecenie `python3 narzedzia/eksport.py`.
 
 Plik index.html umieszczony poza archiwum ZIP zawiera osadzone skany, kroje pisma i kod. Działa samodzielnie. W archiwum ZIP te elementy są rozdzielone do dalszej edycji.
