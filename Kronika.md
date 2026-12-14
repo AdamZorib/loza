@@ -1,0 +1,693 @@
+# Łoża. Historia wsi od średniowiecza do 2026 roku
+
+Kronika lokalna wsi w gminie Czarne. Wydanie z grudnia 2026 r.
+
+## 1360–1699 · Wieś o dwóch nazwach
+
+Pierwszy kłopot z odnalezieniem Łoży pojawia się już w pierwszym dokumencie. Nad tekstem przywileju wydawca umieścił słowo *Loosen*. Kilka wierszy niżej, tam gdzie mowa o nadawanej ziemi, czytamy *Bircholcze*. Skąd wiadomo, że chodzi o tę samą wieś? [1](https://kpbc.umk.pl/dlibra/publication/4307/edition/10318) [2](https://rcin.org.pl/ijp/dlibra/publication/15432/edition/2844)
+
+### Dopisek nad dokumentem
+
+Odpowiedź zachowała się w dopisku do przekazu z 1397 roku. Zestawiono w nim obie nazwy, a spomiędzy nich można odczytać krótkie *adir*, czyli „albo”. W opracowaniu Instytutu Języka Polskiego PAN ten ślad otwiera hasło o Łoży pod Czarnem. Z Loosen łączył też nadanie historyk języka Friedrich Lorentz. [2](https://rcin.org.pl/ijp/dlibra/publication/15432/edition/2844) [3](https://dlibra.bibliotekaelblaska.pl/Content/49831/PDF/Heft66.pdf#page=56)
+
+Sam przywilej wystawiono w Człuchowie **22 kwietnia 1360 roku**. Wielki mistrz krzyżacki Winrich von Kniprode przekazał Tylikemu i jego prawowitym spadkobiercom 44 włóki na prawie chełmińskim. Granice gruntów pokazali wcześniej bracia zakonni. Dokument nie mówi, kiedy przybyli tu pierwsi mieszkańcy. [1](https://kpbc.umk.pl/dlibra/publication/4307/edition/10318)
+
+![Dwie nazwy na jednej stronie](assets/akt86.webp)
+
+Początek dokumentu nr 73 w wydaniu Paula Panskego. Nad tekstem Loosen, w treści Bircholcze. Zapis XLIIII oznacza 44. [1](https://kpbc.umk.pl/dlibra/publication/4307/edition/10318)
+
+### Owies na świętego Marcina
+
+O ziemi dowiadujemy się czegoś więcej niż tylko tego, ile jej było. Wystawca wprost przyznał, że rola jest słaba. Tym uzasadnił ulgę. Każdego roku w dzień św. Marcina należało oddać jako płużne po jednym szeflu owsa z każdej **zasiedlonej** włóki. To jedno słowo zmienia rachunek. Bez wiadomości o tym, ile włók już obsadzono, nie da się ustalić, ile ziarna trafiało do zakonu. [1](https://kpbc.umk.pl/dlibra/publication/4307/edition/10318)
+
+Do tego dochodziły funt wosku i denar koloński na znak uznania zwierzchności. Zamiast denara kolońskiego można było dać pięć pruskich. Odbiorcy nadania mieli też stawiać się na wezwanie do służby i do pracy przy wznoszeniu, naprawie lub rozbiórce zamków. W gronie świadków znalazł się człuchowski komtur Heynrich von Tabach. [1](https://kpbc.umk.pl/dlibra/publication/4307/edition/10318)
+
+![Co należało oddać zakonowi](assets/akt87.webp)
+
+Dalszy ciąg przywileju na s. 87. Uzasadnienie ulgi, termin płatności, wosk i monety. Obie ilustracje pochodzą z edycji drukowanej w 1921 roku. [1](https://kpbc.umk.pl/dlibra/publication/4307/edition/10318)
+
+> **Brzozy czy wierzby?**  
+> Pierwszą nazwę badacze wiążą z niemieckimi wyrazami oznaczającymi brzozę i drewno. W wypadku późniejszych form *Losin* i *Losen* rozważają dwie możliwości. Jedna prowadzi do polskiej łozy, czyli wierzby, druga do niemieckiej nazwy osobowej *Lohse* lub *Loosen*. Sama dzisiejsza pisownia nie rozstrzyga tej kwestii. [2](https://rcin.org.pl/ijp/dlibra/publication/15432/edition/2844)
+
+### Dziedzic jako świadek
+
+W czasach Rzeczypospolitej Łoża była wsią szlachecką w województwie pomorskim, na terenie starostwa człuchowskiego. Jednego z właścicieli spotykamy przy okazji wydarzenia w odległym o kilkanaście kilometrów Człuchowie. W 1569 roku starosta Stanisław Latalski powołał tam na pastora Johannesa Elarda. Na dokumencie jako świadek wystąpił dziedzic Łoży, Mathäus de Sylva. [4](https://dlibra.bibliotekaelblaska.pl/Content/49813/PDF/Heft48.pdf#page=78) [6](https://poewangelicku.pl/przewodnik/dziedzictwo/de/loza-cmentarz.html)
+
+Historyk Hermann Freytag obok łacińskiego *de Sylva* wpisał niemieckie *vom Walde*. Przypuszczał, że świadek był ewangelikiem. W polskim herbarzu pod rokiem 1570 spotykamy z kolei Macieja a Walde. Obok siebie pojawiają się nazwy trzech miejscowości, które dziś należą do gminy Czarne. To Łoża, Raciniewo i Wyczechy. [4](https://dlibra.bibliotekaelblaska.pl/Content/49813/PDF/Heft48.pdf#page=78) [5](https://bc.radom.pl/Content/44457/53-2764.pdf#page=137)
+
+![Mathäus de Sylva, dziedzic Loosen](assets/walde.webp)
+
+Freytag opisuje powołanie duchownego w Człuchowie i wymienia jednego ze świadków dokumentu. [4](https://dlibra.bibliotekaelblaska.pl/Content/49813/PDF/Heft48.pdf#page=78)
+
+![Łoża, Raciniewo i Wyczechy w herbarzu](assets/herbarz.webp)
+
+W haśle o Luzińskich von Walde warto porównać pisownię Loisen, Rautenberg i Gilgenfeld z nazwami z późniejszych map. [5](https://bc.radom.pl/Content/44457/53-2764.pdf#page=137)
+
+### Dwóch pastorów i dziewiętnaście kościołów
+
+W słupskim wykazie ordynacji Łoża dwukrotnie występuje razem z Krzemieniewem. 13 lutego 1586 roku do służby w obu kościołach ordynowano Jakoba Tulichiusa z Koszalina, a 3 kwietnia 1589 roku Johanna Bornego. Daty pozwalają odtworzyć obsadę duszpasterską. Nie wiemy, gdzie mieszkali ani jak często pokonywali drogę między wsiami. [4](https://dlibra.bibliotekaelblaska.pl/Content/49813/PDF/Heft48.pdf#page=78)
+
+![Duchowni dla Krzemieniewa i Łoży](assets/pastorzy.webp)
+
+Dwa wpisy z końca XVI wieku w omówieniu słupskich ordynacji. Krzemieniewo występuje pod nazwą Krummensee. [4](https://dlibra.bibliotekaelblaska.pl/Content/49813/PDF/Heft48.pdf#page=78)
+
+Zaledwie pokolenie później ślad miejscowej świątyni prowadzi do źródeł katolickich. W 1617 roku arcybiskup Gembicki uwzględnił ją wśród dziewiętnastu kościołów nowego dekanatu w Czarnem. Nie zachowała się w tych wzmiankach odpowiedź na pytanie, czy obie wspólnoty korzystały kolejno z tego samego budynku. [6](https://poewangelicku.pl/przewodnik/dziedzictwo/de/loza-cmentarz.html)
+
+## 1700–1804 · Pod czyim dachem mieszkał dziedzic?
+
+Franz von Manteuffel miał dwa majątki, w Łoży i Wyczechach. Kiedy w latach siedemdziesiątych XVIII wieku pruski urzędnik zapisywał, gdzie mieszka siedemdziesięcioletni właściciel, wskazał dom córki w Człuchowie. [9](https://digital.martin-opitz-bibliothek.de/detailseite/id/3321/page/33)
+
+### Ślady sprzed rozbioru
+
+W zapisach z 1648 i 1682 roku wieś figuruje jako *Łoza*. Z pierwszych dziesięcioleci XVIII wieku mamy znacznie mniej wiadomości. W regionalnym opisie majątku zachowała się także niedatowana informacja o części wsi należącej do Wojciecha Lipińskiego. Nie znamy stąd granic jego udziału ani pełnej kolejności właścicieli. [2](https://rcin.org.pl/ijp/dlibra/publication/15432/edition/2844) [11](https://dipp.info.pl/baza-dipp/pomorskie/powiat-czluchowski/gmina-czarne/palac-loza)
+
+O tym, jak mieszkańcy kilku wsi utrzymywali miejscowy kościół, opowiada późniejszy polski słownik. Proboszcz miał w Łoży dwie włóki ziemi. Osobno dwie morgi przeznaczono na samą świątynię. Do świadczeń dokładały się Raciniewo i Wyczechy. Według autora hasła mieszkańcy Wyczech przestali je wnosić, gdy wystawili u siebie zbór. Autor nie podał daty tej zmiany. [7](https://dir.icm.edu.pl/pl/Slownik_geograficzny/Tom_V/762)
+
+### Dwa zapisy Christiana Donnera
+
+Po pierwszym rozbiorze w 1772 roku Łoża znalazła się pod władzą pruską. Urzędnikom potrzebne były wiadomości o gruntach i ludziach, od których można było pobierać podatki. Dla dzisiejszego czytelnika jedną z najcenniejszych pozostałości tej pracy jest indeks katastru z lat 1772–1773. [6](https://poewangelicku.pl/przewodnik/dziedzictwo/de/loza-cmentarz.html) [8](https://www.odessa3.org/collections/land/wprussia/)
+
+W indeksie znaleźliśmy 42 wiersze, w których obok siebie występują *Loosen*, *Hammerstein* i *Schlochau*. W pierwszej serii, oznaczonej numerem filmu 6039, znajdujemy Christiana Donnera na stronie 120. W drugiej, na filmie 6041, wraca on na stronie 35. To samo dzieje się z Christianem Bleckiem oraz z dwoma mężczyznami o nazwisku Balso, Lohrentzem i Michelem. [8](https://www.odessa3.org/collections/land/wprussia/)
+
+Pisownia części nazwisk zmienia się przy drugim odczycie. George Neumann traci ostatnią literę i zostaje Neumanem. Jeszcze większą różnicę widać między zapisami *Frantz Mantenfel* i *Frantz von Manteufel*. Przy poszukiwaniach genealogicznych pominięcie jednej pisowni ukryłoby część wyników. [8](https://www.odessa3.org/collections/land/wprussia/)
+
+> **Ile osób kryją 42 wiersze?**  
+> Na każdy z dwóch filmów przypada po 21 wpisów. Wspólny numer 18113044 i pozycja 10 pomagają je porównać. W indeksie nazwisk zachowaliśmy osobno warianty pisowni. Liczby mówią o wystąpieniach w indeksie. Ustalenie liczby gospodarzy wymaga wglądu w rękopisy. [8](https://www.odessa3.org/collections/land/wprussia/)
+
+### Córka bez imienia i czterej synowie
+
+Opracowany przez Maxa Bära wykaz wasali z lat 1774–1776 podaje wiek ojca i czterech synów. Najstarszy, czterdziestoletni Karl, był emerytowanym kapitanem i dzierżawcą pod Gdańskiem. Trzydziestoletniego Franza odnajdziemy również w następnej pozycji wykazu jako właściciela Olszanowa. [9](https://digital.martin-opitz-bibliothek.de/detailseite/id/3321/page/33)
+
+August miał 29 lat i służył we Frankfurcie, a najmłodszy Ludwig, 24-letni porucznik, w Głogowie. O córce dowiadujemy się tylko tyle, że gościła u siebie ojca. Urzędnik odnotował imiona, wiek i zajęcia jej braci, ale jej imienia w tej rubryce zabrakło. [9](https://digital.martin-opitz-bibliothek.de/detailseite/id/3321/page/33)
+
+![Rodzina Manteufflów w dwóch pozycjach wykazu](assets/wasale.webp)
+
+Pod numerem 555 Franz starszy i synowie. Pod numerem 556 znów Franz, tym razem trzydziestoletni. Elsenau to Olszanowo. [9](https://digital.martin-opitz-bibliothek.de/detailseite/id/3321/page/33)
+
+### Dziewiętnaście palenisk
+
+W 1789 roku Johann Friedrich Goldbeck poświęcił Łoży jeden zwarty wiersz swojej topografii. Określił ją jako wieś szlachecką z folwarkiem. W rubryce *Feuerstellen* policzył dziewiętnaście palenisk. Taka jednostka pozwalała opisać wielkość osady bez wyliczania wszystkich domowników. Właściciela oznaczono jedynie stopniem kapitana i nazwiskiem von Manteuffel. [10](https://archive.org/details/10000859bsb/page/n272/mode/1up)
+
+![Jak odnaleźć właściwe Loosen w 1789 roku](assets/goldbeck.webp)
+
+Punkty orientacyjne to Conitz, czyli Chojnice, oraz Hammerstein, dzisiejsze Czarne. W trzeciej kolumnie liczba palenisk. [10](https://archive.org/details/10000859bsb/page/n272/mode/1up)
+
+Przy informacji o kościele widnieje tu *Elsenau*. Późniejsze polskie opracowania określają świątynię św. Franciszka jako filię Czarnego. Bez księgi wizytacji z tego samego okresu trudno ustalić, czy Goldbeck opisał przejściową zależność, czy też pomylił parafie. [10](https://archive.org/details/10000859bsb/page/n272/mode/1up) [7](https://dir.icm.edu.pl/pl/Slownik_geograficzny/Tom_V/762) [6](https://poewangelicku.pl/przewodnik/dziedzictwo/de/loza-cmentarz.html)
+
+W polskim katalogu dworów podwójne nazwisko Manteuffel-Kiełpiński nosi pułkownik Piotr Ewald. Według autorów katalogu miał Łożę i Olszanowo, a odziedziczył je po nim Franciszek Kiełpiński. Samo podobieństwo imion nie wystarcza do utożsamienia Franciszka z którymś z dwóch Franzów z pruskiego wykazu. [11](https://dipp.info.pl/baza-dipp/pomorskie/powiat-czluchowski/gmina-czarne/palac-loza) [9](https://digital.martin-opitz-bibliothek.de/detailseite/id/3321/page/33)
+
+W 1804 roku Kiełpińscy sprzedali majątek Pawłowi Przytarskiemu z Raciniewa. Transakcja znów łączy te same dwie wsie, które figurowały obok siebie w herbarzu ponad dwa stulecia wcześniej. [11](https://dipp.info.pl/baza-dipp/pomorskie/powiat-czluchowski/gmina-czarne/palac-loza) [5](https://bc.radom.pl/Content/44457/53-2764.pdf#page=137)
+
+## 1805–1873 · Co trzecią niedzielę z Czarnego
+
+W wieży wisiał dzwon, w kościele był też mały dzwonek. W ołtarzu stała rzeźbiona postać Ukrzyżowanego. Po bokach znajdowały się obrazy Matki Boskiej Bolesnej i świętego Jana. Tyle szczegółów dawnego wnętrza można odtworzyć z opisu przywołanego przez Łukasza Sikorrę. [6](https://poewangelicku.pl/przewodnik/dziedzictwo/de/loza-cmentarz.html)
+
+### Święty Franciszek przy dawnym trakcie
+
+Łoża leżała przy trakcie prowadzącym z Debrzna w stronę Czarnego, w lesistej okolicy. Od 1818 roku należała do nowo utworzonego powiatu człuchowskiego. W źródłach niemieckich odtąd łatwiej ją odszukać, dopisując do Loosen nazwę powiatu *Kreis Schlochau*. [7](https://dir.icm.edu.pl/pl/Slownik_geograficzny/Tom_V/762) [12](https://www.his-data.de/objekt/1/2/8/5/schlochau%2Ckrs%2Crahmen.htm)
+
+Kościół św. Franciszka miał ściany o drewnianym szkielecie z wypełnieniem między belkami. Taką konstrukcję autorzy polskiego słownika nazywali pruskim murem. Budynek kryły deski. Do 1830 roku proboszcz z Czarnego przyjeżdżał zwykle co trzecią niedzielę odprawić nabożeństwo. Później stan budowli stał się na tyle zły, że zaprzestano tych wizyt. [7](https://dir.icm.edu.pl/pl/Slownik_geograficzny/Tom_V/762) [6](https://poewangelicku.pl/przewodnik/dziedzictwo/de/loza-cmentarz.html)
+
+### Kto miał naprawić ścianę?
+
+W 1837 roku runęła jedna strona kościoła. Wkrótce rozebrano resztę. Autor hasła w *Słowniku geograficznym* obarczył odpowiedzialnością patrona o nazwisku Rieck, któremu zarzucał upór w sprawie remontu. Tekst opublikowano blisko pół wieku po katastrofie. Nie znamy z niego stanowiska drugiej strony. [7](https://dir.icm.edu.pl/pl/Slownik_geograficzny/Tom_V/762)
+
+![Łoza bez kropki nad „z”](assets/slownik.webp)
+
+Fragment hasła z 1884 roku. Obok opowieści o kościele znalazły się wielkość gruntów i nazwisko właścicielki dóbr. [7](https://dir.icm.edu.pl/pl/Slownik_geograficzny/Tom_V/762)
+
+W archiwum w Pile zachowały się opisy trzech teczek, dzięki którym można wrócić do tej sprawy. Pierwsza obejmuje prace przy kościele w latach 1821–1839. Czasowy zakres akt zaczyna się więc dziewięć lat przed ustaniem regularnych nabożeństw i kończy dwa lata po zawaleniu ściany. [13](https://www.szukajwarchiwach.gov.pl/seria?_Seria_cur=4&_Seria_delta=200&_Seria_id_serii=486237&_Seria_nameofjsp=jednostki&_Seria_resetCur=false&p_p_id=Seria&p_p_lifecycle=0&p_p_mode=view&p_p_state=normal)
+
+Dwie następne teczki dotyczą rachunków z lat 1846–1848 i dzierżawy gruntów plebańskich z lat 1869–1882. To wyjaśnia, dlaczego w archiwalnym spisie jeszcze długo po rozbiórce pojawia się kościół w Loosen. Nadal trzeba było rozliczać związany z nim majątek. [13](https://www.szukajwarchiwach.gov.pl/seria?_Seria_cur=4&_Seria_delta=200&_Seria_id_serii=486237&_Seria_nameofjsp=jednostki&_Seria_resetCur=false&p_p_id=Seria&p_p_lifecycle=0&p_p_mode=view&p_p_state=normal) [7](https://dir.icm.edu.pl/pl/Slownik_geograficzny/Tom_V/762)
+
+### Trzysta dwadzieścia osób pod trzydziestoma dachami
+
+W podręczniku statystycznym wydanym w 1868 roku gmina i dobra zajmują jeden wiersz. Z 75 budynków trzydzieści było mieszkalnych. Spośród 320 mieszkańców 317 zapisano jako ewangelików, troje jako katolików. Ewangelicy należeli do parafii w Olszanowie, katolicy do parafii w Czarnem. [14](https://upload.wikimedia.org/wikipedia/commons/f/f8/Topographisch-statistisches_Handbuch_f%C3%BCr_den_Regierungsbezirk_Marienwerder._Nach_amtlichen_Quellen_im_Auftrage_der_K%C3%B6niglichen_Regierung_%28IA_bub_gb_cQMrAQAAMAAJ%29.pdf#page=222)
+
+![Wiersz 186 czytany przez dwie strony](assets/podrecznik.webp)
+
+U góry wieś i majątek, okręg policyjny i parafie. Na dole ziemia, budynki, ludność i wyznanie. W oryginale obie części stoją obok siebie. [14](https://upload.wikimedia.org/wikipedia/commons/f/f8/Topographisch-statistisches_Handbuch_f%C3%BCr_den_Regierungsbezirk_Marienwerder._Nach_amtlichen_Quellen_im_Auftrage_der_K%C3%B6niglichen_Regierung_%28IA_bub_gb_cQMrAQAAMAAJ%29.pdf#page=222)
+
+Przy powierzchni pojawiają się dwie liczby. Na wieś przypadały nieco ponad 934 morgi, na dobra prawie 2869. Granicę pomiędzy nimi urzędnicy mieli jeszcze nieraz przesuwać. Polski słownik wymienia przy majątku wraz z folwarkiem Grünhof Charlotę Rieck. Powtarza też liczby mieszkańców i budynków znane z podręcznika. Nie należy traktować ich jako niezależnego pomiaru z 1884 roku. [14](https://upload.wikimedia.org/wikipedia/commons/f/f8/Topographisch-statistisches_Handbuch_f%C3%BCr_den_Regierungsbezirk_Marienwerder._Nach_amtlichen_Quellen_im_Auftrage_der_K%C3%B6niglichen_Regierung_%28IA_bub_gb_cQMrAQAAMAAJ%29.pdf#page=222) [7](https://dir.icm.edu.pl/pl/Slownik_geograficzny/Tom_V/762) [15](https://www.territorial.de/pommern/schlocha/loosen.htm)
+
+## 1874–1899 · Gdzie zapisywano narodziny, śluby i zgony?
+
+Na pierwszej karcie księgi zgonów z 1876 roku ktoś starannie wpisał nazwę miejscowości. Pod nadrukowanym numerem aktu czytamy *Geglenfelde*. Jak księga rozpoczynająca się w Wyczechach trafiła do spisu metryk Łoży? [16](https://metryki.genealodzy.pl/id5347)
+
+### Urząd po sąsiedzku
+
+18 czerwca 1874 roku z czterech gmin wiejskich i ośmiu obszarów dworskich utworzono *Amtsbezirk Loosen*. Do okręgu należały między innymi Łoża, Olszanowo, Raciniewo, Wyczechy i dobra Bińcze. Początkowo sprawami okręgu zajmował się naczelnik w Wyczechach. [15](https://www.territorial.de/pommern/schlocha/loosen.htm)
+
+Równolegle w źródłach pojawia się *Standesamt Loosen*. To urząd stanu cywilnego. Pod jego nazwą przechowuje się księgi obejmujące rodziny z kilku miejscowości. Miejsca sporządzenia aktu, zamieszkania zgłaszającego i samego zdarzenia mogą się różnić. Dlatego w odpisie rodzinnym warto zanotować każde z nich. [17](https://westpreussen.de/pages/forschungshilfen/standesamtsregister/quellen.php?ID=354) [16](https://metryki.genealodzy.pl/id5347) [34](https://agoff.de/?p=94682)
+
+![Geglenfelde w księdze urzędu Loosen](assets/metryka.webp)
+
+Początek aktu nr 1 w księdze zgonów z 1876 roku. Pełny dokument można odnaleźć w Skanotece w jednostce 1876c, plik 001.jpg. [16](https://metryki.genealodzy.pl/id5347)
+
+Kto stał za urzędowym podpisem? Jesienią 1884 roku zmarłego właściciela majątku Riecka z Wyczech na stanowisku drugiego zastępcy urzędnika stanu cywilnego zastąpił Schmidt, przełożony obszaru dworskiego w Łoży. Informację ogłoszono w niemieckim dzienniku urzędowym. [18](https://pbc.gda.pl/Content/76306/Nr_48.pdf#page=2)
+
+![Schmidt przejmuje obowiązki po Riecku](assets/usc.webp)
+
+Obwieszczenie z 21 listopada 1884 roku odróżnia miejsce zamieszkania poprzednika od miejscowości, w której urzędował jego następca. [18](https://pbc.gda.pl/Content/76306/Nr_48.pdf#page=2)
+
+### Dwadzieścia cztery domy we wsi, osiem w dobrach
+
+W spisie z 1 grudnia 1885 roku trzeba najpierw odszukać numer 52, a potem przewrócić cztery strony do numeru 117. W pierwszym miejscu zapisano wieś z 220 mieszkańcami w 24 domach, w drugim obszar dworski ze 123 osobami w ośmiu domach. Łącznie daje to 343 osoby. [19](https://pbc.gda.pl/dlibra/publication/11472/edition/7504)
+
+Jeden z ośmiu domów w dobrach znajdował się w folwarku Grünhof. Mieszkało w nim dwanaście osób. Gdyby dodać je do 123 jeszcze raz, w rachunku pojawiłaby się cała dodatkowa grupa mieszkańców. Tę samą pułapkę zastawią na czytelnika późniejsze leksykony. [19](https://pbc.gda.pl/dlibra/publication/11472/edition/7504) [32](https://www.meyersgaz.org/place/20095045)
+
+### Kto stanie przed drugą klasą?
+
+2 czerwca 1886 roku władze rejencji kwidzyńskiej ogłosiły nabór do szkoły w Łoży. Od 1 lipca miała się zwolnić druga posada nauczycielska. Zainteresowani nauczyciele wyznania ewangelickiego mieli dołączyć świadectwa i przesłać je zarządowi miejscowego majątku. [20](https://pbc.gda.pl/Content/75749/Nr_022.pdf#page=8)
+
+![Ogłoszenie dla nauczycieli z czerwca 1886 roku](assets/posada.webp)
+
+Zwraca uwagę adres, pod który należało wysłać zgłoszenie. Zgłoszenia przyjmował zarząd majątku. [20](https://pbc.gda.pl/Content/75749/Nr_022.pdf#page=8)
+
+Rok później w wykazie Bernharda Pompeckiego szkoła ma **dwie klasy, dwa etaty i 182 uczniów**. Przy pierwszym stanowisku widnieje nazwisko Wilhelma Kramma. Urodzony 17 lutego 1844 roku nauczyciel kształcił się w seminarium w Malborku. Rocznik podaje przy nim datę 1866. Przy drugim stanowisku wydrukowano jedno słowo, *vacat*. [21](https://dlibra.bibliotekaelblaska.pl/Content/10211/PDF/34856_300.pdf#page=133)
+
+![Wilhelm Kramm i wolna posada](assets/kramm.webp)
+
+Numer 32 w wykazie szkół. Hauptlehrer oznacza głównego nauczyciela. Dalej, przy drugim stanowisku, brakuje nazwiska. [21](https://dlibra.bibliotekaelblaska.pl/Content/10211/PDF/34856_300.pdf#page=133)
+
+Patronem szkoły był właściciel dóbr Rieck, a szkolnym inspektorem na miejscu pastor Diekmann z Olszanowa. Nabór z 1886 roku i zapis z 1887 roku pokazują kłopot z obsadą drugiego stanowiska w dwóch różnych chwilach. Ktoś mógł w międzyczasie przyjąć tę pracę i odejść. Nie wiemy również, z których wsi przychodziły wszystkie dzieci. [21](https://dlibra.bibliotekaelblaska.pl/Content/10211/PDF/34856_300.pdf#page=133) [20](https://pbc.gda.pl/Content/75749/Nr_022.pdf#page=8)
+
+> **Dwa pytania do archiwum**  
+> Ile zarabiał nauczyciel i kto uczył po Krammie? W Pile pod numerem 5629 skatalogowano dokumenty uposażenia z lat 1868–1907. Sąsiednia jednostka 5628 obejmuje sprawy nauczania i personelu z lat 1901–1942. Pełne sygnatury podano w bibliografii. [22](https://www.szukajwarchiwach.gov.pl/seria?_Seria_cur=27&_Seria_delta=100&_Seria_id_serii=486204&_Seria_nameofjsp=jednostki&_Seria_resetCur=false&p_p_id=Seria&p_p_lifecycle=0&p_p_mode=view&p_p_state=normal)
+
+### Nazwisko robotnika w gazecie
+
+W spisach majątków giną z oczu ludzie, którzy zarabiali na życie pracą najemną. Jednym z nich był Louis Sommer. W październiku 1892 roku jego nazwisko trafiło do gdańskiego dodatku ogłoszeniowego. Prokurator z Chojnic zwrócił się z prośbą o wiadomość, gdzie przebywa robotnik z Loosen w powiecie człuchowskim. Nie podano przyczyny ani roli Sommera w sprawie. [23](https://pbc.gda.pl/Content/73369/Nr_041.pdf#page=1)
+
+![Krótka wiadomość o Louisie Sommerze](assets/sommer.webp)
+
+Pozycja 4414 z 8 października 1892 roku. Kilka wierszy wystarcza do ustalenia imienia, nazwiska, zawodu i związku z miejscowością. [23](https://pbc.gda.pl/Content/73369/Nr_041.pdf#page=1)
+
+Jesienią 1899 roku nastąpiła kolejna zmiana w urzędzie stanu cywilnego. Dotychczasowy zastępca Grunewald wyprowadził się. Na jego miejsce powołano Schrödera z Łoży, zastępcę przełożonego obszaru dworskiego. Także tym razem praca dla majątku łączyła się z obowiązkami wobec rodzin w całej okolicy. [24](https://pbc.gda.pl/Content/74004/Nr_044.pdf#page=1)
+
+![Schröder zastępuje Grunewalda](assets/zastepca.webp)
+
+Obwieszczenie z 18 października 1899 roku. Zestawienie fragmentów dwóch kolumn urzędowego druku. [24](https://pbc.gda.pl/Content/74004/Nr_044.pdf#page=1)
+
+## 1900–1944 · Krochmalnia, młyn i telefon 134
+
+Jak dotrzeć do człowieka, który na początku XX wieku prowadził majątek w Łoży? W styczniu 1900 roku można było przeczytać o nim w gazecie z Torunia. W 1942 roku książka telefoniczna podawała przy jego nazwisku numer 134. [25](https://kpbc.umk.pl/Content/163280/PDF/KM_01427_1900_015.pdf#page=2) [41](https://archive.org/details/rtb-1-aach-berlichingen/RTB_4_Karbow-Quittainen/page/n585/mode/1up)
+
+### Miejsce w sejmiku po sąsiedzie z Bińcza
+
+Kiedy baron von der Goltz z Bińcza wyprowadził się z powiatu, zwolniło się jego miejsce w sejmiku. Z grupy większych właścicieli ziemskich wybrano asesora dr. Gausego z Łoży. Korespondent *Thorner Presse* dodawał, że Gause zabiegał też o stanowisko landrata, czyli starosty. W sprawie tej drugiej funkcji dziennikarz znał dopiero kandydaturę. [25](https://kpbc.umk.pl/Content/163280/PDF/KM_01427_1900_015.pdf#page=2)
+
+![Korespondencja z Człuchowa, styczeń 1900 roku](assets/gause.webp)
+
+Niemiecki tytuł notatki zapowiada starania o urząd landrata. Pierwsze zdanie donosi o obsadzeniu innego miejsca, w sejmiku powiatowym. [25](https://kpbc.umk.pl/Content/163280/PDF/KM_01427_1900_015.pdf#page=2)
+
+Jeszcze w tym samym roku Gause pojawił się w prasie przy okazji dyskusji o cenie zboża. Na zjeździe rolników w Człuchowie mówiono o wspólnych magazynach. W odpowiedzi na pytanie gospodarza z Łoży von Hertzberg objaśnił, jak działa spółdzielnia w Szczecinku. Przy odbiorze ziarna wypłacała rolnikowi zadatek, a rozliczała się z nim pod koniec roku obrachunkowego. [26](https://archive.org/details/kpbc.umk.pl.KM_02475_1900_278_260969/page/n1/mode/1up)
+
+![Kiedy rolnik otrzymywał zapłatę?](assets/zboze.webp)
+
+Relacja z listopada 1900 roku. Wzmianka dotyczy zasad stosowanych w Szczecinku. Nie wynika z niej, że podobny magazyn powstał w Łoży. [26](https://archive.org/details/kpbc.umk.pl.KM_02475_1900_278_260969/page/n1/mode/1up)
+
+### Na co przeznaczano 866 hektarów
+
+W księdze adresowej majątków z 1903 roku nazwisko Gause stoi na prawej stronie rozkładówki. Po lewej zapisano, nad czym sprawował pieczę. Z 866 hektarów aż 475 stanowiła ziemia orna z ogrodami, 349 zajmował las, 14 łąki, a 11 pastwiska. Pozostałe 17 hektarów przypisano do wspólnej rubryki z nieużytkami, podwórzami i drogami. [27](https://archive.org/details/WestPrussia-AddressBooks)
+
+W oborach i stajniach spisano 23 konie, 83 sztuki bydła, w tym 47 krów, a także 80 świń. Największe stado liczyło **557 owiec**. Na końcu wiersza pojawia się słowo *Stärkefabrik*. W majątku działała krochmalnia. [27](https://archive.org/details/WestPrussia-AddressBooks)
+
+![Majątek Gausego w księdze z 1903 roku](assets/majatek.webp)
+
+U góry powierzchnia, zwierzęta i krochmalnia. U dołu właściciel, poczta, parafie i administracja. Warto zwrócić uwagę na podział kolumny bydła. [27](https://archive.org/details/WestPrussia-AddressBooks)
+
+Z dawnego zespołu dworskiego autorzy katalogu zabytków regionu opisują park krajobrazowy i oficynę z końca XIX wieku. Jej elewację wykonano z cegły licowej i ozdobiono ceramiką. Na liście członków niemieckiego towarzystwa dendrologicznego z 1908 roku pojawia się dr Gause z Loosen w Prusach Zachodnich. To ślad zainteresowania drzewami. Nie wystarcza do przypisania mu projektu parku. [11](https://dipp.info.pl/baza-dipp/pomorskie/powiat-czluchowski/gmina-czarne/palac-loza) [29](https://www.zobodat.at/pdf/Mitt-Deutschen-dendrol-Ges_17_0234-0279.pdf#page=20)
+
+### We wsi ubywało ludzi, w majątku przybywało
+
+1 grudnia 1905 roku na terenie gminy wiejskiej spisano 192 osoby, a w dobrach 148. Spośród mieszkańców pierwszej części 166 było ewangelikami, 19 katolikami, siedmioro wyznawało judaizm. W drugiej zapisano 124 ewangelików i 24 katolików. W obu wierszach figuruje ten sam urząd stanu cywilnego. [28](https://kpbc.umk.pl/dlibra/publication/20642/edition/31688)
+
+![Dwie części spisu z 1905 roku](assets/rok1905.webp)
+
+Zestawienie czterech stron. W obu częściach pierwszy wiersz dotyczy gminy wiejskiej, drugi obszaru dworskiego. Szczegóły wyznaniowe ciągną się na drugiej stronie tabeli. [28](https://kpbc.umk.pl/dlibra/publication/20642/edition/31688)
+
+Pięć lat później wieś miała 147 mieszkańców, a dobra 161. Zmiana w każdej części przebiegała w przeciwnym kierunku. W pierwszej ubyło 45 osób, w drugiej przybyło 13. W sumie na obu terenach mieszkało 308 osób, o 32 mniej niż w 1905 roku. Z samych liczb nie da się ustalić, kto się przeprowadził. [28](https://kpbc.umk.pl/dlibra/publication/20642/edition/31688) [30](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3)
+
+![Dwa wiersze Loosen z grudnia 1910 roku](assets/obie.webp)
+
+Gmina wiejska pod numerem 53, obszar dworski pod numerem 121. Liczba mieszkańców ogółem to kolumna dziewiąta. [30](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3)
+
+Te same liczby, 147 i 161, wracają w leksykonie Meyersa. Tam przy majątku znajdziemy też folwark Grünhof z trzynastoma osobami. Autorzy odnotowali krochmalnię, młyn i połączenie ze światem przez odległą o cztery kilometry stację kolejową w Domisławiu. [32](https://www.meyersgaz.org/place/20095045)
+
+![Skróty z leksykonu Meyersa](assets/meyers.webp)
+
+D. oznacza Dorf, wieś, a Rg. to Rittergut, dobra rycerskie. Dalej wymieniono Domslaff i Grünhof. Wyróżnienie pochodzi z serwisu udostępniającego skan. [32](https://www.meyersgaz.org/place/20095045)
+
+### Powiat i sprawy po pożarach
+
+16 grudnia 1911 roku sejmik w Człuchowie ponownie wybrał dr. von Gausego do wydziału powiatowego. Razem z nim mandat odnowił Klatte z Kaldau. W wykazie naczelników okręgu Łoża nazwisko Gausego figuruje przy dwóch kolejnych sześcioletnich kadencjach, od kwietnia 1913 i od kwietnia 1919 roku. [31](https://kpbc.umk.pl/Content/166460/PDF/KM_01427_1911_II_298.pdf#page=6) [15](https://www.territorial.de/pommern/schlocha/loosen.htm)
+
+![Wybory w powiecie człuchowskim](assets/kreistag.webp)
+
+Wiadomość z grudnia 1911 roku dotyczy wydziału powiatowego, po niemiecku Kreisausschuss. [31](https://kpbc.umk.pl/Content/166460/PDF/KM_01427_1911_II_298.pdf#page=6)
+
+Pełne imię właściciela podaje dość nieoczekiwane źródło. Kalendarz powiatu wałeckiego na 1928 rok wymienia **Maxa von Gausego** w radzie ubezpieczonych towarzystwa „Die Danzig”. W razie sporu o odszkodowanie za pożar mogli zwrócić się do niej ubezpieczeni z powiatów wałeckiego, człuchowskiego i złotowskiego. Nadal przysługiwała im droga sądowa. [35](https://archive.org/details/dlibra.bibliotekaelblaska.pl.1928_300.179126615/page/n119/mode/1up)
+
+![Do kogo zwrócić się po pożarze?](assets/danzig.webp)
+
+W kalendarzu na 1928 rok obok nazwiska i imienia członka rady wydrukowano nazwę majątku Loosen. [35](https://archive.org/details/dlibra.bibliotekaelblaska.pl.1928_300.179126615/page/n119/mode/1up)
+
+### Jeden numer zamiast dwóch
+
+Od 1887 roku władze kilkakrotnie zmieniały przebieg granicy między wsią a dworem. Najpierw nieco ponad pół hektara przeszło z dóbr do gminy. W czerwcu 1927 roku ponad 40 hektarów powędrowało w przeciwnym kierunku. Wreszcie 30 września 1928 roku cały obszar dworski włączono do gminy wiejskiej. Odtąd oba tereny miały jedną administrację. Majątek nadal działał. [15](https://www.territorial.de/pommern/schlocha/loosen.htm) [41](https://archive.org/details/rtb-1-aach-berlichingen/RTB_4_Karbow-Quittainen/page/n585/mode/1up)
+
+To tłumaczy zagadkę spisu z 1925 roku. Gdy otworzymy tom wydany w 1930 roku, zobaczymy w nim już tylko jedną Łożę. Rok 1925 nad kolumną wyznacza datę policzenia ludzi, a w nagłówku powierzchni widnieje rok 1930. Pod numerem 43 zestawiono 38 budynków mieszkalnych, 59 gospodarstw domowych i 295 mieszkańców, wśród nich 248 ewangelików i 47 katolików. [33](https://www.wbc.poznan.pl/dlibra/publication/edition/126785) [15](https://www.territorial.de/pommern/schlocha/loosen.htm)
+
+![Łoża pod numerem 43](assets/spis.webp)
+
+Na dole strony do głównej miejscowości dopisano Grünhof i Mackensenmühle. Na liście tej nazwa młyna jest przełamana między wierszami. [33](https://www.wbc.poznan.pl/dlibra/publication/edition/126785)
+
+> **O jedną osobę mniej**  
+> W późniejszym zestawieniu Michaela Rademachera przy 1925 roku widnieje 296 osób. W kronice przyjmujemy 295 z drukowanego tomu. Tyle wynosi też suma obu grup wyznaniowych. Dla 1933 i 1939 roku to samo późniejsze zestawienie podaje odpowiednio 243 i 209 osób. [33](https://www.wbc.poznan.pl/dlibra/publication/edition/126785) [36](https://www.eirenicon.com/rademacher/www.verwaltungsgeschichte.de/schlochau.html)
+
+### Wzdłuż drogi do Raciniewa
+
+Na mapie z lat trzydziestych spójrz najpierw na lewy górny róg. Tam, tuż przy krawędzi arkusza, biegnie pas zabudowy Loosen. Kierując się na południowy zachód, trafisz do Ruthenbergu, dzisiejszego Raciniewa. Ten sam arkusz obejmuje również Biernatkę i Bińcze, położone dalej na południe. [37](https://www.deutschefotothek.de/documents/obj/71052489/df_dk_0010001_2368) [38](http://igrek.amzp.pl/details.php?id=7233) [39](https://adamzorib.github.io/biernatka/)
+
+![Łoża i Raciniewo na arkuszu Ruthenberg](assets/mapa.webp)
+
+Fragment mapy w skali 1∶25 000, wydanej w 1934 roku i uzupełnionej w 1935 roku. Pełny arkusz można otworzyć w sekcji z mapą okolicy. [38](http://igrek.amzp.pl/details.php?id=7233)
+
+Dokumenty osadnicze z lat 1938–1939 zatytułowane *Anliegersiedlungssache Loosen* znajdują się w Szczecinie. Przy próbie odtworzenia dawnych granic gospodarstw warto sprawdzić, czy zachowały się w nich szkice parcel i nazwiska użytkowników. Sam opis katalogowy nie przesądza, jakie zmiany wprowadzono w terenie. [40](https://www.szukajwarchiwach.gov.pl/seria?_Seria_cur=7&_Seria_delta=100&_Seria_id_serii=386571&_Seria_nameofjsp=jednostki&_Seria_resetCur=false&p_p_id=Seria&p_p_lifecycle=0&p_p_mode=view&p_p_state=normal)
+
+### Dziewiętnaście numerów
+
+W książce telefonicznej z 1942 roku dział Loosen liczy dziewiętnaście pozycji. Trzy są szczególnie łatwe do pomylenia. Numer 133 łączył z administracją leśną i naczelnikiem okręgu. Pod 134 wpisano gospodarza dr. von Gausego. Przy 136 widnieje zarząd majątku i nazwisko Jonsen. [41](https://archive.org/details/rtb-1-aach-berlichingen/RTB_4_Karbow-Quittainen/page/n585/mode/1up)
+
+![Książka telefoniczna z 1942 roku](assets/telefon.webp)
+
+W nagłówku Loosen, Kr. Schlochau (Pommern). Poniżej obok instytucji i nazwisk także nazwy okolicznych wsi. [41](https://archive.org/details/rtb-1-aach-berlichingen/RTB_4_Karbow-Quittainen/page/n585/mode/1up)
+
+W tym samym wykazie znalazły się odprawa towarowa stacji w Domisławiu pod numerem 130, dr Dietz z Biernatki pod 137 i nauczyciel Willi Bleck z Olszanowa pod 138. Gospodarz Gustav Paetz w Raciniewie miał numer 125. Wykaz pod hasłem Loosen obejmował więc abonentów oddalonych od siebie o kilka kilometrów. [41](https://archive.org/details/rtb-1-aach-berlichingen/RTB_4_Karbow-Quittainen/page/n585/mode/1up)
+
+## 1945–2026 · Gmina Łoża z siedzibą w Biskupnicy
+
+W sierpniu 1948 roku mieszkańcy mogli przeczytać w dzienniku wojewódzkim, że Łoża jest zarazem wsią, gromadą i gminą. Kto jednak chciał załatwić sprawę w siedzibie gminy, musiał pojechać do Biskupnicy. [45](https://jbc.bj.uj.edu.pl/Content/673456/0014_NDIGCZAS038538_106406120.pdf#page=18)
+
+### Rodziny po obu stronach granicy
+
+Rok 1945 przyniósł zmianę granicy i niemal całkowitą zmianę życia na ziemi człuchowskiej. Część niemieckich mieszkańców uciekła w czasie wojny, kolejnych wysiedlono po jej zakończeniu. Do wsi w powiecie przyjeżdżały polskie rodziny. W dokumentach urzędu w Człuchowie obok siebie występują informacje o wyjazdach ludności niemieckiej, wykazy przybyłych i zestawienia dostępnych gospodarstw. [42](https://www.szukajwarchiwach.gov.pl/de/zespol/-/zespol/68299)
+
+W przypadku Łoży opowieść o konkretnym domu można zacząć od zachowanych w Słupsku akt gminy z lat 1946–1954. Urzędnicy ustalali, ile osób pomieszczą budynki, kto objął ziemię i co na niej zasiano. W zbiorze są księgi meldunkowe, wykazy osadników rolnych, protokoły zebrań i spisy osób przesiedlonych w ramach akcji „Wisła”, określonej w opisie skrótem „W”. [43](https://www.szukajwarchiwach.gov.pl/zespol/-/zespol/76970)
+
+> **Gdzie szukać śladów jednej rodziny?**  
+> W katalogu wybierz zespół **27/804/0**. Zanim połączysz nazwisko z domem we wsi, sprawdź nazwę gromady w nagłówku wykazu. Akta obejmują całą ówczesną gminę. Sam fakt, że w zespole są listy przesiedleńców, nie mówi jeszcze, do której z jej wsi trafili. [43](https://www.szukajwarchiwach.gov.pl/zespol/-/zespol/76970) [45](https://jbc.bj.uj.edu.pl/Content/673456/0014_NDIGCZAS038538_106406120.pdf#page=18)
+
+### Łoza, Łoża i przymiotnik „łoski”
+
+W XIX wieku polscy autorzy używali obu pisowni. Formę z „ż” odnotowano już w 1879 roku. Pięć lat później *Słownik geograficzny* zamieścił hasło „Łoza”. Z kolei w powojennym opisie akt gminnych jeszcze dziś można spotkać wyrażenie „w Łozie”. To trzy przydatne tropy przy wyszukiwaniu starych druków i dokumentów. [2](https://rcin.org.pl/ijp/dlibra/publication/15432/edition/2844) [7](https://dir.icm.edu.pl/pl/Slownik_geograficzny/Tom_V/762) [43](https://www.szukajwarchiwach.gov.pl/zespol/-/zespol/76970)
+
+Rozporządzenie z 9 grudnia 1947 roku, ogłoszone 12 lutego 1948 roku, podaje w jednym wierszu nazwę polską **Łoża**, dopełniacz **Łoży**, przymiotnik **łoski**, nazwę powiatu i niemieckie *Loosen*. [44](https://eli.gov.pl/api/acts/MP/1948/55/text/I/M19480055.pdf#page=8)
+
+![Jak odmieniać nazwę wsi?](assets/nazwa.webp)
+
+Wycinek z Monitora Polskiego. Przy Łoży podano zakończenie drugiego przypadku i przymiotnik. Zestawiono nagłówek i właściwy fragment wykazu. [44](https://eli.gov.pl/api/acts/MP/1948/55/text/I/M19480055.pdf#page=8)
+
+### Jedenaście gromad, jedna gmina
+
+W skład gminy wchodziły Biskupnica, Dzików, Grodzisko, Łoża, Międzybórz, Olszanowo, Raciniewo, Nadziejewo, Zalesie, Wyczechy i Ziemnica. Przy numerze czwartym, obok samej wsi Łoża, wpisano majątek Zielonka. W rubryce niemieckiej znajduje się *Grunhof*. To powojenny ślad dawnego folwarku Grünhof, znanego z pruskich spisów. [45](https://jbc.bj.uj.edu.pl/Content/673456/0014_NDIGCZAS038538_106406120.pdf#page=18) [19](https://pbc.gda.pl/dlibra/publication/11472/edition/7504)
+
+![Czwarta gromada w wykazie z 1948 roku](assets/gmina.webp)
+
+W tytule części VI widnieje siedziba gminy. W wierszu 4 wymieniono wieś Łoża i majątek Zielonka. [45](https://jbc.bj.uj.edu.pl/Content/673456/0014_NDIGCZAS038538_106406120.pdf#page=18)
+
+W 1954 roku po reformie administracyjnej Łoża wraz z Nadziejewem, Zalesiem i Raciniewem znalazła się w gromadzie Wyczechy. Słowo „gromada” miało już inne znaczenie. W 1948 roku oznaczało część gminy. Teraz gromada przejęła rolę podstawowej jednostki administracyjnej i mogła obejmować kilka dawnych gromad. [46](https://bazhum.muzhp.pl/media/texts/supskie-studia-historyczne/1993-tom-2/slupskie_studia_historyczne-r1993-t2-s155-162.pdf#page=6) [45](https://jbc.bj.uj.edu.pl/Content/673456/0014_NDIGCZAS038538_106406120.pdf#page=18)
+
+1 stycznia 1960 roku do Wyczech dołączono Biernatkę. W 1971 roku z gromad Wyczechy i Sierpowo utworzono gromadę Czarne. Od początku 1973 roku na mapę administracyjną wróciły gminy. Dla Łoży siedzibą władz gminnych stało się Czarne. [46](https://bazhum.muzhp.pl/media/texts/supskie-studia-historyczne/1993-tom-2/slupskie_studia_historyczne-r1993-t2-s155-162.pdf#page=6)
+
+### Dokąd prowadziła aleja klonów
+
+Na północnym skraju wsi znajdował się cmentarz ewangelicki. Wiodła do niego aleja klonowa. 30 września 1992 roku sporządzono kartę cmentarza. W opisie przywołanym przez Łukasza Sikorrę z muru pozostały fundamenty. Odnotowano jeden wolno stojący nagrobek, a jako datę najstarszego nagrobka podano 1895 rok. Drzewostan był wówczas zachowany w całości. [47](https://zabytek.pl/pl/obiekty/cmentarz-ewangelicki-694632/dokumenty/PL.1.9.ZIPOZ.NID_N_22_EN.113398/1) [6](https://poewangelicku.pl/przewodnik/dziedzictwo/de/loza-cmentarz.html)
+
+Ten opis ma konkretną datę. Przy porównywaniu ze współczesnymi zdjęciami warto zacząć od układu drzew i linii dawnego ogrodzenia. Dzisiejszego stanu nagrobków nie można ustalić na podstawie samej karty z 1992 roku. [47](https://zabytek.pl/pl/obiekty/cmentarz-ewangelicki-694632/dokumenty/PL.1.9.ZIPOZ.NID_N_22_EN.113398/1)
+
+### Kiedy Łoża chciała mieć własne sołectwo
+
+W lipcu 2024 roku grupa mieszkańców złożyła wniosek o podział wspólnego sołectwa Wyczechy–Łoża. 9 września burmistrz zarządził konsultacje. Podczas głosowania 29 października za rozdzieleniem wsi opowiedziały się 42 osoby, 36 było przeciw. Według relacji Weekend FM frekwencja w całym sołectwie wyniosła 13,5 procent. [48](https://bip.czarne.pl/dokumenty/7855) [49](https://rada.czarne.pl/pliki/czarne/zalaczniki/340/protokol-z-obrad-xvii-sesji-rm-w-czarnem.pdf#page=5) [50](https://weekendfm.pl/?n=120540&slug=wyczechy-i-oza-w-gminie-czarne-nadal-beda-tworzyc-jedno-soectwo-radni-nie-zgodzili-sie-na-podzia)
+
+13 czerwca 2025 roku sprawą zajęła się Rada Miejska w Czarnem. Projekt zakładał utworzenie dwóch sołectw od początku 2026 roku. Podczas obrad dyskutowano między innymi o tym, kiedy nowe jednostki mogłyby po raz pierwszy skorzystać z funduszu sołeckiego. W głosowaniu dziesięcioro radnych sprzeciwiło się projektowi, dwoje się wstrzymało. Nikt nie głosował za. Wyczechy i Łoża pozostały jednym sołectwem. [49](https://rada.czarne.pl/pliki/czarne/zalaczniki/340/protokol-z-obrad-xvii-sesji-rm-w-czarnem.pdf#page=5) [50](https://weekendfm.pl/?n=120540&slug=wyczechy-i-oza-w-gminie-czarne-nadal-beda-tworzyc-jedno-soectwo-radni-nie-zgodzili-sie-na-podzia)
+
+![Głosowanie Rady Miejskiej w Czarnem](assets/sesja.webp)
+
+Strona 8 protokołu XVII sesji. W październiku głosowali mieszkańcy sołectwa, w czerwcu radni. Stąd dwa różne wyniki. [49](https://rada.czarne.pl/pliki/czarne/zalaczniki/340/protokol-z-obrad-xvii-sesji-rm-w-czarnem.pdf#page=5)
+
+### Ilu mieszkańców ma Łoża?
+
+W zestawieniu opartym na spisie powszechnym z 2021 roku przy Łoży widnieją 94 osoby. Tymczasem w rejestrze gminnym na koniec tego samego roku znajdziemy 80 osób. Spis ludności i ewidencja meldunkowa posługują się różnymi zasadami i odnoszą się do innych dni. Zestawienie poniżej pochodzi w całości z jednego źródła, czyli z ewidencji gminy Czarne. [53](https://www.polskawliczbach.pl/wies_Loza_czarne_pomorskie) [51](https://bip.czarne.pl/pobierz/13271#page=11)
+
+| XII 2021 | XII 2022 | XII 2023 | XII 2024 | IX 2025 |
+|---:|---:|---:|---:|---:|
+| 80 | 83 | 87 | 88 | 92 |
+
+Cztery pierwsze liczby pokazują stan na koniec grudnia. Ostatnia pochodzi z 30 września 2025 roku. W porównaniu z końcem 2021 roku liczba zameldowanych w Łoży wzrosła o dwanaście osób. [51](https://bip.czarne.pl/pobierz/13271#page=11)
+
+W podziale funduszu sołeckiego na 2026 rok wspólnemu sołectwu przyznano 63 834,72 zł. Jedną z pozycji można przypisać do konkretnego miejsca we wsi. Na doposażenie placu zabaw w Łoży zaplanowano 7 657,13 zł. To kwota z planu wydatków. [52](https://czarne.pl/aktualnosci/gmina-czarne-fundusz-solecki-w-gminie-czarne-w-2026-roku.html)
+
+## Kalendarium
+
+**22 IV 1360** — W Człuchowie wystawiono przywilej na 44 włóki. [1](https://kpbc.umk.pl/dlibra/publication/4307/edition/10318)
+
+**1437** — W wykazie nazw miejscowości pojawia się forma Losin. [2](https://rcin.org.pl/ijp/dlibra/publication/15432/edition/2844)
+
+**1569** — Dziedzic Łoży świadkuje przy powołaniu pastora w Człuchowie. [4](https://dlibra.bibliotekaelblaska.pl/Content/49813/PDF/Heft48.pdf#page=78)
+
+**1586 i 1589** — Ordynacje duchownych dla Łoży i Krzemieniewa. [4](https://dlibra.bibliotekaelblaska.pl/Content/49813/PDF/Heft48.pdf#page=78)
+
+**1617** — Kościół w spisie nowego dekanatu w Czarnem. [6](https://poewangelicku.pl/przewodnik/dziedzictwo/de/loza-cmentarz.html)
+
+**1772–1773** — Pruski kataster. W indeksie dwie serie po 21 wpisów. [8](https://www.odessa3.org/collections/land/wprussia/)
+
+**1774–1776** — Franz von Manteuffel mieszka u córki w Człuchowie. [9](https://digital.martin-opitz-bibliothek.de/detailseite/id/3321/page/33)
+
+**1789** — Goldbeck odnotowuje dziewiętnaście palenisk. [10](https://archive.org/details/10000859bsb/page/n272/mode/1up)
+
+**1804** — Paweł Przytarski z Raciniewa kupuje majątek. [11](https://dipp.info.pl/baza-dipp/pomorskie/powiat-czluchowski/gmina-czarne/palac-loza)
+
+**1830–1837** — Ustają regularne nabożeństwa. Siedem lat później wali się ściana kościoła. [7](https://dir.icm.edu.pl/pl/Slownik_geograficzny/Tom_V/762)
+
+**1868** — Opis Łoży w urzędowym podręczniku statystycznym. [14](https://upload.wikimedia.org/wikipedia/commons/f/f8/Topographisch-statistisches_Handbuch_f%C3%BCr_den_Regierungsbezirk_Marienwerder._Nach_amtlichen_Quellen_im_Auftrage_der_K%C3%B6niglichen_Regierung_%28IA_bub_gb_cQMrAQAAMAAJ%29.pdf#page=222)
+
+**18 VI 1874** — Powstaje okręg administracyjny Loosen. [15](https://www.territorial.de/pommern/schlocha/loosen.htm)
+
+**1876** — Pierwszy akt w zachowanej księdze zgonów sporządzono w Wyczechach. [16](https://metryki.genealodzy.pl/id5347)
+
+**1886–1887** — Nabór nauczyciela i wykaz szkoły z dwiema klasami. [20](https://pbc.gda.pl/Content/75749/Nr_022.pdf#page=8) [21](https://dlibra.bibliotekaelblaska.pl/Content/10211/PDF/34856_300.pdf#page=133)
+
+**1892** — Ogłoszenie w sprawie miejsca pobytu Louisa Sommera. [23](https://pbc.gda.pl/Content/73369/Nr_041.pdf#page=1)
+
+**1900** — Wybór dr. Gausego do sejmiku powiatowego. [25](https://kpbc.umk.pl/Content/163280/PDF/KM_01427_1900_015.pdf#page=2)
+
+**1903** — Spis majątku wymienia krochmalnię i 557 owiec. [27](https://archive.org/details/WestPrussia-AddressBooks)
+
+**1905–1910** — Liczba mieszkańców wsi i dóbr łącznie spada z 340 do 308. [28](https://kpbc.umk.pl/dlibra/publication/20642/edition/31688) [30](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3)
+
+**16 VI 1925** — W spisie wydanym w 1930 roku podano 295 mieszkańców. [33](https://www.wbc.poznan.pl/dlibra/publication/edition/126785)
+
+**30 IX 1928** — Administracyjne połączenie wsi i obszaru dworskiego. [15](https://www.territorial.de/pommern/schlocha/loosen.htm)
+
+**1935** — Uzupełnienia arkusza Ruthenberg z Łożą na północy. [37](https://www.deutschefotothek.de/documents/obj/71052489/df_dk_0010001_2368)
+
+**1942** — Książka telefoniczna podaje 19 pozycji dla Łoży i okolicy. [41](https://archive.org/details/rtb-1-aach-berlichingen/RTB_4_Karbow-Quittainen/page/n585/mode/1up)
+
+**1946–1954** — Z tego okresu pochodzą zachowane akta gminy wiejskiej Łoża. [43](https://www.szukajwarchiwach.gov.pl/zespol/-/zespol/76970)
+
+**12 II 1948** — Ogłoszenie urzędowej polskiej nazwy wsi. [44](https://eli.gov.pl/api/acts/MP/1948/55/text/I/M19480055.pdf#page=8)
+
+**5 VIII 1948** — W wykazie gminy Łoża jako siedziba widnieje Biskupnica. [45](https://jbc.bj.uj.edu.pl/Content/673456/0014_NDIGCZAS038538_106406120.pdf#page=18)
+
+**1954–1973** — Przez gromady Wyczechy i Czarne do gminy Czarne. [46](https://bazhum.muzhp.pl/media/texts/supskie-studia-historyczne/1993-tom-2/slupskie_studia_historyczne-r1993-t2-s155-162.pdf#page=6)
+
+**30 IX 1992** — Dokumentacja dawnego cmentarza ewangelickiego. [47](https://zabytek.pl/pl/obiekty/cmentarz-ewangelicki-694632/dokumenty/PL.1.9.ZIPOZ.NID_N_22_EN.113398/1)
+
+**29 X 2024** — Konsultacje w sprawie oddzielnego sołectwa. [49](https://rada.czarne.pl/pliki/czarne/zalaczniki/340/protokol-z-obrad-xvii-sesji-rm-w-czarnem.pdf#page=5) [50](https://weekendfm.pl/?n=120540&slug=wyczechy-i-oza-w-gminie-czarne-nadal-beda-tworzyc-jedno-soectwo-radni-nie-zgodzili-sie-na-podzia)
+
+**13 VI 2025** — Rada Miejska w Czarnem odrzuca projekt podziału. [49](https://rada.czarne.pl/pliki/czarne/zalaczniki/340/protokol-z-obrad-xvii-sesji-rm-w-czarnem.pdf#page=5)
+
+**2026** — W funduszu sołeckim przewidziano środki na plac zabaw w Łoży. [52](https://czarne.pl/aktualnosci/gmina-czarne-fundusz-solecki-w-gminie-czarne-w-2026-roku.html)
+
+## Ilu ludzi mieszkało w Łoży?
+
+|Rok|Osoby|Kogo uwzględniono|
+|---|---|---|
+|1868|320|Wieś i dobra w roku wydania podręcznika. [14](https://upload.wikimedia.org/wikipedia/commons/f/f8/Topographisch-statistisches_Handbuch_f%C3%BCr_den_Regierungsbezirk_Marienwerder._Nach_amtlichen_Quellen_im_Auftrage_der_K%C3%B6niglichen_Regierung_%28IA_bub_gb_cQMrAQAAMAAJ%29.pdf#page=222)|
+|1885|343|220 we wsi i 123 w dobrach. [19](https://pbc.gda.pl/dlibra/publication/11472/edition/7504)|
+|1905|340|192 we wsi i 148 w dobrach. [28](https://kpbc.umk.pl/dlibra/publication/20642/edition/31688)|
+|1910|308|147 we wsi i 161 w dobrach. [30](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3)|
+|1925|295|Spis podany w granicach z późniejszego wykazu. [33](https://www.wbc.poznan.pl/dlibra/publication/edition/126785)|
+|1933|243|Gmina Loosen u Rademachera. [36](https://www.eirenicon.com/rademacher/www.verwaltungsgeschichte.de/schlochau.html)|
+|1939|209|Gmina Loosen u Rademachera. [36](https://www.eirenicon.com/rademacher/www.verwaltungsgeschichte.de/schlochau.html)|
+|2021|94|Spis powszechny, wieś Łoża. [53](https://www.polskawliczbach.pl/wies_Loza_czarne_pomorskie)|
+|2021|80|Ewidencja meldunkowa na koniec roku. [51](https://bip.czarne.pl/pobierz/13271#page=11)|
+|2025|92|Ewidencja meldunkowa na 30 września. [51](https://bip.czarne.pl/pobierz/13271#page=11)|
+
+## Dawne nazwy
+
+|Okres|Zapisy w źródłach|
+|---|---|
+|1360|Bircholcze, w dopisku także Lozen [1](https://kpbc.umk.pl/dlibra/publication/4307/edition/10318) [2](https://rcin.org.pl/ijp/dlibra/publication/15432/edition/2844)|
+|1437 i 1453|Losin, von Losen [2](https://rcin.org.pl/ijp/dlibra/publication/15432/edition/2844)|
+|1511–1512|Loszan [2](https://rcin.org.pl/ijp/dlibra/publication/15432/edition/2844)|
+|1570|Loisen w zapisie herbarza [5](https://bc.radom.pl/Content/44457/53-2764.pdf#page=137)|
+|1648 i 1682|Łoza [2](https://rcin.org.pl/ijp/dlibra/publication/15432/edition/2844)|
+|XVIII–XX w.|Loosen, najpierw pod Conitz, później Kreis Schlochau [10](https://archive.org/details/10000859bsb/page/n272/mode/1up) [14](https://upload.wikimedia.org/wikipedia/commons/f/f8/Topographisch-statistisches_Handbuch_f%C3%BCr_den_Regierungsbezirk_Marienwerder._Nach_amtlichen_Quellen_im_Auftrage_der_K%C3%B6niglichen_Regierung_%28IA_bub_gb_cQMrAQAAMAAJ%29.pdf#page=222) [33](https://www.wbc.poznan.pl/dlibra/publication/edition/126785)|
+|1879 i 1884|Łoża i Łoza w polskich opracowaniach [2](https://rcin.org.pl/ijp/dlibra/publication/15432/edition/2844) [7](https://dir.icm.edu.pl/pl/Slownik_geograficzny/Tom_V/762)|
+|Po 1945|Łoża, dopełniacz Łoży, przymiotnik łoski [44](https://eli.gov.pl/api/acts/MP/1948/55/text/I/M19480055.pdf#page=8)|
+
+## Osoby z kroniki
+
+**Balso, Lohrentz i Michel** — Występują w obu seriach wpisów z lat 1772–1773.
+
+**Borne, Johann** — Ordynowany dla dwóch kościołów w 1589 roku.
+
+**de Sylva, Mathäus** — Dziedzic Loosen, znany też jako vom Walde.
+
+**Diekmann** — Pastor z Olszanowa, inspektor szkolny.
+
+**Donner, Christian** — Dwa wpisy w indeksie katastru.
+
+**Gause, Max von** — Właściciel majątku i członek rady ubezpieczonych.
+
+**Gembicki** — Arcybiskup, w 1617 roku wymienia miejscowy kościół.
+
+**Grunewald i Schröder** — Poprzednik i następca w urzędzie stanu cywilnego.
+
+**Jonsen** — Nazwisko przy telefonie zarządu dóbr.
+
+**Kiełpińscy** — Sprzedali majątek w 1804 roku.
+
+**Kniprode, Winrich von** — Wystawca przywileju z 1360 roku.
+
+**Kramm, Wilhelm** — Nauczyciel w wykazie szkolnym z 1887 roku.
+
+**Lipiński, Wojciech** — Według katalogu dworów miał część Łoży.
+
+**Manteuffel, Franz von** — Ojciec i syn w wykazie wasali.
+
+**Neumann, George** — W innym zapisie Neuman.
+
+**Przytarski, Paweł** — Nabywca majątku z Raciniewa.
+
+**Rieck, Charlota** — Właścicielka w opisie z 1884 roku.
+
+**Schmidt** — Zastępca urzędnika stanu cywilnego w 1884 roku.
+
+**Sommer, Louis** — Robotnik wymieniony w ogłoszeniu z 1892 roku.
+
+**Tabach, Heynrich von** — Komtur człuchowski, świadek przywileju.
+
+**Tulichius, Jakob** — Ordynowany dla Łoży i Krzemieniewa w 1586 roku.
+
+**Tylike von Anclam** — Odbiorca nadania z 1360 roku.
+
+## Nazwiska w indeksie katastru z lat 1772–1773
+
+Liczba w nawiasie oznacza wystąpienia w indeksie, razem 42 wpisy. [8](https://www.odessa3.org/collections/land/wprussia/)
+
+Balso (4), Becker (2), Bleck (2), Domerenick (1), Domerenkin (1), Donner (2), Hertzberg (2), Mantenfel (1), Manteufel (1), Markss (2), Neuman (1), Neumann (1), Patzwalk (2), Pomerenick (5), Pomerenkin (1), Predel (5), Schulk (1), Schultz (1), Sieghiesl (4), Tisse (1), Wiese (2)
+
+## Gdzie szukać metryk?
+
+W spisie wydanym w 1930 roku parafia ewangelicka to **Elsenau** (Olszanowo), a katolicka **Hammerstein** (Czarne). Dla wcześniejszych stuleci sprawdź też historię miejscowego kościoła św. Franciszka. [33](https://www.wbc.poznan.pl/dlibra/publication/edition/126785) [6](https://poewangelicku.pl/przewodnik/dziedzictwo/de/loza-cmentarz.html)
+
+W aktach cywilnych szukaj nazwy **Standesamt Loosen, Kreis Schlochau**. W Skanotece wybierz USC Łoża, zespół elektroniczny 360. W jednostce 1876c znajdziesz zgony, w 1939b małżeństwa, a w 1939c zgony. Liczba plików w folderze nie musi odpowiadać liczbie aktów. [16](https://metryki.genealodzy.pl/id5347) [17](https://westpreussen.de/pages/forschungshilfen/standesamtsregister/quellen.php?ID=354)
+
+W zestawieniu Westpreussen.de przy oddziale archiwum w Słupsku figurują też urodzenia z lat 1903–1905. Dla późniejszych lat warto sprawdzić w tym wykazie również odniesienia do Człuchowa i Berlina. Podane roczniki mają luki. [17](https://westpreussen.de/pages/forschungshilfen/standesamtsregister/quellen.php?ID=354)
+
+Wypisz numer aktu, rok i każdą nazwę miejscową. Porównaj je z sąsiednimi wsiami na mapie. W księdze urzędu Loosen mogą pojawić się także Bärenwalde, Geglenfelde i Ruthenberg, czyli Bińcze, Wyczechy i Raciniewo. [34](https://agoff.de/?p=94682) [16](https://metryki.genealodzy.pl/id5347)
+
+## Loosen im Kreis Schlochau
+
+Łoża, früher Loosen im Kreis Schlochau, gehört heute zur Gemeinde Czarne in der polnischen Woiwodschaft Pommern. In der am 22. April 1360 in Schlochau ausgestellten Handfeste heißt der Ort Bircholcze. Eine spätere Überschrift überliefert auch die Form Lozen. Tylike von Anclam und seine Erben erhielten 44 Hufen zu kulmischem Recht. [1](https://kpbc.umk.pl/dlibra/publication/4307/edition/10318) [2](https://rcin.org.pl/ijp/dlibra/publication/15432/edition/2844) [3](https://dlibra.bibliotekaelblaska.pl/Content/49831/PDF/Heft66.pdf#page=56)
+
+Im Vasallenverzeichnis von 1774–1776 ist Franz von Manteuffel als Besitzer von Loosen und Geglenfelde verzeichnet. Der Siebzigjährige wohnte bei seiner Tochter in Schlochau. Goldbeck zählte 1789 in Loosen neunzehn Feuerstellen. [9](https://digital.martin-opitz-bibliothek.de/detailseite/id/3321/page/33) [10](https://archive.org/details/10000859bsb/page/n272/mode/1up)
+
+Bis 1830 kam der katholische Pfarrer aus Hammerstein gewöhnlich jeden dritten Sonntag zum Gottesdienst. 1837 stürzte eine Wand der Kirche ein. Für die evangelische Schule sind 1887 zwei Klassen und 182 Kinder verzeichnet. Neben dem Hauptlehrer Wilhelm Kramm war eine zweite Stelle vorgesehen. Sie war damals unbesetzt. [7](https://dir.icm.edu.pl/pl/Slownik_geograficzny/Tom_V/762) [21](https://dlibra.bibliotekaelblaska.pl/Content/10211/PDF/34856_300.pdf#page=133)
+
+1910 lebten 147 Menschen in der Landgemeinde und 161 im Gutsbezirk. Am 30. September 1928 wurde der Gutsbezirk in die Landgemeinde eingegliedert. Für die Familienforschung sind das evangelische Kirchspiel Elsenau, die katholische Pfarrei Hammerstein und das Standesamt Loosen wichtige Anlaufstellen. [30](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3) [15](https://www.territorial.de/pommern/schlocha/loosen.htm) [33](https://www.wbc.poznan.pl/dlibra/publication/edition/126785) [17](https://westpreussen.de/pages/forschungshilfen/standesamtsregister/quellen.php?ID=354)
+
+Nach dem Zweiten Weltkrieg kam Loosen zu Polen. Flucht, Vertreibung und Neuansiedlung veränderten die Bevölkerung der Region. 1948 war Łoża der Name einer Landgemeinde mit Sitz in Biskupnica. Heute bilden Łoża und Wyczechy ein gemeinsames Sołectwo. [42](https://www.szukajwarchiwach.gov.pl/de/zespol/-/zespol/68299) [43](https://www.szukajwarchiwach.gov.pl/zespol/-/zespol/76970) [45](https://jbc.bj.uj.edu.pl/Content/673456/0014_NDIGCZAS038538_106406120.pdf#page=18) [49](https://rada.czarne.pl/pliki/czarne/zalaczniki/340/protokol-z-obrad-xvii-sesji-rm-w-czarnem.pdf#page=5)
+
+## Łoża i sąsiednie wsie
+
+**Łoża** (*Loosen*) — Na północnym skraju arkusza Ruthenberg znajdziesz Loosen. Wieś i majątek przez lata występowały w dwóch osobnych rubrykach. Razem miały 308 mieszkańców w 1910 roku. [37](https://www.deutschefotothek.de/documents/obj/71052489/df_dk_0010001_2368) [30](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3)
+
+**Biernatka** (*Bärenhütte*) — W 1942 roku połączenia do dr. Dietza w Biernatce szukano pod hasłem Loosen. W 1960 roku Biernatka znalazła się z Łożą w jednej gromadzie. [41](https://archive.org/details/rtb-1-aach-berlichingen/RTB_4_Karbow-Quittainen/page/n585/mode/1up) [46](https://bazhum.muzhp.pl/media/texts/supskie-studia-historyczne/1993-tom-2/slupskie_studia_historyczne-r1993-t2-s155-162.pdf#page=6) [39](https://adamzorib.github.io/biernatka/)
+
+**Raciniewo** (*Ruthenberg*) — W 1804 roku dobra w Łoży kupił Paweł Przytarski z Raciniewa. Niemiecką nazwę tej wsi nosi arkusz mapy całej okolicy. [11](https://dipp.info.pl/baza-dipp/pomorskie/powiat-czluchowski/gmina-czarne/palac-loza) [38](http://igrek.amzp.pl/details.php?id=7233)
+
+**Bińcze** (*Bärenwalde*) — W 1900 roku po wyprowadzce barona von der Goltza z Bińcza na jego miejsce w sejmiku wybrano właściciela majątku w Łoży. Obie wsie łączył też urząd stanu cywilnego. [25](https://kpbc.umk.pl/Content/163280/PDF/KM_01427_1900_015.pdf#page=2) [34](https://agoff.de/?p=94682)
+
+**Wyczechy** (*Geglenfelde*) — W obu wsiach miał dobra Franz von Manteuffel. W księdze zgonów urzędu Loosen z 1876 roku pierwszy wpis sporządzono właśnie w Wyczechach. [9](https://digital.martin-opitz-bibliothek.de/detailseite/id/3321/page/33) [16](https://metryki.genealodzy.pl/id5347)
+
+**Domisław** (*Domslaff*) — Meyers podaje odległość czterech kilometrów z Łoży do stacji w Domisławiu. W 1942 roku do odprawy towarowej można było dzwonić pod numer 130. [32](https://www.meyersgaz.org/place/20095045) [41](https://archive.org/details/rtb-1-aach-berlichingen/RTB_4_Karbow-Quittainen/page/n585/mode/1up)
+
+**Olszanowo** (*Elsenau*) — Do tej parafii należeli ewangelicy z Łoży. Pod koniec XIX wieku miejscowy pastor Diekmann doglądał również szkoły w Loosen. [21](https://dlibra.bibliotekaelblaska.pl/Content/10211/PDF/34856_300.pdf#page=133) [33](https://www.wbc.poznan.pl/dlibra/publication/edition/126785)
+
+## Bibliografia i wskazówki archiwalne
+
+Przy pozycjach oznaczonych „AKTA” sprawdzono opisy katalogowe. Ilustrację strony głównej wykonano z pomocą AI jako wyobrażenie okolicy.
+
+1. [Paul Panske, Handfesten der Komturei Schlochau](https://kpbc.umk.pl/dlibra/publication/4307/edition/10318) · DE  
+   Gdańsk 1921, nr 73, s. 86–87 (obrazy 104–105). Dokument datowany w Człuchowie na 22 IV 1360. Kujawsko-Pomorska Biblioteka Cyfrowa.
+
+2. [Nazwy miejscowe Polski. Historia, pochodzenie, zmiany](https://rcin.org.pl/ijp/dlibra/publication/15432/edition/2844) · PL  
+   Instytut Języka Polskiego PAN, t. VI, L–Ma, s. 379–380, hasło Łoża, gm. Czarne. Formy od XIV w. i hipotezy o pochodzeniu nazwy.
+
+3. [Friedrich Lorentz, Die Bevölkerung der Kaschubei zur Ordenszeit](https://dlibra.bibliotekaelblaska.pl/Content/49831/PDF/Heft66.pdf#page=56) · DE  
+   Zeitschrift des Westpreußischen Geschichtsvereins, z. 66, 1926, s. 54. Tylike von Anclam i Loosen.
+
+4. [Hermann Freytag, Die Reformation in der Starostei Schlochau](https://dlibra.bibliotekaelblaska.pl/Content/49813/PDF/Heft48.pdf#page=78) · DE  
+   Zeitschrift des Westpreußischen Geschichtsvereins, z. 48, 1905, s. 74–75. Świadek z 1569 r. oraz ordynacje ze słupskiego wykazu.
+
+5. [Adam Boniecki, Artur Reiski, Herbarz polski](https://bc.radom.pl/Content/44457/53-2764.pdf#page=137) · PL  
+   T. XV, Warszawa 1912, s. 129. Luzińscy von Walde, wzmianka o 1570 r.
+
+6. [Łukasz Sikorra, Loosen. Evangelischer Friedhof](https://poewangelicku.pl/przewodnik/dziedzictwo/de/loza-cmentarz.html) · DE  
+   Atlas Poewangelicku, wersja niemiecka. Historia wyznaniowa, relacja Jakuba Fankidejskiego z 1880 r. i omówienie dokumentacji z 1992 r.
+
+7. [Słownik geograficzny Królestwa Polskiego i innych krajów słowiańskich](https://dir.icm.edu.pl/pl/Slownik_geograficzny/Tom_V/762) · PL  
+   T. V, Warszawa 1884, s. 762–763, Łoza, pierwsze hasło. Trakt, wieś, folwark, dobra i losy świątyni. W czytelni połączono fragmenty dwóch stron.
+
+8. [Reuben Drefs, West Prussian Land Register 1772/73](https://www.odessa3.org/collections/land/wprussia/) · DE  
+   Indeks portalu Odessa do pruskiego katastru. Loosen, Hammerstein, Schlochau, 18113044, poz. 10. Film 6039, s. 120 i film 6041, s. 35. Opis indeksu po angielsku. Odczyty nazwisk wymagają porównania z rękopisami.
+
+9. [Max Bär, Der Adel und der adlige Grundbesitz in Polnisch-Preussen](https://digital.martin-opitz-bibliothek.de/detailseite/id/3321/page/33) · DE  
+   Lipsk 1911, s. 22, poz. 555–556. Wykaz z lat 1774–1776. Martin-Opitz-Bibliothek, obraz 33.
+
+10. [Johann Friedrich Goldbeck, Volständige Topographie des Königreichs Preussen](https://archive.org/details/10000859bsb/page/n272/mode/1up) · DE  
+   Cz. II, 1789, wykaz miejscowości, s. 123. Pierwsze Loosen w powiecie Conitz. Internet Archive, obraz 273.
+
+11. [Dwory i Pałace Pomorza, Pałac Łoża](https://dipp.info.pl/baza-dipp/pomorskie/powiat-czluchowski/gmina-czarne/palac-loza) · PL  
+   Karta miejscowości. Lipińscy, Kiełpińscy, Przytarski, oficyna i park. Fotografie Michała Piotrowskiego z 2021 r. w serwisie źródłowym.
+
+12. [HIS-Data, Kreis Schlochau](https://www.his-data.de/objekt/1/2/8/5/schlochau%2Ckrs%2Crahmen.htm) · DE  
+   Zmiany administracyjne od utworzenia powiatu człuchowskiego w 1818 r.
+
+13. [Archiwum Państwowe w Poznaniu, Oddział w Pile. Kościół katolicki w Loosen](https://www.szukajwarchiwach.gov.pl/seria?_Seria_cur=4&_Seria_delta=200&_Seria_id_serii=486237&_Seria_nameofjsp=jednostki&_Seria_resetCur=false&p_p_id=Seria&p_p_lifecycle=0&p_p_mode=view&p_p_state=normal) · AKTA  
+   Sygn. 55/907/0/2.2.2.5/9024–9026. Prace przy budynku 1821–1839, rachunki 1846–1848 i dzierżawa gruntów plebańskich 1869–1882.
+
+14. [Jacobson, Topographisch-statistisches Handbuch für den Regierungsbezirk Marienwerder](https://upload.wikimedia.org/wikipedia/commons/f/f8/Topographisch-statistisches_Handbuch_f%C3%BCr_den_Regierungsbezirk_Marienwerder._Nach_amtlichen_Quellen_im_Auftrage_der_K%C3%B6niglichen_Regierung_%28IA_bub_gb_cQMrAQAAMAAJ%29.pdf#page=222) · DE  
+   Gdańsk 1868, powiat Schlochau, s. 138–139, nr 186. W czytelni dwie części rozkładówki, jedna pod drugą.
+
+15. [Rolf Jehke, Amtsbezirk Loosen](https://www.territorial.de/pommern/schlocha/loosen.htm) · DE  
+   Territoriale Veränderungen in Deutschland. Wykaz gmin, obszarów dworskich i naczelników z lat 1874–1945. W przypisach powierzchnie gruntów.
+
+16. [Polskie Towarzystwo Genealogiczne, Skanoteka, USC Łoża](https://metryki.genealodzy.pl/id5347) · PL  
+   Zespół w serwisie nr 5347. Zgony 1876 i 1939 oraz małżeństwa 1939. Wycinek nagłówka aktu nr 1, rok 1876, jednostka 1876c, plik 001.jpg.
+
+17. [Westpreussen.de, Standesamtsregister, Loosen](https://westpreussen.de/pages/forschungshilfen/standesamtsregister/quellen.php?ID=354) · DE  
+   Karta 354, zakres zachowanych ksiąg stanu cywilnego i miejsca ich przechowywania.
+
+18. [Amts-Blatt der Königlichen Regierung zu Marienwerder, nr 48](https://pbc.gda.pl/Content/76306/Nr_48.pdf#page=2) · DE  
+   26 XI 1884, s. 336, pkt 5. Ogłoszenie z 21 listopada o zastępcy w USC Loosen.
+
+19. [Gemeindelexikon für die Provinz Westpreussen](https://pbc.gda.pl/dlibra/publication/11472/edition/7504) · DE  
+   Spis z 1 XII 1885, s. 160, nr 52 oraz s. 164–165, nr 117. Wieś, obszar dworski oraz folwark Grünhof. Pomorska Biblioteka Cyfrowa.
+
+20. [Amts-Blatt der Königlichen Regierung zu Marienwerder, nr 22](https://pbc.gda.pl/Content/75749/Nr_022.pdf#page=8) · DE  
+   2 VI 1886, s. 168. Druga posada nauczycielska w Loosen.
+
+21. [Bernhard Pompecki, Schul-Schematismus der Provinz Westpreußen](https://dlibra.bibliotekaelblaska.pl/Content/10211/PDF/34856_300.pdf#page=133) · DE  
+   Gdańsk 1887, s. 125, nr 32. Szkoła ewangelicka w Loosen, Wilhelm Kramm i nieobsadzony etat.
+
+22. [Archiwum Państwowe w Poznaniu, Oddział w Pile. Szkoła ewangelicka w Loosen](https://www.szukajwarchiwach.gov.pl/seria?_Seria_cur=27&_Seria_delta=100&_Seria_id_serii=486204&_Seria_nameofjsp=jednostki&_Seria_resetCur=false&p_p_id=Seria&p_p_lifecycle=0&p_p_mode=view&p_p_state=normal) · AKTA  
+   Sygn. 55/907/0/2.1.2.5/5628 oraz 5629. Nauczanie i akta nauczycieli 1901–1942, uposażenie szkoły i nauczycieli 1868–1907.
+
+23. [Oeffentlicher Anzeiger, dodatek do gdańskiego Amtsblatt, nr 41](https://pbc.gda.pl/Content/73369/Nr_041.pdf#page=1) · DE  
+   8 X 1892, s. 583, poz. 4414, ogłoszenie z Chojnic w sprawie miejsca pobytu Louisa Sommera.
+
+24. [Amts-Blatt der Königlichen Regierung zu Marienwerder, nr 44](https://pbc.gda.pl/Content/74004/Nr_044.pdf#page=1) · DE  
+   1 XI 1899, s. 375, pkt 2. Ogłoszenie z 18 października, zmiana w USC. Wycinki z sąsiednich kolumn.
+
+25. [Thorner Presse, nr 15](https://kpbc.umk.pl/Content/163280/PDF/KM_01427_1900_015.pdf#page=2) · DE  
+   19 I 1900, s. 2, Provinzialnachrichten. Korespondencja z Człuchowa z 16 stycznia, wybór do sejmiku.
+
+26. [Der Gesellige, nr 278](https://archive.org/details/kpbc.umk.pl.KM_02475_1900_278_260969/page/n1/mode/1up) · DE  
+   28 XI 1900, s. 2. Relacja ze zjazdu rolników w Człuchowie, pytanie o magazyny zbożowe.
+
+27. [Westpreussisches Güter-Adressbuch, wyd. Niekammera](https://archive.org/details/WestPrussia-AddressBooks) · DE  
+   Szczecin 1903, s. 144–145, Loosen, Rittergut. W pliku z 1903 r. obrazy 180–181. Zestawiono nagłówki i odpowiadające sobie wiersze dwóch stron.
+
+28. [Gemeindelexikon für die Provinz Westpreußen, spis z 1 XII 1905](https://kpbc.umk.pl/dlibra/publication/20642/edition/31688) · DE  
+   Powiat Schlochau, s. 112–113 i 116–117, poz. 53 oraz 121. Pod nagłówkami obu części tabeli zestawiono wiersze gminy i obszaru dworskiego. KPBC, obrazy 120–121 i 124–125.
+
+29. [Mitteilungen der Deutschen Dendrologischen Gesellschaft](https://www.zobodat.at/pdf/Mitt-Deutschen-dendrol-Ges_17_0234-0279.pdf#page=20) · DE  
+   T. 17, 1908. Wykaz członków, litera G, dr Gause, Loosen, Westpr.
+
+30. [Gemeindelexikon, z. 3, Regierungsbezirk Marienwerder](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3) · DE  
+   Spis z 1 XII 1910, s. 54 i 56, nr 53 i 121. Pod wspólnym nagłówkiem zestawiono dwa wiersze z odrębnych stron.
+
+31. [Die Presse, nr 298](https://kpbc.umk.pl/Content/166460/PDF/KM_01427_1911_II_298.pdf#page=6) · DE  
+   20 XII 1911. Posiedzenie sejmiku w Człuchowie z 16 grudnia, wybory do wydziału powiatowego.
+
+32. [Meyers Orts- und Verkehrs-Lexikon des Deutschen Reichs](https://www.meyersgaz.org/place/20095045) · DE  
+   Wyd. 1912–1913, t. II, s. 95, drugie hasło Loosen, Westpr., Kreis Schlochau. Wycinek ze skanu Meyers Gazetteer.
+
+33. [Gemeindelexikon für den Freistaat Preußen, t. V, Grenzmark Posen-Westpreußen](https://www.wbc.poznan.pl/dlibra/publication/edition/126785) · DE  
+   Berlin 1930, powiat Schlochau, s. 19, nr 43 i lista Wohnplätze. Stan ludności z 16 VI 1925. WBC, obraz 39.
+
+34. [AGOFF, Kreis Schlochau](https://agoff.de/?p=94682) · DE  
+   Zestawienie dla miejscowości, wyznań, parafii i urzędów stanu cywilnego. Wyszukaj Loosen.
+
+35. [Heimat-Kalender für den Kreis Deutsch Krone](https://archive.org/details/dlibra.bibliotekaelblaska.pl.1928_300.179126615/page/n119/mode/1up) · DE  
+   R. 16, 1928, s. 92, Die Danzig. Rada ubezpieczonych i nazwisko Maxa von Gausego.
+
+36. [Michael Rademacher, Deutsche Verwaltungsgeschichte, Landkreis Schlochau](https://www.eirenicon.com/rademacher/www.verwaltungsgeschichte.de/schlochau.html) · DE  
+   Kopia zestawienia gmin za lata 1925, 1933 i 1939. Dla 1925 r. przyjęto liczbę ze spisu wydanego w Berlinie.
+
+37. [Reichsamt für Landesaufnahme, Meßtischblatt 2368 (976), Ruthenberg](https://www.deutschefotothek.de/documents/obj/71052489/df_dk_0010001_2368) · DE  
+   Skala 1∶25 000, wydanie 1934 z uzupełnieniami z 1935 r. Katalog Deutsche Fotothek, sygn. df_dk_0010001_2368.
+
+38. [Archiwum Map Zachodniej Polski, arkusz Ruthenberg](http://igrek.amzp.pl/details.php?id=7233) · DE  
+   Mapster, ten sam arkusz 2368. W czytelni fragment z Loosen i Ruthenberg ze skanu przywołanego w Kronice Biernatki.
+
+39. [Kronika Biernatki](https://adamzorib.github.io/biernatka/) · PL  
+   Sąsiednia miejscowość Bärenhütte. Źródło wycinka dawnej mapy.
+
+40. [Archiwum Państwowe w Szczecinie. Anliegersiedlungssache Loosen, Kreis Schlochau](https://www.szukajwarchiwach.gov.pl/seria?_Seria_cur=7&_Seria_delta=100&_Seria_id_serii=386571&_Seria_nameofjsp=jednostki&_Seria_resetCur=false&p_p_id=Seria&p_p_lifecycle=0&p_p_mode=view&p_p_state=normal) · AKTA  
+   Sygn. 65/73/0/23.2/6059. Akta osadnicze z lat 1938–1939.
+
+41. [Reichstelefonbuch, t. IV](https://archive.org/details/rtb-1-aach-berlichingen/RTB_4_Karbow-Quittainen/page/n585/mode/1up) · DE  
+   Rok 1942, s. 572. Sekcja Loosen, Kr. Schlochau (Pommern). Internet Archive, obraz 586.
+
+42. [Państwowy Urząd Repatriacyjny, oddział powiatowy w Człuchowie](https://www.szukajwarchiwach.gov.pl/de/zespol/-/zespol/68299) · AKTA  
+   Inwentarz archiwalny dotyczący przemian ludnościowych po wojnie w skali powiatu.
+
+43. [Gmina wiejska Łoża, zespół 27/804/0](https://www.szukajwarchiwach.gov.pl/zespol/-/zespol/76970) · AKTA  
+   Archiwum Państwowe w Koszalinie, Oddział w Słupsku. Sygn. 1–76, lata 1946–1954, opis zespołu.
+
+44. [Monitor Polski 1948, nr 14, poz. 55](https://eli.gov.pl/api/acts/MP/1948/55/text/I/M19480055.pdf#page=8) · PL  
+   Rozporządzenie z 9 XII 1947, ogłoszone 12 II 1948, s. 8 pliku. Loosen w powiecie człuchowskim. Zestawiono nagłówek i wycinek tabeli.
+
+45. [Szczeciński Dziennik Wojewódzki, nr 13, poz. 103](https://jbc.bj.uj.edu.pl/Content/673456/0014_NDIGCZAS038538_106406120.pdf#page=18) · PL  
+   5 VIII 1948, s. 182, cz. VI. Wykaz gminy Łoża z siedzibą w Biskupnicy. W czytelni nagłówek tabeli i pierwsze cztery gromady.
+
+46. [Stefan Żurawski, Podziały administracyjne Ziemi Człuchowskiej w latach 1945–1976](https://bazhum.muzhp.pl/media/texts/supskie-studia-historyczne/1993-tom-2/slupskie_studia_historyczne-r1993-t2-s155-162.pdf#page=6) · PL  
+   Słupskie Studia Historyczne 2, 1993, s. 155–162. Zmiany gmin i gromad. Zob. zwłaszcza s. 157–161.
+
+47. [Narodowy Instytut Dziedzictwa, karta cmentarza ewangelickiego w Łoży](https://zabytek.pl/pl/obiekty/cmentarz-ewangelicki-694632/dokumenty/PL.1.9.ZIPOZ.NID_N_22_EN.113398/1) · PL  
+   H. Grecki, 30 IX 1992. Identyfikator PL.1.9.ZIPOZ.NID_N_22_EN.113398. Opis stanu za opracowaniem Ł. Sikorry.
+
+48. [Burmistrz Czarnego, zarządzenie w sprawie konsultacji](https://bip.czarne.pl/dokumenty/7855) · PL  
+   9 IX 2024. Projekt podziału sołectwa Wyczechy–Łoża.
+
+49. [Rada Miejska w Czarnem, protokół z XVII sesji](https://rada.czarne.pl/pliki/czarne/zalaczniki/340/protokol-z-obrad-xvii-sesji-rm-w-czarnem.pdf#page=5) · PL  
+   13 VI 2025, pkt 5, s. 5–8. Przebieg debaty, geneza wniosku i wynik głosowania.
+
+50. [Weekend FM, Wyczechy i Łoża nadal będą tworzyć jedno sołectwo](https://weekendfm.pl/?n=120540&slug=wyczechy-i-oza-w-gminie-czarne-nadal-beda-tworzyc-jedno-soectwo-radni-nie-zgodzili-sie-na-podzia) · PL  
+   Relacja z sesji i wyniki konsultacji społecznych.
+
+51. [Urząd Miasta i Gminy Czarne, dane meldunkowe 2021–2025](https://bip.czarne.pl/pobierz/13271#page=11) · PL  
+   Projekt strategii rozwiązywania problemów społecznych 2026–2032, tabela 1, s. 10, wiersz Łoża. Ostatni pomiar z 30 IX 2025.
+
+52. [Gmina Czarne, fundusz sołecki w 2026 roku](https://czarne.pl/aktualnosci/gmina-czarne-fundusz-solecki-w-gminie-czarne-w-2026-roku.html) · PL  
+   Część I. Sołectwo Wyczechy–Łoża i zaplanowane wydatki na plac zabaw w Łoży.
+
+53. [Polska w liczbach, wieś Łoża, gmina Czarne](https://www.polskawliczbach.pl/wies_Loza_czarne_pomorskie) · PL  
+   Zestawienie danych NSP 2021 dla miejscowości o identyfikatorze SIMC 0742581. Dane spisowe i współrzędne miejscowości.
