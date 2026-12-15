@@ -25,3 +25,4 @@ Strona w języku polskim o Łoży, gm. Czarne, pow. człuchowski. Obejmuje sześ
 Wydanie drugie, grudzień 2026 r. Numery źródeł 1–77 są stałe. Nowe pozycje dopisuj na końcu. `Kronika.md` i `Zrodla.csv` odtwarza polecenie `python3 narzedzia/eksport.py`.
 
 Plik index.html umieszczony poza archiwum ZIP zawiera osadzone skany, kroje pisma i kod. Działa samodzielnie. W archiwum ZIP te elementy są rozdzielone do dalszej edycji.
+- `opowiesc.html` to narracyjna wersja kroniki do czytania ciągiem. Powtarza fakty z `index.html` i odsyła do jego przypisów (`index.html#ref-…`) i skanów (`index.html#doc-…`). Po każdej poprawce merytorycznej w kronice sprawdź, czy nie trzeba poprawić także opowieści.
