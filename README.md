@@ -1,28 +1,43 @@
-# Kronika Łoży
+# Łoża. Kronika wsi
 
-Strona w języku polskim o Łoży, gm. Czarne, pow. człuchowski. Obejmuje sześć rozdziałów, mapę schematyczną, kalendarium, indeks osób, streszczenie niemieckie, 36 materiałów w czytelni, wykaz tropów do sprawdzenia i bibliografię z 77 pozycji. Przy każdej pozycji zaznaczono, jak źródło odczytano. Działa bez instalowania pakietów. Do czytania lokalnego otwórz plik `index.html` w przeglądarce. Połączenie z internetem jest potrzebne tylko do otwierania zewnętrznych źródeł.
+Wydanie trzecie z 20 grudnia 2026 roku. Kompletna aktualizacja [strony Łoży](https://adamzorib.github.io/loza/) z repozytorium `adamzorib/loza`. Punktem wyjścia była rewizja `ae5685bd2bb6ed42d983436b3b3feb88826b8587`. Przed zmianami porównano strony główną i narracyjną z publicznym wydaniem.
 
-## Publikacja na GitHub Pages
+## Publikacja przez Claude Code
 
-1. Rozpakuj archiwum. Utwórz na GitHubie repozytorium o nazwie np. `loza`. Jeżeli korzystasz z bezpłatnego konta GitHub Free, wybierz publiczne repozytorium.
-2. Prześlij zawartość rozpakowanego katalogu do głównego katalogu repozytorium. Obok siebie powinny się znaleźć `index.html`, `script.js`, `style.css` i katalog `assets`. Zatwierdź pliki w gałęzi `main`.
-3. Otwórz **Settings → Pages**. W sekcji **Build and deployment** wybierz **Source → Deploy from a branch**. Ustaw **main** i **/ (root)**, po czym kliknij **Save**.
-4. Adres opublikowanej strony znajdziesz w zakładce Pages po zakończeniu wdrożenia. Sprawdź, czy widać ilustrację i czy otwierają się skany.
+Rozpakuj ZIP obok lokalnego repozytorium. Otwórz Claude Code w repozytorium Łoży i przekaż mu poniższe polecenie.
 
-[Instrukcja GitHub Pages](https://docs.github.com/en/pages/getting-started-with-github-pages/configuring-a-publishing-source-for-your-github-pages-site)
+> Sprawdź remote, gałąź publikacji GitHub Pages, status katalogu i historię zmian od rewizji podanej w README aktualizacji. Porównaj pliki z sąsiednim folderem Loza-Kronika-2026-12-20. Scal jego zawartość w katalogu publikacji, tak by index.html pozostał na dotychczasowym poziomie. Uwzględnij .nojekyll, assets i narzedzia. Zachowaj nowsze i niezwiązane zmiany. Uruchom python3 narzedzia/sprawdz.py oraz node --check script.js. Obejrzyj git diff i sprawdź liczbę materiałów. Zatwierdź wyłącznie aktualizację kroniki i wypchnij na właściwą gałąź bez force push. Po wdrożeniu sprawdź stronę, opowiesc.html#obory, #trakt, #doc-spis164, #grodzisko i wyszukiwanie numeru 93 w bibliografii. Podaj adres i identyfikator commitu.
 
-## Rozbudowa kroniki
+## Zawartość wydania
 
-- Główna treść i przypisy znajdują się w `index.html`. Każdy rozdział ma własny element `article` z identyfikatorem. Zachowuj identyfikatory źródeł przy korektach. Odesłania w tekście mają atrybut `data-ref`.
-- Wyszukiwarka, mapa i przeglądarka skanów działają w `script.js`. Wygląd na telefonach, komputerach i wydrukach reguluje `style.css`.
-- Dołączono kopię tekstu w pliku `Kronika.md` oraz spis źródeł w `Zrodla.csv` z separatorem średnikowym i kodowaniem UTF-8. To materiały redakcyjne. Zmiany w nich trzeba też wprowadzić w HTML.
-- W dokumencie z 1360 r. użyto nazwy Bircholcze. W spisach z lat 1885, 1905 i 1910 wieś i obszar dworski mają oddzielne wiersze. Informację o spisie z 1925 r. zaczerpnięto z wydania z 1930 r. z uwzględnieniem późniejszych zmian granic.
-- Przy pozycjach oznaczonych „AKTA” sprawdzono opisy katalogowe. Wskazane teczki i zespół archiwalny to materiał do dalszych badań.
-- Podstronę o Biernatce przywołano w bibliografii oraz na mapie. Nie trzeba zmieniać ustawień obecnej strony. Aby odesłać z niej do kroniki Łoży, po publikacji osobnego repozytorium `loza` można dodać w jej nawigacji odnośnik `<a href="../loza/">Kronika Łoży</a>`.
+- Sześć części kroniki, 42 pozycje w czytelni, 93 wpisy bibliografii. Źródła 1–77 zachowały numery. Zachowano wszystkie dotychczasowe adresy sekcji oraz oryginalne grafiki. Sześć nowych plików JPG to pełne strony wydawnictw. W tekście wyświetlane są też fragmenty tych stron.
+- Opowieść liczy 16 rozdziałów, prolog i epilog, około 6500 słów. Przy tempie 190–215 słów na minutę daje to około 30–35 minut cichej lektury. Wersja tekstowa, bez nagrania.
+- Dwie mapy. Przy schemacie okolicy jest fragment dawnego arkusza z czterema punktami. W czytelni można powiększyć go bez oznaczeń. Działa wyszukiwanie w kronice pod Ctrl+K lub Cmd+K, osobno w źródłach po numerze, fragmencie opisu albo roku.
+
+## Zmiany w kronice
+
+- Spis z 1885 roku na czterech stronach, statystyka szkoły z 1927 roku i pełna strona leksykonu z 1930 roku. Czytelnia pokazuje wybrane fragmenty tabel. Powiększenie korzysta z całej strony.
+- Weryfikacja pozycji 13, 19, 22, 33, 40, 42 i 43 oraz uzupełnienia w pozycjach 14, 49 i 73. Pozycje 78–82 dotyczą szkół w Łoży i Raciniewie oraz obowiązków gospodarzy z Wyczechów. Pozycje 83–85 prowadzą do spisów powojennej gminy z siedzibą w Biskupnicy.
+- Prasa lokalna, wykaz dróg i ogłoszenia z lat 1974–2002, fundusz sołecki z grudnia 2026 roku oraz wypisy Bära z ksiąg sąsiedniego Raciniewa. Przy domniemanej transakcji z 1804 roku rozdzielono relację z późniejszego opracowania i nazwiska spotykane w wypisach.
+- Mapa ze wskazaniem młyna, dworu, grobowca i strzelnicy. Nowe rozdziały o osadnikach, oborach, doręczycielu, gruntach trzech wsi i uczniach chodzących na przystanek.
+
+## Granice ustaleń
+
+W aktach udostępnionych wyłącznie w formie opisów sprawdzono sygnatury i daty. Nie zidentyfikowano nazwisk pierwszych osadników w samej Łoży. Nie znaleziono relacji naocznego świadka z Łoży z 1945 roku. Prasowe ogłoszenia z 2000 roku nie potwierdzają sprzedaży. Plan funduszu sołeckiego nie potwierdza wykonania zadania. Katalog mapy pod numerem 37 pozostaje do weryfikacji. Fragment arkusza znajduje się w katalogu assets, opis kopii jest pod numerem 38.
+
+## Podgląd i aktualizacje
+
+Otwórz `index.html` lokalnie lub uruchom w katalogu strony `python3 -m http.server 8000`. Zasoby są lokalne. Internet jest potrzebny do otwierania zewnętrznych źródeł i sąsiednich kronik. Po zmianie faktów zaktualizuj obie wersje tekstu. Nowe pozycje bibliografii dopisuj na końcu.
+
+```sh
+python3 narzedzia/eksport.py
+python3 narzedzia/sprawdz.py
+node --check script.js
+```
+
+Pierwszy skrypt odświeża `Kronika.md` oraz `Zrodla.csv`. Drugi porównuje je ze stroną, kontroluje przypisy, łącza wewnętrzne, spis rozdziałów i galerię. Nie sprawdza działania obcych serwisów.
+
+## Autorstwo i materiały
+
 - Ilustracja z aleją klonową jest współczesną wizją wykonaną z użyciem AI. Mapa jest schematem. Pod każdym skanem umieszczono odesłanie do publikacji źródłowej. Zachowaj te podpisy przy dalszej redakcji.
 - Pliki krojów Cormorant Garamond, Lora i DM Sans są dostarczane z odpowiednimi licencjami OFL w katalogu `assets`.
-
-Wydanie drugie, grudzień 2026 r. Numery źródeł 1–77 są stałe. Nowe pozycje dopisuj na końcu. `Kronika.md` i `Zrodla.csv` odtwarza polecenie `python3 narzedzia/eksport.py`.
-
-Plik index.html umieszczony poza archiwum ZIP zawiera osadzone skany, kroje pisma i kod. Działa samodzielnie. W archiwum ZIP te elementy są rozdzielone do dalszej edycji.
-- `opowiesc.html` to narracyjna wersja kroniki do czytania ciągiem. Powtarza fakty z `index.html` i odsyła do jego przypisów (`index.html#ref-…`) i skanów (`index.html#doc-…`). Po każdej poprawce merytorycznej w kronice sprawdź, czy nie trzeba poprawić także opowieści.
