@@ -63,7 +63,7 @@ W zapisach z 1648 i 1682 roku wieś figuruje jako *Łoza*. Z pierwszych dziesię
 
 Dłuższy łańcuch właścicieli podaje maszynopis ewidencji parku z 1979 roku. Według niego do 1648 roku Łoża była połączona z Wyczechami, w drugiej połowie XVI wieku należała do M. Waldego, a w 1700 roku obie wsie miał Joachim Gottfried von Puttkammer. Autor nie wskazał źródeł. W części średniowiecznej myli się: odbiorcę nadania nazywa Tylikanem z Nakła i pisze o prawie rycerskim, gdy dokument mówi o prawie chełmińskim. Traktujemy więc te wiadomości jako tropy do sprawdzenia. [69](https://zabytek.pl/pl/obiekty/park-palacowy-862979) [1](https://kpbc.umk.pl/dlibra/publication/4307/edition/10318)
 
-O tym, jak mieszkańcy kilku wsi utrzymywali miejscowy kościół, opowiada późniejszy polski słownik. Proboszcz miał w Łoży dwie włóki ziemi. Osobno dwie morgi przeznaczono na samą świątynię. Do świadczeń dokładały się Raciniewo i Wyczechy. Według autora hasła mieszkańcy Wyczechów przestali je wnosić, gdy wystawili u siebie zbór. Autor nie podał daty tej zmiany. [7](https://dir.icm.edu.pl/pl/Slownik_geograficzny/Tom_V/762)
+O tym, jak mieszkańcy kilku wsi utrzymywali miejscowy kościół, opowiada późniejszy polski słownik. Proboszcz miał w Łoży dwie włóki ziemi. Osobno dwie morgi przeznaczono na samą świątynię. Do świadczeń dokładały się Raciniewo i Wyczechy. Według autora hasła mieszkańcy Wyczech przestali je wnosić, gdy wystawili u siebie zbór. Autor nie podał daty tej zmiany. [7](https://dir.icm.edu.pl/pl/Slownik_geograficzny/Tom_V/762)
 
 ### Dwa zapisy Christiana Donnera
 
@@ -156,7 +156,7 @@ Równolegle w źródłach pojawia się *Standesamt Loosen*. To urząd stanu cywi
 
 Początek aktu nr 1 w księdze zgonów z 1876 roku. Pełny dokument można odnaleźć w Skanotece w jednostce 1876c, plik 001.jpg. [16](https://metryki.genealodzy.pl/id5347)
 
-Kto stał za urzędowym podpisem? Jesienią 1884 roku zmarłego właściciela majątku Riecka z Wyczechów na stanowisku drugiego zastępcy urzędnika stanu cywilnego zastąpił Schmidt, przełożony obszaru dworskiego w Łoży. Informację ogłoszono w niemieckim dzienniku urzędowym. [18](https://pbc.gda.pl/Content/76306/Nr_48.pdf#page=2)
+Kto stał za urzędowym podpisem? Jesienią 1884 roku zmarłego właściciela majątku Riecka z Wyczech na stanowisku drugiego zastępcy urzędnika stanu cywilnego zastąpił Schmidt, przełożony obszaru dworskiego w Łoży. Informację ogłoszono w niemieckim dzienniku urzędowym. [18](https://pbc.gda.pl/Content/76306/Nr_48.pdf#page=2)
 
 Imiona podaje księga adresowa Leuchsa z 1885 roku. Pod Wyczechami zapisano Hermanna Riecka, pod Łożą panią Charlotte Rieck. Wpis o Hermannie był już wtedy nieaktualny albo dotyczył innego członka rodziny. Stopnia pokrewieństwa tych osób nie znamy. [55](https://archive.org/details/17524144128888bsb-11654085) [18](https://pbc.gda.pl/Content/76306/Nr_48.pdf#page=2)
 
@@ -210,14 +210,14 @@ Rok później w wykazie Bernharda Pompeckiego szkoła ma **dwie klasy, dwa etaty
 
 Numer 32 w wykazie szkół. Hauptlehrer oznacza głównego nauczyciela. Dalej, przy drugim stanowisku, brakuje nazwiska. [21](https://dlibra.bibliotekaelblaska.pl/Content/10211/PDF/34856_300.pdf#page=133)
 
-Patronem szkoły był według wykazu właściciel dóbr Rieck z Loosen, a szkolnym inspektorem na miejscu pastor Dieckmann z Olszanowa. Wpis o patronie budzi pytanie. Rieck z Wyczechów zmarł przed listopadem 1884 roku, a w 1885 roku dobra w Łoży miała Charlotte Rieck. Wykaz mógł powtórzyć starsze dane albo wymienić innego członka rodziny. Nabór z 1886 roku i zapis z 1887 roku pokazują kłopot z obsadą drugiego stanowiska w dwóch różnych chwilach. Ktoś mógł w międzyczasie przyjąć tę pracę i odejść. Nie wiemy również, z których wsi przychodziły wszystkie dzieci. [21](https://dlibra.bibliotekaelblaska.pl/Content/10211/PDF/34856_300.pdf#page=133) [20](https://pbc.gda.pl/Content/75749/Nr_022.pdf#page=8) [18](https://pbc.gda.pl/Content/76306/Nr_48.pdf#page=2) [55](https://archive.org/details/17524144128888bsb-11654085)
+Patronem szkoły był według wykazu właściciel dóbr Rieck z Loosen, a szkolnym inspektorem na miejscu pastor Dieckmann z Olszanowa. Wpis o patronie budzi pytanie. Rieck z Wyczech zmarł przed listopadem 1884 roku, a w 1885 roku dobra w Łoży miała Charlotte Rieck. Wykaz mógł powtórzyć starsze dane albo wymienić innego członka rodziny. Nabór z 1886 roku i zapis z 1887 roku pokazują kłopot z obsadą drugiego stanowiska w dwóch różnych chwilach. Ktoś mógł w międzyczasie przyjąć tę pracę i odejść. Nie wiemy również, z których wsi przychodziły wszystkie dzieci. [21](https://dlibra.bibliotekaelblaska.pl/Content/10211/PDF/34856_300.pdf#page=133) [20](https://pbc.gda.pl/Content/75749/Nr_022.pdf#page=8) [18](https://pbc.gda.pl/Content/76306/Nr_48.pdf#page=2) [55](https://archive.org/details/17524144128888bsb-11654085)
 
 > **Dwa pytania do archiwum**  
 > Ile zarabiał nauczyciel i kto uczył po Krammie? W Pile pod numerem 5629 skatalogowano dokumenty uposażenia z lat 1868–1907. Sąsiednia jednostka 5628 obejmuje sprawy nauczania i personelu z lat 1901–1942. Pod numerem 5630 znajdziemy ciąg dalszy spraw płacowych z lat 1907–1922, z materiałem datowanym też na rok 1883. [22](https://www.szukajwarchiwach.gov.pl/seria?_Seria_cur=27&_Seria_delta=100&_Seria_id_serii=486204&_Seria_nameofjsp=jednostki&_Seria_resetCur=false&p_p_id=Seria&p_p_lifecycle=0&p_p_mode=view&p_p_state=normal)
 
 ### Kto jeszcze utrzymywał szkołę?
 
-W podręczniku z 1868 roku przy Raciniewie wpisano w rubryce związku szkolnego Loosen. Druga droga prowadzi do Wyczechów. W latach 1873–1877 prowadzono sprawę zniesienia świadczeń w naturze, które miejscowi mieli oddawać katolickiej parafii w Czarnem i ewangelickiej szkole w Łoży. Osobne akta komisji z lat 1879–1882 dotyczą obciążeń właścicieli gruntów z Wyczechów na rzecz tej szkoły. W inwentarzu w Pile to pozycje 12464 i 12466. [14](https://upload.wikimedia.org/wikipedia/commons/f/f8/Topographisch-statistisches_Handbuch_f%C3%BCr_den_Regierungsbezirk_Marienwerder._Nach_amtlichen_Quellen_im_Auftrage_der_K%C3%B6niglichen_Regierung_%28IA_bub_gb_cQMrAQAAMAAJ%29.pdf#page=222) [78](https://www.szukajwarchiwach.gov.pl/en/seria?_Seria_cur=6&_Seria_delta=100&_Seria_id_serii=486310&_Seria_nameofjsp=jednostki&_Seria_resetCur=false&p_p_id=Seria&p_p_lifecycle=0&p_p_mode=view&p_p_state=normal)
+W podręczniku z 1868 roku przy Raciniewie wpisano w rubryce związku szkolnego Loosen. Druga droga prowadzi do Wyczech. W latach 1873–1877 prowadzono sprawę zniesienia świadczeń w naturze, które miejscowi mieli oddawać katolickiej parafii w Czarnem i ewangelickiej szkole w Łoży. Osobne akta komisji z lat 1879–1882 dotyczą obciążeń właścicieli gruntów z Wyczech na rzecz tej szkoły. W inwentarzu w Pile to pozycje 12464 i 12466. [14](https://upload.wikimedia.org/wikipedia/commons/f/f8/Topographisch-statistisches_Handbuch_f%C3%BCr_den_Regierungsbezirk_Marienwerder._Nach_amtlichen_Quellen_im_Auftrage_der_K%C3%B6niglichen_Regierung_%28IA_bub_gb_cQMrAQAAMAAJ%29.pdf#page=222) [78](https://www.szukajwarchiwach.gov.pl/en/seria?_Seria_cur=6&_Seria_delta=100&_Seria_id_serii=486310&_Seria_nameofjsp=jednostki&_Seria_resetCur=false&p_p_id=Seria&p_p_lifecycle=0&p_p_mode=view&p_p_state=normal)
 
 Jesienią 1904 roku prasa informowała już o nadzorze nad nową szkołą w Raciniewie, a w styczniu następnego roku o poszukiwaniu tam nauczyciela. W 1911 roku P. Gehrke nadal umieszczał Łożę wśród szkół z dwoma nauczycielami. W statystyce na 1 maja 1927 roku policzono w Łoży 18 chłopców i 39 dziewcząt. Różnica między 182 uczniami w 1887 roku a 57 po czterdziestu latach dotyczy całej szkoły. Ile dzieci pochodziło z samej Łoży, wciąż nie wiadomo. [21](https://dlibra.bibliotekaelblaska.pl/Content/10211/PDF/34856_300.pdf#page=133) [79](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77539808/page/n1/mode/1up) [80](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77549500/page/n2/mode/1up) [81](https://pbc.gda.pl/Content/79781/Od_17240_8_1911.pdf#page=89) [82](https://archive.org/details/dlibra.bibliotekaelblaska.pl.KD.2791.2_300.1137143112)
 
@@ -421,7 +421,7 @@ Uchwałą z 5 października 1954 roku Wojewódzka Rada Narodowa w Koszalinie utw
 
 Punkt 3 wylicza pięć dotychczasowych gromad gminy Łoża. Trzy pozostałe z punktu 4 utworzyły gromadę Międzybórz. [65](https://archive.org/details/jbc.bj.uj.edu.pl.0018_NDIGCZAS038477_106109773)
 
-Na przełomie 1959 i 1960 roku do Wyczechów dołączono Biernatkę. Uchwała wojewódzkiej rady z 30 września 1959 roku weszła w życie 31 grudnia, opracowanie Żurawskiego podaje 1 stycznia 1960 roku. Uchwałą z 29 września 1971 roku zniesiono gromady Wyczechy i Sierpowo i utworzono z nich gromadę Czarne. Zalesie i Gockowo przeszły wtedy do gromady Rzeczenica. Nowy podział obowiązywał od początku 1972 roku. 9 grudnia 1972 roku rada utworzyła gminę Czarne z dziewięciu sołectw. Jest wśród nich sołectwo Wyczechy, osobnego sołectwa Łoża nie ma. Gminy zaczęły działać z początkiem 1973 roku. [66](https://archive.org/details/jbc.bj.uj.edu.pl.0011_NDIGCZAS038477_106109977) [46](https://bazhum.muzhp.pl/media/texts/supskie-studia-historyczne/1993-tom-2/slupskie_studia_historyczne-r1993-t2-s155-162.pdf#page=6) [67](https://archive.org/details/jbc.bj.uj.edu.pl.0010_NDIGCZAS038527_106118410) [68](https://archive.org/details/jbc.bj.uj.edu.pl.0014_NDIGCZAS038527_106118430)
+Na przełomie 1959 i 1960 roku do Wyczech dołączono Biernatkę. Uchwała wojewódzkiej rady z 30 września 1959 roku weszła w życie 31 grudnia, opracowanie Żurawskiego podaje 1 stycznia 1960 roku. Uchwałą z 29 września 1971 roku zniesiono gromady Wyczechy i Sierpowo i utworzono z nich gromadę Czarne. Zalesie i Gockowo przeszły wtedy do gromady Rzeczenica. Nowy podział obowiązywał od początku 1972 roku. 9 grudnia 1972 roku rada utworzyła gminę Czarne z dziewięciu sołectw. Jest wśród nich sołectwo Wyczechy, osobnego sołectwa Łoża nie ma. Gminy zaczęły działać z początkiem 1973 roku. [66](https://archive.org/details/jbc.bj.uj.edu.pl.0011_NDIGCZAS038477_106109977) [46](https://bazhum.muzhp.pl/media/texts/supskie-studia-historyczne/1993-tom-2/slupskie_studia_historyczne-r1993-t2-s155-162.pdf#page=6) [67](https://archive.org/details/jbc.bj.uj.edu.pl.0010_NDIGCZAS038527_106118410) [68](https://archive.org/details/jbc.bj.uj.edu.pl.0014_NDIGCZAS038527_106118430)
 
 ### W jednej teczce z Grodziskiem
 
@@ -439,7 +439,7 @@ Gminny program opieki nad zabytkami z 2015 roku datuje założenie parku na koni
 
 ### Co miało powstać w dawnych oborach?
 
-21 sierpnia 1974 roku regionalny dziennik opisywał zmianę w gospodarstwach skupionych wokół Wyczechów. Wyczechy miały się zajmować hodowlą bydła, Zalesie hodowlą owiec. Łoży przypadł chów trzody chlewnej. Na miejscu stały już dwie chlewnie. Dwie kolejne tuczarnie planowano urządzić w dawnych oborach. Na razie nie udało się wskazać tych dwóch konkretnych budynków na planie folwarku. [86](https://bibliotekacyfrowa.eu/Content/74785/mPDF/80296.pdf#page=5) [69](https://zabytek.pl/pl/obiekty/park-palacowy-862979)
+21 sierpnia 1974 roku regionalny dziennik opisywał zmianę w gospodarstwach skupionych wokół Wyczech. Wyczechy miały się zajmować hodowlą bydła, Zalesie hodowlą owiec. Łoży przypadł chów trzody chlewnej. Na miejscu stały już dwie chlewnie. Dwie kolejne tuczarnie planowano urządzić w dawnych oborach. Na razie nie udało się wskazać tych dwóch konkretnych budynków na planie folwarku. [86](https://bibliotekacyfrowa.eu/Content/74785/mPDF/80296.pdf#page=5) [69](https://zabytek.pl/pl/obiekty/park-palacowy-862979)
 
 ### Dokąd prowadziła aleja klonów
 
@@ -449,7 +449,7 @@ Ten opis ma konkretną datę. Przy porównywaniu ze współczesnymi zdjęciami w
 
 Dziś w Łoży nie ma kościoła ani kaplicy. Wieś należy do parafii Świętej Rodziny w Bińczu, erygowanej w 1974 roku. Najbliższy kościół filialny stoi w Wyczechach. [72](https://diecezjakoszalin.pl/parafia/szczegoly/42/swietej-rodziny-bincze) [77](https://adamzorib.github.io/bincze/)
 
-### Listonosz z Wyczechów
+### Listonosz z Wyczech
 
 W wykazie dróg z 1988 roku cztery kolejne numery prowadzą do Łoży lub z niej wychodzą. Numer 39 06 123 Z zaczynał się przy drodze 39 476. Dalej zapisano drogi z Gockowa i Zalesia, wreszcie pod numerem 39 06 126 Z drogę z Łoży do Raciniewa. [87](https://bibliotekacyfrowa.eu/Content/434/465.pdf#page=11)
 
@@ -471,7 +471,7 @@ W raporcie gminy za 2025 rok Łoża ma już własny wiersz w tabeli dowozów do 
 
 W lipcu 2024 roku grupa mieszkańców złożyła wniosek o podział wspólnego sołectwa Wyczechy–Łoża. 9 września burmistrz zarządził konsultacje. Podczas głosowania 29 października za rozdzieleniem wsi opowiedziały się 42 osoby, 36 było przeciw. Według relacji Weekend FM frekwencja w całym sołectwie wyniosła 13,5 procent. [48](https://bip.czarne.pl/dokumenty/7855) [49](https://rada.czarne.pl/pliki/czarne/zalaczniki/340/protokol-z-obrad-xvii-sesji-rm-w-czarnem.pdf#page=5) [50](https://weekendfm.pl/?n=120540&slug=wyczechy-i-oza-w-gminie-czarne-nadal-beda-tworzyc-jedno-soectwo-radni-nie-zgodzili-sie-na-podzia)
 
-Wspólne sołectwo ma oparcie w statucie z 2007 roku. Jego pierwszy paragraf wymienia dwie miejscowości, Wyczechy i Łożę. Na sesji padły też liczby, których nie ma w urzędowym ogłoszeniu wyników. Według wypowiedzi zapisanych w protokole w Łoży uprawnione do głosowania były 72 osoby, w Wyczechach 536. Z Łoży głosowały 24 osoby, z Wyczechów 58. To łącznie 82 z 608 uprawnionych, czyli 13,5 procent. [71](https://bip.czarne.pl/dokumenty/5638) [49](https://rada.czarne.pl/pliki/czarne/zalaczniki/340/protokol-z-obrad-xvii-sesji-rm-w-czarnem.pdf#page=5)
+Wspólne sołectwo ma oparcie w statucie z 2007 roku. Jego pierwszy paragraf wymienia dwie miejscowości, Wyczechy i Łożę. Na sesji padły też liczby, których nie ma w urzędowym ogłoszeniu wyników. Według wypowiedzi zapisanych w protokole w Łoży uprawnione do głosowania były 72 osoby, w Wyczechach 536. Z Łoży głosowały 24 osoby, z Wyczech 58. To łącznie 82 z 608 uprawnionych, czyli 13,5 procent. [71](https://bip.czarne.pl/dokumenty/5638) [49](https://rada.czarne.pl/pliki/czarne/zalaczniki/340/protokol-z-obrad-xvii-sesji-rm-w-czarnem.pdf#page=5)
 
 Podane przez radio liczby głosów za i przeciw sumują się do 78. Liczby podane przez radnego Ireneusza Raplisa dają łącznie 82 uczestników. Różnicy czterech osób nie da się wyjaśnić samym porównaniem tych liczb. [49](https://rada.czarne.pl/pliki/czarne/zalaczniki/340/protokol-z-obrad-xvii-sesji-rm-w-czarnem.pdf#page=5) [50](https://weekendfm.pl/?n=120540&slug=wyczechy-i-oza-w-gminie-czarne-nadal-beda-tworzyc-jedno-soectwo-radni-nie-zgodzili-sie-na-podzia)
 
@@ -523,7 +523,7 @@ Wybierz datę, żeby przejść do odpowiedniego miejsca w kronice.
 
 **1868** — Opis Łoży w urzędowym podręczniku statystycznym. [14](https://upload.wikimedia.org/wikipedia/commons/f/f8/Topographisch-statistisches_Handbuch_f%C3%BCr_den_Regierungsbezirk_Marienwerder._Nach_amtlichen_Quellen_im_Auftrage_der_K%C3%B6niglichen_Regierung_%28IA_bub_gb_cQMrAQAAMAAJ%29.pdf#page=222)
 
-**1873–1882** — Obowiązki właścicieli gruntów z Wyczechów wobec szkoły w Łoży. [78](https://www.szukajwarchiwach.gov.pl/en/seria?_Seria_cur=6&_Seria_delta=100&_Seria_id_serii=486310&_Seria_nameofjsp=jednostki&_Seria_resetCur=false&p_p_id=Seria&p_p_lifecycle=0&p_p_mode=view&p_p_state=normal)
+**1873–1882** — Obowiązki właścicieli gruntów z Wyczech wobec szkoły w Łoży. [78](https://www.szukajwarchiwach.gov.pl/en/seria?_Seria_cur=6&_Seria_delta=100&_Seria_id_serii=486310&_Seria_nameofjsp=jednostki&_Seria_resetCur=false&p_p_id=Seria&p_p_lifecycle=0&p_p_mode=view&p_p_state=normal)
 
 **18 VI 1874** — Powstaje okręg administracyjny Loosen. [15](https://www.territorial.de/pommern/schlocha/loosen.htm)
 
@@ -591,7 +591,7 @@ Wybierz datę, żeby przejść do odpowiedniego miejsca w kronice.
 
 **V–VI 2000** — Dwa ogłoszenia przetargowe. Grunty w trzech obrębach. [89](https://bibliotekacyfrowa.eu/Content/15506/PDF/8609-0001.pdf#page=12) [90](https://www.bibliotekacyfrowa.eu/Content/15558/PDF/8637-0001.pdf#page=10)
 
-**8 II 2002** — Rodzice zabiegają o dowóz dzieci do Wyczechów. [91](https://bibliotekacyfrowa.eu/Content/15407/15106-0001.pdf#page=7)
+**8 II 2002** — Rodzice zabiegają o dowóz dzieci do Wyczech. [91](https://bibliotekacyfrowa.eu/Content/15407/15106-0001.pdf#page=7)
 
 **29 X 2024** — Konsultacje w sprawie oddzielnego sołectwa. [49](https://rada.czarne.pl/pliki/czarne/zalaczniki/340/protokol-z-obrad-xvii-sesji-rm-w-czarnem.pdf#page=5) [50](https://weekendfm.pl/?n=120540&slug=wyczechy-i-oza-w-gminie-czarne-nadal-beda-tworzyc-jedno-soectwo-radni-nie-zgodzili-sie-na-podzia)
 
@@ -1089,7 +1089,7 @@ Daty publikacji odróżniamy od dat opisanych wydarzeń. Przy jednostkach oznacz
    Cz. 2, s. 74, obraz 81, wiersz 247. Podział uczniów szkoły w Loosen według płci. Internet Archive, zbiory Biblioteki Elbląskiej. Tabela. — Sprawdzono na obrazie strony · XII 2026
 
 83. [Łoża i Grodzisko · 1948–1949](https://www.szukajwarchiwach.gov.pl/seria?_Seria_id_serii=434531&_Seria_nameofjsp=jednostki&p_p_id=Seria&p_p_lifecycle=0&p_p_mode=view&p_p_state=normal) · AKTA  
-   Archiwum Państwowe w Koszalinie, Oddział w Słupsku. 27/804/0/1.1/4. Zestawienia dla dwóch gromad. Dla Olszowa i Raciniewa jednostka 6, dla Wyczechów i Zalesia jednostka 7. — Opis archiwalny, bez skanów · XII 2026
+   Archiwum Państwowe w Koszalinie, Oddział w Słupsku. 27/804/0/1.1/4. Zestawienia dla dwóch gromad. Dla Olszowa i Raciniewa jednostka 6, dla Wyczech i Zalesia jednostka 7. — Opis archiwalny, bez skanów · XII 2026
 
 84. [Gmina Łoża · rolnictwo i osadnictwo](https://www.szukajwarchiwach.gov.pl/seria?_Seria_id_serii=434529&_Seria_nameofjsp=jednostki&p_p_id=Seria&p_p_lifecycle=0&p_p_mode=view&p_p_state=normal) · AKTA  
    Dział Gospodarki Gminnej. 27/804/0/1.3/25 i 26 z 1948 roku oraz 28 z 1949 roku. Wykazy osadników rolnych, spis zwierząt, użytki i zasiewy. Zasięg gminny. — Opis archiwalny, bez skanów · XII 2026
@@ -1113,7 +1113,7 @@ Daty publikacji odróżniamy od dat opisanych wydarzeń. Przy jednostkach oznacz
    „Głos Pomorza”, s. 10. Ogłoszenie na 18 lipca. Podział 633,22 ha na trzy obręby, wycena i zabudowania. — Odczyt tekstu cyfrowego · XII 2026
 
 91. [Kto dowiezie dzieci · 8 II 2002](https://bibliotekacyfrowa.eu/Content/15407/15106-0001.pdf#page=7) · PL  
-   „Głos Pomorza”, wydanie słupskie, obraz 7, podpis RAM. Uczniowie z Łoży w drodze do Wyczechów i Czarnego. — Odczyt tekstu cyfrowego · XII 2026
+   „Głos Pomorza”, wydanie słupskie, obraz 7, podpis RAM. Uczniowie z Łoży w drodze do Wyczech i Czarnego. — Odczyt tekstu cyfrowego · XII 2026
 
 92. [Zarządzenie nr 0050.141.2026 z 4 XII 2026](https://bip.czarne.pl/pobierz/14108#page=6) · PL  
    Czarne. Fundusz sołecki, sołectwo Wyczechy i zadanie dotyczące placu zabaw w Łoży. Plan wydatków. — Sprawdzono na obrazie strony · XII 2026

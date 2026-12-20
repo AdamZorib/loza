@@ -17,7 +17,7 @@ Rozpakuj ZIP obok lokalnego repozytorium. Otwórz Claude Code w repozytorium Ło
 ## Zmiany w kronice
 
 - Spis z 1885 roku na czterech stronach, statystyka szkoły z 1927 roku i pełna strona leksykonu z 1930 roku. Czytelnia pokazuje wybrane fragmenty tabel. Powiększenie korzysta z całej strony.
-- Weryfikacja pozycji 13, 19, 22, 33, 40, 42 i 43 oraz uzupełnienia w pozycjach 14, 49 i 73. Pozycje 78–82 dotyczą szkół w Łoży i Raciniewie oraz obowiązków gospodarzy z Wyczechów. Pozycje 83–85 prowadzą do spisów powojennej gminy z siedzibą w Biskupnicy.
+- Weryfikacja pozycji 13, 19, 22, 33, 40, 42 i 43 oraz uzupełnienia w pozycjach 14, 49 i 73. Pozycje 78–82 dotyczą szkół w Łoży i Raciniewie oraz obowiązków gospodarzy z Wyczech. Pozycje 83–85 prowadzą do spisów powojennej gminy z siedzibą w Biskupnicy.
 - Prasa lokalna, wykaz dróg i ogłoszenia z lat 1974–2002, fundusz sołecki z grudnia 2026 roku oraz wypisy Bära z ksiąg sąsiedniego Raciniewa. Przy domniemanej transakcji z 1804 roku rozdzielono relację z późniejszego opracowania i nazwiska spotykane w wypisach.
 - Mapa ze wskazaniem młyna, dworu, grobowca i strzelnicy. Nowe rozdziały o osadnikach, oborach, doręczycielu, gruntach trzech wsi i uczniach chodzących na przystanek.
 
