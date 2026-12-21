@@ -279,7 +279,7 @@ Relacja z listopada 1900 roku. Wzmianka dotyczy zasad stosowanych w Szczecinku. 
 
 W księdze adresowej majątków z 1903 roku nazwisko Gause stoi na prawej stronie rozkładówki. Po lewej zapisano, nad czym sprawował pieczę. Z 866 hektarów aż 475 stanowiła ziemia orna z ogrodami, 349 zajmował las, 14 łąki, a 11 pastwiska. Pozostałe 17 hektarów przypisano do wspólnej rubryki z nieużytkami, podwórzami i drogami. [27](https://archive.org/details/WestPrussia-AddressBooks)
 
-W oborach i stajniach spisano 23 konie, 83 sztuki bydła, w tym 47 krów, a także 80 świń. Największe stado liczyło **557 owiec**. Na końcu wiersza pojawia się słowo *Stärkefabrik*. W majątku działała krochmalnia. [27](https://archive.org/details/WestPrussia-AddressBooks)
+W oborach i stajniach spisano 23 konie, 83 sztuki bydła, w tym 47 krów, a także 80 świń. Największe stado liczyło **557 owiec**. Na końcu wiersza pojawia się słowo *Stärkefabrik*. W majątku działała krochmalnia. Czysty dochód gruntowy wyceniono na 3015 marek. Jako pocztę i stację księga podaje Czarne, osiem i pół kilometra od dworu. [27](https://archive.org/details/WestPrussia-AddressBooks)
 
 Księga adresowa Rzeszy z 1906 roku pokazuje wieś od strony handlu. Przy Loosen wymienia 299 mieszkańców, kasę oszczędnościowo-pożyczkową, dwie gospody, Karla Dennina i W. Klaffkego, sklep Isidora Rosenberga, młyn Gustava Grotha i krochmalnię dr. Gausego. W wykazie dóbr tego samego tomu właściciel ma imię Max. Te wpisy znamy z tekstu rozpoznanego maszynowo. [61](https://archive.org/details/Posen)
 
