@@ -11,7 +11,7 @@ Rozpakuj ZIP obok lokalnego repozytorium. Otwórz Claude Code w repozytorium Ło
 ## Zawartość wydania
 
 - Sześć części kroniki, 42 pozycje w czytelni, 93 wpisy bibliografii. Źródła 1–77 zachowały numery. Zachowano wszystkie dotychczasowe adresy sekcji oraz oryginalne grafiki. Sześć nowych plików JPG to pełne strony wydawnictw. W tekście wyświetlane są też fragmenty tych stron.
-- Opowieść liczy 16 rozdziałów, prolog i epilog, około 6500 słów. Przy tempie 190–215 słów na minutę daje to około 30–35 minut cichej lektury. Wersja tekstowa, bez nagrania.
+- Opowieść liczy 16 rozdziałów, prolog i epilog, około 6500 słów. Przy tempie 190–215 słów na minutę daje to około 30–35 minut cichej lektury. Opowieści można też posłuchać: odtwarzacz na stronie czyta nagrania z katalogu `audio/` (18 plików); po zmianie tekstu rozdziału jego nagranie trzeba wykonać ponownie.
 - Dwie mapy. Przy schemacie okolicy jest fragment dawnego arkusza z czterema punktami. W czytelni można powiększyć go bez oznaczeń. Działa wyszukiwanie w kronice pod Ctrl+K lub Cmd+K, osobno w źródłach po numerze, fragmencie opisu albo roku.
 
 ## Zmiany w kronice
