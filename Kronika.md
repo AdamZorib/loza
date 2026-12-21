@@ -269,7 +269,7 @@ Kiedy baron von der Goltz z Bińcza wyprowadził się z powiatu, zwolniło się 
 
 Niemiecki tytuł notatki zapowiada starania o urząd landrata. Pierwsze zdanie donosi o obsadzeniu innego miejsca, w sejmiku powiatowym. [25](https://kpbc.umk.pl/Content/163280/PDF/KM_01427_1900_015.pdf#page=2)
 
-Jeszcze w tym samym roku Gause pojawił się w prasie przy okazji dyskusji o cenie zboża. Na zjeździe rolników w Człuchowie mówiono o wspólnych magazynach. W odpowiedzi na pytanie dr. Gausego z Łoży von Hertzberg objaśnił, jak działa spółdzielnia w Szczecinku. Przy odbiorze ziarna wypłacała rolnikowi zadatek, a rozliczała się z nim pod koniec roku obrachunkowego. [26](https://archive.org/details/kpbc.umk.pl.KM_02475_1900_278_260969/page/n1/mode/1up)
+Jeszcze w tym samym roku Gause pojawił się w prasie przy okazji dyskusji o cenie zboża. Na zjeździe rolników w Człuchowie mówiono o wspólnych magazynach. W odpowiedzi na pytanie dr. Gausego z Łoży von Hertzberg objaśnił, jak działa spółdzielnia w Szczecinku. Zaliczek nie wypłacała, do tego miały służyć kasy pożyczkowe. Przy odbiorze ziarna wypłacała rolnikowi zadatek, a rozliczała się z nim pod koniec roku obrachunkowego. [26](https://archive.org/details/kpbc.umk.pl.KM_02475_1900_278_260969/page/n1/mode/1up)
 
 ![Kiedy rolnik otrzymywał zapłatę?](assets/zboze.webp)
 
@@ -451,7 +451,7 @@ Dziś w Łoży nie ma kościoła ani kaplicy. Wieś należy do parafii Świętej
 
 ### Listonosz z Wyczech
 
-W wykazie dróg z 1988 roku cztery kolejne numery prowadzą do Łoży lub z niej wychodzą. Numer 39 06 123 Z zaczynał się przy drodze 39 476. Dalej zapisano drogi z Gockowa i Zalesia, wreszcie pod numerem 39 06 126 Z drogę z Łoży do Raciniewa. [87](https://bibliotekacyfrowa.eu/Content/434/465.pdf#page=11)
+W wykazie dróg zakładowych, ogłoszonym w lipcu 1988 roku, Łoża występuje sześć razy. Cztery kolejne numery należały do PGR Wyczechy. Numer 39 06 123 Z zaczynał się przy drodze 39 476. Dalej zapisano drogi z Gockowa i Zalesia, wreszcie pod numerem 39 06 126 Z drogę z Łoży do Raciniewa. Dwiema dalszymi, z Łoży do drogi 201 i z Łoży do Biernatki, zarządzało Nadleśnictwo Człuchów. [87](https://bibliotekacyfrowa.eu/Content/434/465.pdf#page=11)
 
 W lipcu 1994 roku inną mapę okolicy nakreślił „Głos Czarnego”. Obsługiwane przez pocztę w Wyczechach wsie to także Domisław, Nadziejewo i Łoża. Ta ostatnia była najmniejsza, miała według gazety 108 mieszkańców. Doręczycielem był Dariusz Kownacki. Naczelniczka Teresa Słyk tłumaczyła, że na życzenie można było dostać do domu prasę i część artykułów pierwszej potrzeby. Taka usługa przydawała się szczególnie osobom starszym i samotnym. [88](https://bibliotekacyfrowa.eu/Content/27227/29238-0001.pdf#page=6)
 
@@ -459,11 +459,11 @@ W lipcu 1994 roku inną mapę okolicy nakreślił „Głos Czarnego”. Obsługi
 
 Po likwidacji PGR Wyczechy Agencja Własności Rolnej Skarbu Państwa wystawiła na sprzedaż nieruchomość o nazwie „Łoża”. W obrębie Łoża leżało pięć działek o numerach **25/3, 42/3, 81, 83/11 i 95/2**. W 2000 roku figurowały w księdze wieczystej nr 21179 w Człuchowie. Miały razem 201,63 ha. Więcej ziemi leżało w obrębie Raciniewo, 357,62 ha. Na Biernatkę przypadało 73,97 ha. Łącznie oferowano 633,22 ha wraz z zabudowaniami. [89](https://bibliotekacyfrowa.eu/Content/15506/PDF/8609-0001.pdf#page=12) [90](https://www.bibliotekacyfrowa.eu/Content/15558/PDF/8637-0001.pdf#page=10)
 
-24 maja 2000 roku ogłoszono cenę wywoławczą za całość w wysokości 1 021 300 zł. Przetarg wyznaczono na 12 czerwca. W wydaniu z 29 czerwca cenę obniżono do 729 500 zł, a termin ustalono na 18 lipca. W obu ogłoszeniach przetarg nosi numer trzeci. Żadne z nich nie podaje, czy doszło do sprzedaży. [89](https://bibliotekacyfrowa.eu/Content/15506/PDF/8609-0001.pdf#page=12) [90](https://www.bibliotekacyfrowa.eu/Content/15558/PDF/8637-0001.pdf#page=10)
+Pierwsze znane nam ogłoszenie, z 28 marca 2000 roku, zapowiadało na 14 kwietnia drugi przetarg z ceną 1 459 000 zł. Przytacza je [Kronika Biernatki](https://adamzorib.github.io/biernatka/). 24 maja 2000 roku ogłoszono cenę wywoławczą za całość w wysokości 1 021 300 zł. Przetarg wyznaczono na 12 czerwca. W wydaniu z 29 czerwca cenę obniżono do 729 500 zł, a termin ustalono na 18 lipca. W obu ogłoszeniach przetarg nosi numer trzeci. Żadne z nich nie podaje, czy doszło do sprzedaży. [89](https://bibliotekacyfrowa.eu/Content/15506/PDF/8609-0001.pdf#page=12) [90](https://www.bibliotekacyfrowa.eu/Content/15558/PDF/8637-0001.pdf#page=10)
 
 ### Piechotą do autobusu
 
-8 lutego 2002 roku „Głos Pomorza” opisał drogę osiemnaściorga uczniów z Łoży. Młodsi szli do podstawówki w Wyczechach. Starsi docierali tam na autobus do gimnazjum w Czarnem. O dowóz upominał się radny Dariusz Koniecki. Burmistrz Jan Zieniuk mówił, że nie znalazł chętnego do przewozu dzieci mikrobusem za cenę, którą gmina mogła zaakceptować. [91](https://bibliotekacyfrowa.eu/Content/15407/15106-0001.pdf#page=7)
+8 lutego 2002 roku „Głos Pomorza” opisał drogę osiemnaściorga uczniów z Łoży. Młodsi szli do podstawówki w Wyczechach. Starsi docierali tam na autobus do gimnazjum w Czarnem. O dowóz upominał się radny Dariusz Kojnecki. Burmistrz Jan Zieniuk mówił, że nie znalazł chętnego do przewozu dzieci mikrobusem za cenę, którą gmina mogła zaakceptować. [91](https://bibliotekacyfrowa.eu/Content/15407/15106-0001.pdf#page=7)
 
 W raporcie gminy za 2025 rok Łoża ma już własny wiersz w tabeli dowozów do podstawówki w Wyczechach. 30 września 2024 roku dowożono z niej dziesięcioro dzieci, rok później dziewięcioro. Liczby z gazety i z raportu dotyczą różnych grup uczniów. Kiedy rozpoczęły się kursy, pozostaje do ustalenia. [73](https://bip.czarne.pl/dokumenty/8768) [91](https://bibliotekacyfrowa.eu/Content/15407/15106-0001.pdf#page=7)
 
@@ -583,7 +583,7 @@ Wybierz datę, żeby przejść do odpowiedniego miejsca w kronice.
 
 **1976–1989** — Pałac pustoszeje, a potem zostaje rozebrany. [69](https://zabytek.pl/pl/obiekty/park-palacowy-862979)
 
-**11 VII 1988** — Wykaz dróg łączy wieś m.in. z Raciniewem i Zalesiem. [87](https://bibliotekacyfrowa.eu/Content/434/465.pdf#page=11)
+**11 VII 1988** — Wykaz dróg zakładowych łączy wieś m.in. z Raciniewem i Zalesiem. [87](https://bibliotekacyfrowa.eu/Content/434/465.pdf#page=11)
 
 **30 IX 1992** — Dokumentacja dawnego cmentarza ewangelickiego. [47](https://zabytek.pl/pl/obiekty/cmentarz-ewangelicki-694632/dokumenty/PL.1.9.ZIPOZ.NID_N_22_EN.113398/1)
 
@@ -646,7 +646,7 @@ Wybierz datę, żeby przejść do odpowiedniego miejsca w kronice.
 
 **Słyk, Teresa** — Naczelniczka poczty w Wyczechach, 1994.
 
-**Koniecki, Dariusz** — Radny zabiegający o dowóz dzieci, 2002.
+**Kojnecki, Dariusz** — Radny zabiegający o dowóz dzieci, 2002.
 
 **Zieniuk, Jan** — Burmistrz Czarnego, 2002.
 
@@ -672,7 +672,7 @@ Wybierz datę, żeby przejść do odpowiedniego miejsca w kronice.
 
 **Jonsen** — Nazwisko przy telefonie zarządu dóbr.
 
-**Kiełpińscy** — Sprzedali majątek w 1804 roku.
+**Kiełpińscy** — Według późniejszego opisu pałacu mieli sprzedać majątek w 1804 roku.
 
 **Kniprode, Winrich von** — Wystawca przywileju z 1360 roku.
 
@@ -1101,7 +1101,7 @@ Daty publikacji odróżniamy od dat opisanych wydarzeń. Przy jednostkach oznacz
    „Głos Koszaliński” / „Głos Słupski”, nr 233, s. 5. Gospodarstwa w Łoży, Zalesiu i Wyczechach. Dwie chlewnie i projekt przebudowy obór. — Odczyt tekstu cyfrowego · XII 2026
 
 87. [Drogi w gminie Czarne · 11 VII 1988](https://bibliotekacyfrowa.eu/Content/434/465.pdf#page=11) · PL  
-   Dziennik Urzędowy Województwa Słupskiego, obraz 11, poz. 26–29. Oznaczenia historyczne. — Odczyt tekstu cyfrowego · XII 2026
+   Dziennik Urzędowy Województwa Słupskiego, obraz 11, wiersze 12, 14 i 26–29. Wykaz dróg zakładowych, oznaczenia historyczne. — Sprawdzono na skanie · XII 2026
 
 88. [Ludzie listy piszą… · 27 VII 1994](https://bibliotekacyfrowa.eu/Content/27227/29238-0001.pdf#page=6) · PL  
    „Głos Słupski”, dodatek „Głos Czarnego”, obraz 6. Wypowiedź Teresy Słyk, nazwisko doręczyciela i liczba mieszkańców Łoży. — Odczyt tekstu cyfrowego · XII 2026
