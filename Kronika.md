@@ -162,6 +162,8 @@ Wielu ludzi nie chciało iść do wojska. Źródło pisze tak przede wszystkim o
 
 Obławą w powiecie kierował Gerdes, właściciel dóbr i poborca podatków ze Świecia. Późniejsze opracowania wymieniają pod 1816 rokiem Gerdesa jako właściciela Łoży. Może to ta sama osoba, ale dowodu nie mamy. [134](https://archive.org/details/kpbc.umk.pl.Gromadzenie_POPC_031_21_252542/page/n155/mode/1up) [69](https://zabytek.pl/pl/obiekty/park-palacowy-862979) [11](https://dipp.info.pl/baza-dipp/pomorskie/powiat-czluchowski/gmina-czarne/palac-loza)
 
+Jest nowy ślad. W lutym 1833 roku sąd w Kwidzynie wystawił na sprzedaż sąsiednie dobra Hammerstein, należące do masy likwidacyjnej landrata Gerdesa. Człowiek o tym nazwisku i z tym urzędem miał więc majątek tuż obok Łoży. Landrat Gerdes mieszkał w 1822 roku w powiecie świeckim, w miejscowości Niewiesczyn. To wzmacnia przypuszczenie, że chodzi wciąż o jedną osobę. Ogłoszenie Łoży jednak nie wymienia, więc dowodu nadal nie ma. [143](https://www.digitale-sammlungen.de/de/view/bsb10001681?page=184)
+
 ## 1805–1873 · Co trzecią niedzielę z Czarnego
 
 W wieży wisiał dzwon, w kościele był też mały dzwonek. W ołtarzu stała rzeźbiona postać Ukrzyżowanego. Po bokach znajdowały się obrazy Matki Boskiej Bolesnej i świętego Jana. Tyle szczegółów dawnego wnętrza można odtworzyć z opisu przywołanego przez Łukasza Sikorrę. [6](https://poewangelicku.pl/przewodnik/dziedzictwo/de/loza-cmentarz.html)
@@ -718,6 +720,8 @@ Wybierz datę, żeby przejść do odpowiedniego miejsca w kronice.
 **5 IV 1827** — Termin sprzedaży Łoży i Wyczech przez towarzystwo kredytowe. [142](https://www.digitale-sammlungen.de/de/view/bsb10795738?page=62)
 
 **1830–1837** — Około 1830 roku ustają regularne nabożeństwa. Około 1837 roku wali się ściana kościoła. Daty nie są pewne. [7](https://dir.icm.edu.pl/pl/Slownik_geograficzny/Tom_V/762)
+
+**12 VI 1833** — Termin licytacji sąsiednich dóbr Hammerstein po landracie Gerdesie. [143](https://www.digitale-sammlungen.de/de/view/bsb10001681?page=184)
 
 **12 V 1837** — We dworze sprzedają rzeczy po Ludwigu Schwarzu, byłym właścicielu majątku. [113](https://archive.org/details/bub_gb_X68DAAAAcAAJ/page/n370/mode/1up)
 
@@ -1540,6 +1544,9 @@ Daty publikacji odróżniamy od dat opisanych wydarzeń. Przy jednostkach oznacz
 
 142. [Amts-Blatt der Königlichen Regierung zu Cöslin, 1827, dodatek z ogłoszeniami](https://www.digitale-sammlungen.de/de/view/bsb10795738?page=62) · DE  
    Ogłoszenie dyrekcji prowincjonalnej Landschaftu z Bydgoszczy, 25 grudnia 1826 r. S. 2–3 dodatku, obrazy 62–63. Powtórzone na obrazach 132–133. Folwark Loosen: 263 i 792 morgi pola, Grünhof: 76 mórg, w mierze reńskiej. — Odczyt ze skanu · XII 2026
+
+143. [Amtsblatt der Königlichen Preußischen Regierung zu Bromberg, 1833](https://www.digitale-sammlungen.de/de/view/bsb10001681?page=184) · DE  
+   S. 176. Ogłoszenie wyższego sądu krajowego w Kwidzynie z 6 lutego 1833 r. Gerdes w Niewiesczynie: Amts-Blatt Marienwerder 1822, s. 240, [skan](https://archive.org/details/bub_gb_mLIDAAAAcAAJ/page/n377/mode/1up). — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
