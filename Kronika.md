@@ -41,6 +41,8 @@ W czasach Rzeczypospolitej Łoża była wsią szlachecką w województwie pomors
 
 Historyk Hermann Freytag obok łacińskiego *de Sylva* wpisał niemieckie *vom Walde*. Przypuszczał, że świadek był ewangelikiem i krewnym pomorskiego ochmistrza o tym nazwisku. Obok niego świadczyli Christian Manteuffel z Woltersdorfu oraz bracia Petrus i Markus Borne. Oba nazwiska wrócą w dziejach Łoży: Borne w 1589 roku, Manteuffel w XVIII wieku. Pokrewieństwa tych osób nie znamy. W polskim herbarzu pod rokiem 1570 spotykamy z kolei Macieja a Walde. Obok siebie pojawiają się nazwy trzech miejscowości, które dziś należą do gminy Czarne. To Łoża, Raciniewo i Wyczechy. Herbarz nie objaśnia nazwy Gilgenfeld. Jej połączenie z Wyczechami to nasz wniosek. [4](https://dlibra.bibliotekaelblaska.pl/Content/49813/PDF/Heft48.pdf#page=78) [5](https://bc.radom.pl/Content/44457/53-2764.pdf#page=137)
 
+O braciach Borne można powiedzieć coś więcej. Freytag nazywa ich dziedzicami Breitenfelde, czyli Sierpowa. W rejestrze poborowym z 1570 roku Piotr i Marek Bornowie płacą właśnie tam podatek od 28 osiadłych łanów. Zgadzają się imiona, wieś i czas. Wnioskujemy więc, że to ci sami ludzie, choć rejestr nie nazywa ich braćmi. Czy krewnym braci był pastor Johann Borne, nie wiemy. [110](https://jbc.bj.uj.edu.pl/Content/798568/NDIGDRUK048573.pdf#page=258) [4](https://dlibra.bibliotekaelblaska.pl/Content/49813/PDF/Heft48.pdf#page=78)
+
 ![Mathäus de Sylva, dziedzic Loosen](assets/walde.webp)
 
 Freytag opisuje powołanie duchownego w Człuchowie i wymienia jednego ze świadków dokumentu. [4](https://dlibra.bibliotekaelblaska.pl/Content/49813/PDF/Heft48.pdf#page=78)
@@ -62,6 +64,12 @@ Herbarz tylko wymienia nazwy. Więcej mówi rejestr poboru, czyli podatku, z 15
 ### Dwóch pastorów i dziewiętnaście kościołów
 
 W słupskim wykazie ordynacji Łoża dwukrotnie występuje razem z Krzemieniewem. 13 lutego 1586 roku do służby w obu kościołach ordynowano Jakoba Tulichiusa z Koszalina, a 3 kwietnia 1589 roku Johanna Bornego. Daty pozwalają odtworzyć obsadę duszpasterską. Nie wiemy, gdzie mieszkali ani jak często pokonywali drogę między wsiami. [4](https://dlibra.bibliotekaelblaska.pl/Content/49813/PDF/Heft48.pdf#page=78)
+
+Pełny tekst tego wykazu Freytag ogłosił kilka lat później. Tulichius został ordynowany „ad Eccles. Crummenseh et Lesen in vicina Prussia”, czyli dla kościołów w Krummensee i Lesen w sąsiednich Prusach. Przy Bornem zapisano „Crummenseh et Losen” oraz pochodzenie, „Baltensis”. Tego określenia nie umiemy pewnie odczytać. Lesen to według Freytaga „zapewne” Loosen, czyli Łoża. Dodał, że innych wiadomości o najdawniejszych ewangelickich czasach nie ma. [111](https://archive.org/details/archiv-fur-reformationsgeschichte-10/page/n382/mode/1up)
+
+![Tulichius i Borne w słupskim spisie ordynacji](assets/ordynacje86.webp)
+
+Pozycje 54 i 64 w druku z 1913 r. Łoża jako Lesen i Losen. [111](https://archive.org/details/archiv-fur-reformationsgeschichte-10/page/n382/mode/1up)
 
 ![Duchowni dla Krzemieniewa i Łoży](assets/pastorzy.webp)
 
@@ -609,7 +617,9 @@ Wybierz datę, żeby przejść do odpowiedniego miejsca w kronice.
 
 **1570** — Raciniewo i Wyczechy w parafii Łoża, tak samo w 1653 roku. [100](https://archive.org/details/dlibra.bibliotekaelblaska.pl.Heft74.25892327/page/n157/mode/1up)
 
-**1586 i 1589** — Ordynacje duchownych dla Łoży i Krzemieniewa. [4](https://dlibra.bibliotekaelblaska.pl/Content/49813/PDF/Heft48.pdf#page=78)
+**13 II 1586** — Ordynacja Jakoba Tulichiusa dla Krzemieniewa i Łoży. [111](https://archive.org/details/archiv-fur-reformationsgeschichte-10/page/n382/mode/1up)
+
+**3 IV 1589** — Ordynacja Johanna Bornego dla tych samych kościołów. [111](https://archive.org/details/archiv-fur-reformationsgeschichte-10/page/n382/mode/1up)
 
 **1617** — Kościół w spisie nowego dekanatu w Czarnem. [6](https://poewangelicku.pl/przewodnik/dziedzictwo/de/loza-cmentarz.html)
 
@@ -770,6 +780,10 @@ Wybierz datę, żeby przejść do odpowiedniego miejsca w kronice.
 **Zieniuk, Jan** — Burmistrz Czarnego, 2002.
 
 **Balso, Lohrentz i Michel** — Występują w obu seriach wpisów z lat 1772–1773.
+
+**Borne, Petrus i Markus** — Bracia, dziedzice Sierpowa, świadkowie około 1569 roku.
+
+**Tulichius, Jakob** — Pastor z Koszalina, ordynowany w 1586 roku.
 
 **Borne, Johann** — Ordynowany dla dwóch kościołów w 1589 roku.
 
@@ -1307,7 +1321,10 @@ Daty publikacji odróżniamy od dat opisanych wydarzeń. Przy jednostkach oznacz
    24 X 1907, s. 1028. Transformatory: Loosen 20, Grünhof 15. Ten sam układ stacji pokazuje [A. Ludin, Die Wasserkräfte, t. 1](https://archive.org/details/diewasserkrftei00ludigoog/page/n396/mode/1up), Berlin 1913, s. 364. Na s. 368 stan z 1 VII 1906. Mapy nie zamieszczamy ze względu na prawa autorskie. — Sprawdzono na obrazie strony · XII 2026
 
 110. [Ignacy T. Baranowski (wyd.), Prusy Królewskie, cz. I](https://jbc.bj.uj.edu.pl/Content/798568/NDIGDRUK048573.pdf#page=258) · PL  
-   Źródła Dziejowe, t. XXIII, Warszawa 1911, s. 238, wpis Loiisen w rejestrze poborowym z 1570 r., z przypisem wydawcy „Loosen, Łoża”. Raciniewo i Rychwałd w parafii Loiisen: s. 239. Wyczechy (Geilenfelda) i Gockowo: s. 233–234. Tekst łaciński. Jagiellońska Biblioteka Cyfrowa. — Sprawdzono na obrazie strony · XII 2026
+   Źródła Dziejowe, t. XXIII, Warszawa 1911, s. 238, wpis Loiisen w rejestrze poborowym z 1570 r., z przypisem wydawcy „Loosen, Łoża”. Raciniewo i Rychwałd w parafii Loiisen: s. 239. Wyczechy (Geilenfelda) i Gockowo: s. 233–234. Piotr i Marek Bornowie w Sierpowie (Brethfelda): s. 242. Tekst łaciński. Jagiellońska Biblioteka Cyfrowa. — Sprawdzono na obrazie strony · XII 2026
+
+111. [H. Freytag, Ein Stolper Ordiniertenverzeichnis von 1574–1591](https://archive.org/details/archiv-fur-reformationsgeschichte-10/page/n382/mode/1up) · DE  
+   Archiv für Reformationsgeschichte, t. 10, 1912/13, s. 368 i 369, nr 54 i 64, z objaśnieniami wydawcy. Rok 1589 na następnym obrazie, n383. — Sprawdzono na obrazie strony · XII 2026
 
 ## O opracowaniu
 
