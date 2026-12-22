@@ -59,7 +59,7 @@ Herbarz tylko wymienia nazwy. Więcej mówi rejestr poboru, czyli podatku, z 15
 
 „Villa in qua templum” znaczy: wieś, w której jest kościół. Wydanie z 1911 roku, s. 238. W przypisie wydawca objaśnia nazwę: Loosen, Łoża. [110](https://jbc.bj.uj.edu.pl/Content/798568/NDIGDRUK048573.pdf#page=258)
 
-Łaciński *Matthias a Walde* i świadek *Mathäus de Sylva* to najpewniej ten sam człowiek. *Sylva* po łacinie i *Wald* po niemiecku znaczą las, a oba zapisy dzieli najwyżej kilka lat. Ten sam Maciej płacił także z Wyczech i z części Raciniewa. W 1360 roku Łoża dostała 44 włóki. Ile z nich w 1570 roku należało do folwarku, a ile leżało pustkami, rejestr nie podaje. [110](https://jbc.bj.uj.edu.pl/Content/798568/NDIGDRUK048573.pdf#page=258) [4](https://dlibra.bibliotekaelblaska.pl/Content/49813/PDF/Heft48.pdf#page=78) [1](https://kpbc.umk.pl/dlibra/publication/4307/edition/10318)
+Łaciński *Matthias a Walde* i świadek *Mathäus de Sylva* to najpewniej ten sam człowiek. Sam Freytag zapisał świadka jako „de Sylva oder vom Walde”. *Sylva* po łacinie i *Wald* po niemiecku znaczą las, a oba zapisy dzieli najwyżej kilka lat. Niepewne pozostaje imię, bo Matthias i Mathäus to dwa różne imiona. Ten sam Maciej płacił także z Wyczech i z części Raciniewa. W 1360 roku Łoża dostała 44 włóki. Ile z nich w 1570 roku należało do folwarku, a ile leżało pustkami, rejestr nie podaje. [110](https://jbc.bj.uj.edu.pl/Content/798568/NDIGDRUK048573.pdf#page=258) [4](https://dlibra.bibliotekaelblaska.pl/Content/49813/PDF/Heft48.pdf#page=78) [1](https://kpbc.umk.pl/dlibra/publication/4307/edition/10318)
 
 ### Dwóch pastorów i dziewiętnaście kościołów
 
