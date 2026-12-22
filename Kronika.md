@@ -603,7 +603,7 @@ Na początku 1949 roku Łoża figuruje w wykazie trzyletnich szkół przysposobi
 
 Majątek Zielonka, dawny Grünhof, wkrótce zmienił nazwę. Od stycznia 1950 roku urzędowo nazywał się Przyjezierze. [120](https://archive.org/details/jbc.bj.uj.edu.pl.0012_NDIGCZAS038538_106406183/page/n2/mode/1up)
 
-W maju 1951 roku wagi i odważniki z gminy Łoża miano sprawdzać w Czarnem. Wyznaczono na to trzy dni, od 21 do 23 maja. Za używanie niesprawdzonych groziła grzywna do 1500 złotych, areszt do sześciu tygodni albo obie kary naraz. [160](https://archive.org/details/jbc.bj.uj.edu.pl.0003_NDIGCZAS038477_106109542/page/n3/mode/1up)
+W maju 1951 roku wagi i odważniki z gminy Łoża miano sprawdzać w Czarnem. Wyznaczono na to trzy dni, od 21 do 23 maja. Za używanie w handlu niesprawdzonych groziła grzywna do 1500 złotych, areszt do sześciu tygodni albo obie kary naraz. [160](https://archive.org/details/jbc.bj.uj.edu.pl.0003_NDIGCZAS038477_106109542/page/n3/mode/1up)
 
 Przed wyborami do Sejmu w 1952 roku mieszkańcom Łoży wyznaczono lokal w Wyczechach, w siedzibie zespołu PGR. [121](https://archive.org/details/jbc.bj.uj.edu.pl.0005_NDIGCZAS038477_106109582/page/n14/mode/1up)
 
@@ -617,7 +617,7 @@ W spisie telefonów na rok 1954 sołectwo Łoża ma numer 14 w sieci Czarnego. P
 
 Na przełomie 1959 i 1960 roku do Wyczech dołączono Biernatkę. Uchwała wojewódzkiej rady z 30 września 1959 roku weszła w życie 31 grudnia, opracowanie Żurawskiego podaje 1 stycznia 1960 roku. Uchwałą z 29 września 1971 roku zniesiono gromady Wyczechy i Sierpowo i utworzono z nich gromadę Czarne. Zalesie i Gockowo przeszły wtedy do gromady Rzeczenica. Nowy podział obowiązywał od początku 1972 roku. 9 grudnia 1972 roku rada utworzyła gminę Czarne z dziewięciu sołectw. Jest wśród nich sołectwo Wyczechy, osobnego sołectwa Łoża nie ma. Gminy zaczęły działać z początkiem 1973 roku. [66](https://archive.org/details/jbc.bj.uj.edu.pl.0011_NDIGCZAS038477_106109977) [46](https://bazhum.muzhp.pl/media/texts/supskie-studia-historyczne/1993-tom-2/slupskie_studia_historyczne-r1993-t2-s155-162.pdf#page=6) [67](https://archive.org/details/jbc.bj.uj.edu.pl.0010_NDIGCZAS038527_106118410) [68](https://archive.org/details/jbc.bj.uj.edu.pl.0014_NDIGCZAS038527_106118430)
 
-Od 1 stycznia 1972 roku rolnicy indywidualni z Łoży i z całej dotychczasowej gromady Wyczechy płacili obniżony podatek gruntowy. Stawka wynosiła 135 złotych od hektara przeliczeniowego gruntów ornych. Obniżono ją tam, gdzie wcześniej obowiązywały niższe normy obowiązkowych dostaw zboża, ziemniaków i zwierząt rzeźnych. [163](https://archive.org/details/jbc.bj.uj.edu.pl.0011_NDIGCZAS038527_106118411/page/n1/mode/1up)
+Od 1 stycznia 1972 roku rolnicy indywidualni z Łoży i z całej dotychczasowej gromady Wyczechy mieli płacić obniżony podatek gruntowy. Stawka wynosiła 135 złotych od hektara gruntów ornych, liczonego według urzędowego przelicznika. Obniżkę dostały miejsca, w których wcześniej rolnicy mieli mniejsze obowiązkowe dostawy zboża, ziemniaków i zwierząt rzeźnych. [163](https://archive.org/details/jbc.bj.uj.edu.pl.0011_NDIGCZAS038527_106118411/page/n1/mode/1up)
 
 ### W jednej teczce z Grodziskiem
 
@@ -1071,7 +1071,7 @@ W aktach cywilnych szukaj nazwy **Standesamt Loosen, Kreis Schlochau**. W Skanot
 
 Zestawienie Westpreussen.de potwierdza te roczniki przy oddziale archiwum w Słupsku. Dla późniejszych lat warto sprawdzić w tym wykazie również odniesienia do Człuchowa i Berlina. Podane roczniki mają luki. [17](https://westpreussen.de/pages/forschungshilfen/standesamtsregister/quellen.php?ID=354)
 
-Od 1 stycznia 1960 roku urodzenia, śluby i zgony z gromady Wyczechy, a więc i z Łoży, zapisywał urząd stanu cywilnego w Czarnem. Księgi prowadził wspólnie dla miasta i okolicznych gromad. [161](https://archive.org/details/jbc.bj.uj.edu.pl.0013_NDIGCZAS038477_106109980/page/n0/mode/1up) W sierpniu 1969 roku ogłoszono, że dla gromady Wyczechy założono ewidencję gruntów. Może pomóc w szukaniu powojennych właścicieli ziemi. [162](https://archive.org/details/jbc.bj.uj.edu.pl.0012_NDIGCZAS038527_106116539/page/n1/mode/1up)
+Od 1 stycznia 1960 roku urodzenia, śluby i zgony z gromady Wyczechy, a więc i z Łoży, miał zapisywać urząd stanu cywilnego w Czarnem. Księgi miały być wspólne dla miasta i gromad Wyczechy i Sierpowo. [161](https://archive.org/details/jbc.bj.uj.edu.pl.0013_NDIGCZAS038477_106109980/page/n0/mode/1up) W sierpniu 1969 roku ogłoszono, że dla gromady Wyczechy założono ewidencję gruntów. Może pomóc w szukaniu powojennych właścicieli ziemi. [162](https://archive.org/details/jbc.bj.uj.edu.pl.0012_NDIGCZAS038527_106116539/page/n1/mode/1up)
 
 Wypisz numer aktu, rok i każdą nazwę miejscową. Porównaj je z sąsiednimi wsiami na mapie. W księdze urzędu Loosen mogą pojawić się także Bärenwalde, Geglenfelde i Ruthenberg, czyli Bińcze, Wyczechy i Raciniewo. [34](https://agoff.de/?p=94682)
 
