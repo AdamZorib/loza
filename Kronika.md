@@ -329,7 +329,7 @@ W księdze adresowej majątków z 1903 roku nazwisko Gause stoi na prawej stroni
 
 W oborach i stajniach spisano 23 konie, 83 sztuki bydła, w tym 47 krów, a także 80 świń. Największe stado liczyło **557 owiec**. Na końcu wiersza pojawia się słowo *Stärkefabrik*. W majątku działała krochmalnia. Czysty dochód gruntowy wyceniono na 3015 marek. Jako pocztę i stację księga podaje Czarne, osiem i pół kilometra od dworu. [27](https://archive.org/details/WestPrussia-AddressBooks)
 
-Księga adresowa Rzeszy z 1906 roku pokazuje wieś od strony handlu. Przy Loosen wymienia 299 mieszkańców, kasę oszczędnościowo-pożyczkową, dwie gospody, Karla Dennina i W. Klaffkego, sklep Isidora Rosenberga, młyn Gustava Grotha i krochmalnię dr. Gausego. W wykazie dóbr tego samego tomu właściciel ma imię Max. [61](https://archive.org/details/Posen)
+Księga adresowa Rzeszy z 1906 roku pokazuje wieś od strony handlu. Przy Loosen wymienia 299 mieszkańców, kasę oszczędnościowo-pożyczkową, dwie gospody, Karla Dennina i W. Klaffkego, sklep Isidora Rosenberga, młyn Gustava Grotha i krochmalnię dr. Gausego. W wykazie dóbr tego samego tomu właściciel ma imię Max. [61](https://archive.org/details/Posen/1906%20Deutsches%20Reichs%20Adre%C3%9Fbuch%20Pommern%2C%20Posen%2C%20Ostpreu%C3%9Fen%2C%20Westpreu%C3%9Fen)
 
 ![Majątek Gausego w księdze z 1903 roku](assets/majatek.webp)
 
@@ -476,7 +476,7 @@ W nagłówku Loosen, Kr. Schlochau (Pommern). Poniżej obok instytucji i nazwisk
 
 W tym samym wykazie znalazły się odprawa towarowa stacji w Domisławiu pod numerem 130, dr Dietz z Biernatki pod 137 i nauczyciel Willi Bleck z Olszanowa pod 138. Gospodarz Gustav Paetz w Raciniewie miał numer 125. Wykaz pod hasłem Loosen obejmował więc abonentów oddalonych od siebie o kilka kilometrów. [41](https://archive.org/details/rtb-1-aach-berlichingen/RTB_4_Karbow-Quittainen/page/n585/mode/1up)
 
-Pod numerem 127 figuruje burmistrz Kollin, pod 128 Herbert Grothe z Mackensenmühle. Nazwisko młynarza łączy tę książkę z wykazem z 1906 roku, w którym młyn prowadził Gustav Groth. Własną centralę Loosen miało już około 1914 roku. W ówczesnym spisie numer 1 miał dr von Gause, a numer 2 von Münchow, właściciel dóbr Gotzkau, czyli Gockowa. Dalej byli bracia Meyer z Richenwalde, zarząd dóbr von Kocha i mleczarnia w Raciniewie oraz ekspedycja towarowa w Domisławiu. [41](https://archive.org/details/rtb-1-aach-berlichingen/RTB_4_Karbow-Quittainen/page/n585/mode/1up) [61](https://archive.org/details/Posen) [62](https://archive.org/details/dlibra.bibliotekaelblaska.pl.35204_cz-b_300.46641610)
+Pod numerem 127 figuruje burmistrz Kollin, pod 128 Herbert Grothe z Mackensenmühle. Nazwisko młynarza łączy tę książkę z wykazem z 1906 roku, w którym młyn prowadził Gustav Groth. Własną centralę Loosen miało już około 1914 roku. W ówczesnym spisie numer 1 miał dr von Gause, a numer 2 von Münchow, właściciel dóbr Gotzkau, czyli Gockowa. Dalej byli bracia Meyer z Richenwalde, zarząd dóbr von Kocha i mleczarnia w Raciniewie oraz ekspedycja towarowa w Domisławiu. [41](https://archive.org/details/rtb-1-aach-berlichingen/RTB_4_Karbow-Quittainen/page/n585/mode/1up) [61](https://archive.org/details/Posen/1906%20Deutsches%20Reichs%20Adre%C3%9Fbuch%20Pommern%2C%20Posen%2C%20Ostpreu%C3%9Fen%2C%20Westpreu%C3%9Fen) [62](https://archive.org/details/dlibra.bibliotekaelblaska.pl.35204_cz-b_300.46641610)
 
 ## 1945–2026 · Gmina Łoża z siedzibą w Biskupnicy
 
@@ -1159,7 +1159,7 @@ Daty publikacji odróżniamy od dat opisanych wydarzeń. Przy jednostkach oznacz
 60. [Sonntagpost, Chicago, 25 VI 1899](https://archive.org/details/sim_abendpost-sonntagpost_1899-06-25_26) · DE  
    Dział wiadomości z Niemiec: w Wiesbaden zmarł w wieku 78 lat berliński mistrz murarski Gustav Gause. Notatka nie wymienia Loosen. — Sprawdzono na obrazie strony · XII 2026
 
-61. [Deutsches Reichs-Adreßbuch für Industrie, Gewerbe und Handel, 1906](https://archive.org/details/Posen) · DE  
+61. [Deutsches Reichs-Adreßbuch für Industrie, Gewerbe und Handel, 1906](https://archive.org/details/Posen/1906%20Deutsches%20Reichs%20Adre%C3%9Fbuch%20Pommern%2C%20Posen%2C%20Ostpreu%C3%9Fen%2C%20Westpreu%C3%9Fen) · DE  
    Tom dla Pomorza, Poznańskiego, Prus Wschodnich i Zachodnich. S. 293, hasło Loosen (Westpr.): 299 mieszkańców, kasa oszczędnościowo-pożyczkowa, dwie gospody, sklep, młyn, krochmalnia. S. 614, wykaz dóbr: „Max Gause”. — Sprawdzono na obrazie strony · XII 2026
 
 62. [Gesamt-Verzeichnis der Teilnehmer an den Fernsprechnetzen, 1914](https://archive.org/details/dlibra.bibliotekaelblaska.pl.35204_cz-b_300.46641610) · DE  
