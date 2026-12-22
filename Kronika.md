@@ -235,6 +235,8 @@ Maszynopis z 1979 roku podaje, że dobra kupił w 1888 roku Gustaw Gause z Berli
 
 W czerwcu 1899 roku niemiecka gazeta z Chicago odnotowała, że w Wiesbaden zmarł w wieku 78 lat berliński mistrz murarski Gustav Gause. Notatka nie wymienia Łoży. Zgadzają się imię, zawód i miasto, a kilka miesięcy później w prasie pojawia się asesor dr Gause z Łoży. Tożsamość zmarłego z właścicielem dóbr jest więc prawdopodobna, ale nie dowiedziona. Pokrewieństwa obu Gausów źródła nie podają. [60](https://archive.org/details/sim_abendpost-sonntagpost_1899-06-25_26) [25](https://kpbc.umk.pl/Content/163280/PDF/KM_01427_1900_015.pdf#page=2)
 
+Berlińskiego Gustava Gausego można dziś opisać dokładniej. Według niemieckiej Wikipedii żył w latach 1821–1899 i miał tytuł *Ratsmaurermeister*. Tak samo gazeta z 1890 roku nazwała właściciela Łoży. Rok śmierci i wiek zgadzają się z notatką z Chicago. Jego synem był **Carl Gause**, architekt berlińskich hoteli Bristol i Savoy. Ojciec i syn od 1880 roku prowadzili razem firmę budowlaną. Nie mamy dowodu, że to ona odbudowała dwór w Łoży. [95](https://de.wikipedia.org/wiki/Carl_Gause) [57](https://archive.org/details/dlibra.bibliotekaelblaska.pl.136.9427811) [60](https://archive.org/details/sim_abendpost-sonntagpost_1899-06-25_26)
+
 ### Nazwisko robotnika w gazecie
 
 W spisach majątków giną z oczu ludzie, którzy zarabiali na życie pracą najemną. Jednym z nich był Louis Sommer. W październiku 1892 roku jego nazwisko trafiło do gdańskiego dodatku ogłoszeniowego. Prokurator z Chojnic zwrócił się z prośbą o wiadomość, gdzie przebywa robotnik z Loosen w powiecie człuchowskim. Nie podano przyczyny ani roli Sommera w sprawie. [23](https://pbc.gda.pl/Content/73369/Nr_041.pdf#page=1)
@@ -281,7 +283,7 @@ W księdze adresowej majątków z 1903 roku nazwisko Gause stoi na prawej stroni
 
 W oborach i stajniach spisano 23 konie, 83 sztuki bydła, w tym 47 krów, a także 80 świń. Największe stado liczyło **557 owiec**. Na końcu wiersza pojawia się słowo *Stärkefabrik*. W majątku działała krochmalnia. Czysty dochód gruntowy wyceniono na 3015 marek. Jako pocztę i stację księga podaje Czarne, osiem i pół kilometra od dworu. [27](https://archive.org/details/WestPrussia-AddressBooks)
 
-Księga adresowa Rzeszy z 1906 roku pokazuje wieś od strony handlu. Przy Loosen wymienia 299 mieszkańców, kasę oszczędnościowo-pożyczkową, dwie gospody, Karla Dennina i W. Klaffkego, sklep Isidora Rosenberga, młyn Gustava Grotha i krochmalnię dr. Gausego. W wykazie dóbr tego samego tomu właściciel ma imię Max. Te wpisy znamy z tekstu rozpoznanego maszynowo. [61](https://archive.org/details/Posen)
+Księga adresowa Rzeszy z 1906 roku pokazuje wieś od strony handlu. Przy Loosen wymienia 299 mieszkańców, kasę oszczędnościowo-pożyczkową, dwie gospody, Karla Dennina i W. Klaffkego, sklep Isidora Rosenberga, młyn Gustava Grotha i krochmalnię dr. Gausego. W wykazie dóbr tego samego tomu właściciel ma imię Max. [61](https://archive.org/details/Posen)
 
 ![Majątek Gausego w księdze z 1903 roku](assets/majatek.webp)
 
@@ -319,9 +321,19 @@ D. oznacza Dorf, wieś, a Rg. to Rittergut, dobra rycerskie. Dalej wymieniono Do
 
 Wiadomość z grudnia 1911 roku dotyczy wydziału powiatowego, po niemiecku Kreisausschuss. [31](https://kpbc.umk.pl/Content/166460/PDF/KM_01427_1911_II_298.pdf#page=6)
 
-W wykazie członków towarzystwa dendrologicznego z 1908 roku stoi jeszcze samo „Gause, Dr.”. W grudniu 1911 roku gazeta pisze już „Dr. von Gause”. Według wykazu z 1909 roku, znanego nam tylko z tekstu rozpoznanego maszynowo, przedrostek pojawił się właśnie wtedy. Okoliczności nobilitacji nie znamy. W 1916 roku toruńska gazeta nazywa go właścicielem fideikomisu, czyli majątku niepodzielnego i dziedziczonego w jednej linii. Wybrano go wtedy zastępcą członka komisji odwoławczej podatku dochodowego w rejencji kwidzyńskiej. [29](https://www.zobodat.at/pdf/Mitt-Deutschen-dendrol-Ges_17_0234-0279.pdf#page=20) [31](https://kpbc.umk.pl/Content/166460/PDF/KM_01427_1911_II_298.pdf#page=6) [63](https://archive.org/details/kpbc.umk.pl.KM_01427_1916_I_054_169620)
+20 sierpnia 1908 roku pruski dziennik urzędowy ogłosił nadanie szlachectwa. Wykaz podaje pełne imiona: **Gustav Philipp Max Gause**. Był doktorem prawa, dawnym asesorem sądowym i rotmistrzem rezerwy pułku dragonów. Zapisano go już jako pana fideikomisu Loosen, czyli majątku niepodzielnego i dziedziczonego w jednej linii. Fideikomis istniał więc już w sierpniu 1908 roku. Imię Gustav łączy go z berlińskim mistrzem murarskim i z architektem Carlem, który w całości nazywał się Gustav Georg Carl. To poszlaka, nie dowód pokrewieństwa. [95](https://de.wikipedia.org/wiki/Carl_Gause) [94](https://archive.org/details/archiv-fur-stamm-und-wappenkunde-10-r-11-r/page/n31/mode/1up)
 
-Pełne imię właściciela podaje dość nieoczekiwane źródło. Kalendarz powiatu wałeckiego na 1928 rok wymienia **Maxa von Gausego** w radzie ubezpieczonych towarzystwa „Die Danzig”. W razie sporu o odszkodowanie za pożar mogli zwrócić się do niej ubezpieczeni z powiatów wałeckiego, człuchowskiego i złotowskiego. Nadal przysługiwała im droga sądowa. [35](https://archive.org/details/dlibra.bibliotekaelblaska.pl.1928_300.179126615/page/n119/mode/1up)
+W wykazie towarzystwa dendrologicznego z 1908 roku stoi jeszcze samo „Gause, Dr.”. W grudniu 1911 roku gazeta pisze już „Dr. von Gause”. W 1916 roku wybrano go zastępcą członka komisji odwoławczej podatku dochodowego w rejencji kwidzyńskiej. Toruńska gazeta także nazwała go wtedy właścicielem fideikomisu. [29](https://www.zobodat.at/pdf/Mitt-Deutschen-dendrol-Ges_17_0234-0279.pdf#page=20) [31](https://kpbc.umk.pl/Content/166460/PDF/KM_01427_1911_II_298.pdf#page=6) [63](https://archive.org/details/kpbc.umk.pl.KM_01427_1916_I_054_169620)
+
+![Szlachectwo dla właściciela Łoży, 1908](assets/szlachectwo08.webp)
+
+Wykaz nadań z 1908 roku. Pełne imiona, stopień wojskowy i data ogłoszenia: 20 sierpnia. [94](https://archive.org/details/archiv-fur-stamm-und-wappenkunde-10-r-11-r/page/n31/mode/1up)
+
+6 sierpnia 1922 roku w Loosen odbył się ślub Christy Heleny von Gause z Maxem von Schirachem. Zapisano go w amerykańskiej genealogii rodziny Norris, z której pochodziła babka pana młodego. Jego stryjecznym bratem był Baldur von Schirach, późniejszy przywódca Hitlerjugend. Czyją córką była panna młoda, książka nie podaje. Najpewniej wywodziła się z rodziny właścicieli majątku. [96](https://archive.org/details/pennsylvaniadesc00harr/page/n98/mode/1up)
+
+Po latach imię Max wraca w dość nieoczekiwanym źródle. Kalendarz powiatu wałeckiego na 1928 rok wymienia **Maxa von Gausego** w radzie ubezpieczonych towarzystwa „Die Danzig”. W razie sporu o odszkodowanie za pożar mogli zwrócić się do niej ubezpieczeni z powiatów wałeckiego, człuchowskiego i złotowskiego. Nadal przysługiwała im droga sądowa. [35](https://archive.org/details/dlibra.bibliotekaelblaska.pl.1928_300.179126615/page/n119/mode/1up)
+
+W czerwcu 1929 roku dr von Gause zasiadał też w komisji, która w Międzyrzeczu sprawdzała ośmiu kandydatów do służby w lasach prywatnych. Jeden z nich nie zdał. [97](https://archive.org/details/dfz-442/page/n789/mode/1up)
 
 ![Do kogo zwrócić się po pożarze?](assets/danzig.webp)
 
@@ -376,7 +388,7 @@ W nagłówku Loosen, Kr. Schlochau (Pommern). Poniżej obok instytucji i nazwisk
 
 W tym samym wykazie znalazły się odprawa towarowa stacji w Domisławiu pod numerem 130, dr Dietz z Biernatki pod 137 i nauczyciel Willi Bleck z Olszanowa pod 138. Gospodarz Gustav Paetz w Raciniewie miał numer 125. Wykaz pod hasłem Loosen obejmował więc abonentów oddalonych od siebie o kilka kilometrów. [41](https://archive.org/details/rtb-1-aach-berlichingen/RTB_4_Karbow-Quittainen/page/n585/mode/1up)
 
-Pod numerem 127 figuruje burmistrz Kollin, pod 128 Herbert Grothe z Mackensenmühle. Nazwisko młynarza łączy tę książkę z wykazem z 1906 roku, w którym młyn prowadził Gustav Groth. Własną centralę Loosen miało już około 1914 roku. W ówczesnym spisie abonentów są von Gause, ekspedycja towarowa w Domisławiu i zarząd dóbr von Kocha w Raciniewie. Oba starsze wykazy znamy z tekstu rozpoznanego maszynowo. [41](https://archive.org/details/rtb-1-aach-berlichingen/RTB_4_Karbow-Quittainen/page/n585/mode/1up) [61](https://archive.org/details/Posen) [62](https://archive.org/details/dlibra.bibliotekaelblaska.pl.35204_cz-b_300.46641610)
+Pod numerem 127 figuruje burmistrz Kollin, pod 128 Herbert Grothe z Mackensenmühle. Nazwisko młynarza łączy tę książkę z wykazem z 1906 roku, w którym młyn prowadził Gustav Groth. Własną centralę Loosen miało już około 1914 roku. W ówczesnym spisie numer 1 miał dr von Gause, a numer 2 von Münchow, właściciel dóbr Gotzkau, czyli Gockowa. Dalej byli bracia Meyer z Richenwalde, zarząd dóbr von Kocha i mleczarnia w Raciniewie oraz ekspedycja towarowa w Domisławiu. [41](https://archive.org/details/rtb-1-aach-berlichingen/RTB_4_Karbow-Quittainen/page/n585/mode/1up) [61](https://archive.org/details/Posen) [62](https://archive.org/details/dlibra.bibliotekaelblaska.pl.35204_cz-b_300.46641610)
 
 ## 1945–2026 · Gmina Łoża z siedzibą w Biskupnicy
 
@@ -549,9 +561,11 @@ Wybierz datę, żeby przejść do odpowiedniego miejsca w kronice.
 
 **1905–1910** — Liczba mieszkańców wsi i dóbr łącznie spada z 340 do 308. [28](https://kpbc.umk.pl/dlibra/publication/20642/edition/31688) [30](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3)
 
+**20 VIII 1908** — Ogłoszono szlachectwo dr. Maxa Gausego, pana fideikomisu Loosen. [94](https://archive.org/details/archiv-fur-stamm-und-wappenkunde-10-r-11-r/page/n31/mode/1up)
+
 **1911** — Almanach umieszcza Łożę w grupie szkół z dwoma nauczycielami. [81](https://pbc.gda.pl/Content/79781/Od_17240_8_1911.pdf#page=89)
 
-**1916** — Dr von Gause po raz pierwszy nazwany właścicielem fideikomisu. [63](https://archive.org/details/kpbc.umk.pl.KM_01427_1916_I_054_169620)
+**1916** — Dr von Gause w komisji odwoławczej podatku dochodowego. [63](https://archive.org/details/kpbc.umk.pl.KM_01427_1916_I_054_169620)
 
 **16 VI 1925** — W spisie wydanym w 1930 roku podano 295 mieszkańców. [33](https://www.wbc.poznan.pl/dlibra/publication/edition/126785)
 
@@ -660,9 +674,9 @@ Wybierz datę, żeby przejść do odpowiedniego miejsca w kronice.
 
 **Donner, Christian** — Dwa wpisy w indeksie katastru.
 
-**Gause, Gustav** — Berliński mistrz murarski, zm. 1899. Zapewne właściciel dóbr z 1890 roku.
+**Gause, Gustav** — Berliński mistrz murarski, zm. 1899. Zapewne właściciel dóbr z 1890 roku i ojciec architekta Carla Gausego.
 
-**Gause, Max von** — Właściciel majątku i członek rady ubezpieczonych.
+**Gause, Max von** — Właściciel majątku, od 1908 roku szlachcic, członek rady ubezpieczonych.
 
 **Groth i Grothe** — Młynarze z wykazów z 1906 i 1942 roku.
 
@@ -740,6 +754,8 @@ Zestawienie Westpreussen.de potwierdza te roczniki przy oddziale archiwum w Słu
 
 Wypisz numer aktu, rok i każdą nazwę miejscową. Porównaj je z sąsiednimi wsiami na mapie. W księdze urzędu Loosen mogą pojawić się także Bärenwalde, Geglenfelde i Ruthenberg, czyli Bińcze, Wyczechy i Raciniewo. [34](https://agoff.de/?p=94682)
 
+W Archiwum Federalnym w Niemczech (Bundesarchiv), w zespole Ost-Dok 3, są też dwie listy dawnych mieszkańców Loosen, sporządzone po wojnie, oraz plan miejscowości. Znamy je tylko z wykazu. [98](https://www.pommerscher-greif.de/wp-content/uploads/2023/07/Gemeindeseelenlisten.pdf#page=49)
+
 ### Tropy do sprawdzenia
 
 Tych rzeczy nie udało się ustalić albo znamy je tylko z drugiej ręki. Każda wymaga wizyty w archiwum lub bibliotece.
@@ -756,7 +772,7 @@ Tych rzeczy nie udało się ustalić albo znamy je tylko z drugiej ręki. Każda
 
 6. Wynik licytacji z 13 września 1889 roku, akt kupna dóbr przez Gausego i związek Gustava Gausego z dr. Maxem von Gause. [56](https://archive.org/details/kpbc.umk.pl.KM_01427_1889_161_154375) [57](https://archive.org/details/dlibra.bibliotekaelblaska.pl.136.9427811) [60](https://archive.org/details/sim_abendpost-sonntagpost_1899-06-25_26)
 
-7. Data nobilitacji Gausego, około 1909 roku, i ustanowienia fideikomisu przed 1916 rokiem. [29](https://www.zobodat.at/pdf/Mitt-Deutschen-dendrol-Ges_17_0234-0279.pdf#page=20) [63](https://archive.org/details/kpbc.umk.pl.KM_01427_1916_I_054_169620)
+7. Akt ustanowienia fideikomisu w Loosen. Powstał przed 20 sierpnia 1908 roku. Dokument powinien nazwać rodziców właściciela. [94](https://archive.org/details/archiv-fur-stamm-und-wappenkunde-10-r-11-r/page/n31/mode/1up)
 
 8. Teczki kościoła z lat 1821–1839 w Pile: kiedy naprawdę zawaliła się ściana i kto odmówił naprawy. [13](https://www.szukajwarchiwach.gov.pl/seria?_Seria_cur=4&_Seria_delta=200&_Seria_id_serii=486237&_Seria_nameofjsp=jednostki&_Seria_resetCur=false&p_p_id=Seria&p_p_lifecycle=0&p_p_mode=view&p_p_state=normal) [76](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34892_300.232454812)
 
@@ -1023,10 +1039,10 @@ Daty publikacji odróżniamy od dat opisanych wydarzeń. Przy jednostkach oznacz
    Dział wiadomości z Niemiec: w Wiesbaden zmarł w wieku 78 lat berliński mistrz murarski Gustav Gause. Notatka nie wymienia Loosen. — Sprawdzono na obrazie strony · XII 2026
 
 61. [Deutsches Reichs-Adreßbuch für Industrie, Gewerbe und Handel, 1906](https://archive.org/details/Posen) · DE  
-   Tom dla Pomorza, Poznańskiego, Prus Wschodnich i Zachodnich. Hasło Loosen (Westpr.): 299 mieszkańców, kasa oszczędnościowo-pożyczkowa, dwie gospody, sklep, młyn, krochmalnia. W wykazie dóbr „Max Gause”. — Odczytano XII 2026 · tekst rozpoznany maszynowo, bez porównania z obrazem strony
+   Tom dla Pomorza, Poznańskiego, Prus Wschodnich i Zachodnich. S. 293, hasło Loosen (Westpr.): 299 mieszkańców, kasa oszczędnościowo-pożyczkowa, dwie gospody, sklep, młyn, krochmalnia. S. 614, wykaz dóbr: „Max Gause”. — Sprawdzono na obrazie strony · XII 2026
 
 62. [Gesamt-Verzeichnis der Teilnehmer an den Fernsprechnetzen, 1914](https://archive.org/details/dlibra.bibliotekaelblaska.pl.35204_cz-b_300.46641610) · DE  
-   Sieć „Loosen, Westpr.”: von Gause, ekspedycja towarowa w Domisławiu, zarząd dóbr von Kocha w Raciniewie i inni. Przypisanie numerów do abonentów w tekście maszynowym jest niepewne. — Odczytano XII 2026 · tekst rozpoznany maszynowo, bez porównania z obrazem strony
+   Sieć „Loosen, Westpr.”: sześciu abonentów, od von Gausego (nr 1) do mleczarni w Ruthenbergu (nr 7). Szóstki w wykazie nie ma. Obraz 201. — Sprawdzono na obrazie strony · XII 2026
 
 63. [Die Presse. Ostmärkische Tageszeitung, Toruń 1916, nr 54](https://archive.org/details/kpbc.umk.pl.KM_01427_1916_I_054_169620) · DE  
    Rocznik 34. „Fideikommißbesitzer Dr. von Gause auf Loosen, Kreis Schlochau” wybrany zastępcą członka komisji odwoławczej podatku dochodowego rejencji kwidzyńskiej. Daty dziennej numeru nie ustalono. — Sprawdzono na obrazie strony · XII 2026
@@ -1120,6 +1136,21 @@ Daty publikacji odróżniamy od dat opisanych wydarzeń. Przy jednostkach oznacz
 
 93. [Max Bär, Der Adel und der adlige Grundbesitz in Polnisch-Preussen · Ruthenberg](https://digital.martin-opitz-bibliothek.de/detailseite/id/3321/page/139) · DE  
    Lipsk 1911, s. 128, obraz 139. Nr 1352, Ruthenberg oraz nr 1354, Schildberg. Warianty nazwiska w sąsiedztwie Łoży. Źródło porównawcze, nie akt sprzedaży z 1804 roku. — Sprawdzono na obrazie strony · XII 2026
+
+94. [Hans Fieker, Deutsche Standeserhebungen aus dem Jahre 1908](https://archive.org/details/archiv-fur-stamm-und-wappenkunde-10-r-11-r/page/n31/mode/1up) · DE  
+   Archiv für Stamm- und Wappenkunde, r. X, 1909/10, nr 1, s. 1 (obraz 31). „Gause, Gust. Philipp Max, Dr. jur., […] Fideikommissherr auf Loosen im Kreise Schlochau [20. August]”. W nawiasie data ogłoszenia w pruskim Staatsanzeiger. — Sprawdzono na obrazie strony · XII 2026
+
+95. [Carl Gause, architekt (1851–1907)](https://de.wikipedia.org/wiki/Carl_Gause) · DE  
+   Hasło w niemieckiej Wikipedii. Ojciec: „Ratsmaurermeister Gustav Gause (1821–1899)”. Wspólna firma G. & C. Gause w Berlinie od 1880 roku. Hasło nie wymienia Loosen ani Maxa von Gausego. — Odczytano hasło · akt i roczników, na które się powołuje, nie widzieliśmy · XII 2026
+
+96. [Marjorie Butler Harrison, Pennsylvania Descendants of Thomas Norris of Maryland, 1630–1959](https://archive.org/details/pennsylvaniadesc00harr/page/n98/mode/1up) · DE  
+   Ann Arbor 1959, s. 47, nr 202. „m. 6 Aug. 1922 at Loosen, Christa Helena Von Gause”. — Sprawdzono na obrazie strony · XII 2026
+
+97. [Deutsche Forst-Zeitung, 1929, nr 26](https://archive.org/details/dfz-442/page/n789/mode/1up) · DE  
+   T. 44, s. 675. Egzamin leśników prywatnych w Meseritz (Międzyrzeczu), 18–20 VI 1929. W komisji „Rittergutsbesitzer Dr. von Gause in Loosen”. — Sprawdzono na obrazie strony · XII 2026
+
+98. [Ost-Dok 3. Gemeindeseelenlisten und Ortspläne, wykaz K.-D. Kreplina](https://www.pommerscher-greif.de/wp-content/uploads/2023/07/Gemeindeseelenlisten.pdf#page=49) · DE  
+   Pommerscher Greif, powiat Schlochau, s. 49, poz. 42: Loosen, dwie listy mieszkańców i jeden plan. Wykaz informuje, że materiały istnieją. Ich treści nie podaje. — Sprawdzono w wykazie · samych list i planu nie widzieliśmy · XII 2026
 
 ## O opracowaniu
 
