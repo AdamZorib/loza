@@ -148,6 +148,8 @@ Za Czarnem przemawia jeszcze jeden druk, niezależny od księdza Fankidejskiego.
 
 W internetowej bazie dworów i pałaców podwójne nazwisko Manteuffel-Kiełpiński nosi pułkownik Piotr Ewald. Według noty miał Łożę i Olszanowo, a odziedziczył je po nim Franciszek Kiełpiński. Pruskie źródła z lat 1772–1789 tego obrazu nie potwierdzają. Wykaz wasali zna Franza starszego w Łoży i Wyczechach oraz Franza młodszego w Olszanowie, a Goldbeck pisze o kapitanie, nie o pułkowniku. Imienia Piotr w nich nie ma. Samo podobieństwo imion nie wystarcza też do utożsamienia Franciszka z którymś z dwóch Franzów. [11](https://dipp.info.pl/baza-dipp/pomorskie/powiat-czluchowski/gmina-czarne/palac-loza) [9](https://digital.martin-opitz-bibliothek.de/detailseite/id/3321/page/33) [10](https://archive.org/details/10000859bsb/page/n272/mode/1up)
 
+Podwójne nazwisko pojawia się za to w rejestrze królewskiej kancelarii, pół wieku przed pruskim wykazem. 3 listopada 1722 roku król wyznaczył komisję, która miała wytyczyć granicę. Po jednej stronie leżał królewski Hansfeld, czyli Nadziejewo. Po drugiej były ziemskie dobra „Losen”, czyli Łoża, i grunt należący do młyna „Franckenmühl”. Przy nich wpisano królewskiego podpułkownika de Manteuffel Kiełpińskiego, bez imienia. Był więc najpewniej właścicielem Łoży. Czy to Piotr Ewald z internetowej noty, wpis nie mówi. Nie wiemy też, jak komisja poprowadziła granicę. Nazwa młyna przypomina Wronckemühle z przywileju z 1526 roku, ale czy to ten sam młyn, nie wiemy. [144](http://agadd.home.net.pl/metrykalia/4/3/sygn.%2020/pages/PL_1_4_3-20_0021.htm)
+
 Według tej samej noty Kiełpińscy mieli sprzedać majątek w 1804 roku Pawłowi Przytarskiemu z Raciniewa. Wypisy Maxa Bära dla sąsiedniego Raciniewa przynoszą nazwisko Przywidzki, a przy innej posiadłości w powiecie także Przywicki. To wskazówka do poszukiwań. Brakuje aktu sprzedaży Łoży, który potwierdzałby imię, nazwisko kupującego oraz datę transakcji. [11](https://dipp.info.pl/baza-dipp/pomorskie/powiat-czluchowski/gmina-czarne/palac-loza) [93](https://digital.martin-opitz-bibliothek.de/detailseite/id/3321/page/139)
 
 ### Wojsko w okolicy, 1807 i 1813
@@ -703,6 +705,8 @@ Wybierz datę, żeby przejść do odpowiedniego miejsca w kronice.
 
 **1617** — Kościół w spisie nowego dekanatu w Czarnem. [6](https://poewangelicku.pl/przewodnik/dziedzictwo/de/loza-cmentarz.html)
 
+**3 XI 1722** — Komisja ma wytyczyć granicę między Łożą a Nadziejewem. [144](http://agadd.home.net.pl/metrykalia/4/3/sygn.%2020/pages/PL_1_4_3-20_0021.htm)
+
 **1772–1773** — Pruski kataster. W indeksie dwie serie po 21 wpisów. [8](https://www.odessa3.org/collections/land/wprussia/)
 
 **1774–1776** — Franz von Manteuffel mieszka u córki w Człuchowie. [9](https://digital.martin-opitz-bibliothek.de/detailseite/id/3321/page/33)
@@ -938,6 +942,8 @@ Wybierz datę, żeby przejść do odpowiedniego miejsca w kronice.
 **Kramm, Wilhelm** — Nauczyciel w wykazie szkolnym z 1887 roku.
 
 **Lipiński, Wojciech** — Według katalogu dworów miał część Łoży.
+
+**Manteuffel Kiełpiński, de** — Podpułkownik królewski, wpisany przy Łoży w 1722 roku.
 
 **Manteuffel, Franz von** — Ojciec i syn w wykazie wasali.
 
@@ -1547,6 +1553,9 @@ Daty publikacji odróżniamy od dat opisanych wydarzeń. Przy jednostkach oznacz
 
 143. [Amtsblatt der Königlichen Preußischen Regierung zu Bromberg, 1833](https://www.digitale-sammlungen.de/de/view/bsb10001681?page=184) · DE  
    S. 176. Ogłoszenie wyższego sądu krajowego w Kwidzynie z 6 lutego 1833 r. Gerdes w Niewiesczynie: Amts-Blatt Marienwerder 1822, s. 240, [skan](https://archive.org/details/bub_gb_mLIDAAAAcAAJ/page/n377/mode/1up). — Odczyt ze skanu · XII 2026
+
+144. [Metryka Koronna, Sigillata 20, lata 1721–1724](http://agadd.home.net.pl/metrykalia/4/3/sygn.%2020/pages/PL_1_4_3-20_0021.htm) · PL  
+   Archiwum Główne Akt Dawnych w Warszawie. K. 21, dawna s. 41, 3 XI 1722, komisja w sprawie granicy między Nadziejewem a Łożą i gruntem młyna Franckenmühl, Manteuffel Kiełpiński. — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
