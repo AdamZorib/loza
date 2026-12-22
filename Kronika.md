@@ -629,6 +629,14 @@ Pierwsze znane nam ogłoszenie, z 28 marca 2000 roku, zapowiadało na 14 kwietni
 
 W raporcie gminy za 2025 rok Łoża ma już własny wiersz w tabeli dowozów do podstawówki w Wyczechach. 30 września 2024 roku dowożono z niej dziesięcioro dzieci, rok później dziewięcioro. Liczby z gazety i z raportu dotyczą różnych grup uczniów. Kiedy rozpoczęły się kursy, pozostaje do ustalenia. [73](https://bip.czarne.pl/dokumenty/8768) [91](https://bibliotekacyfrowa.eu/Content/15407/15106-0001.pdf#page=7)
 
+### Woda i kanalizacja
+
+W 2024 roku Łoża nie miała jeszcze zbiorczej kanalizacji. Ścieki wywożono do oczyszczalni w Czarnem. Nową sieć z Wyczech do Łoży planowano razem z przebudową wodociągu. Projekt opóźniły uzgodnienia z właścicielami gruntów. Pozwolenie na budowę uzyskano dopiero w połowie grudnia 2024 roku, a prace miały się skończyć w maju następnego roku. [137](https://bip.czarne.pl/pobierz/12746)
+
+W 2024 roku gminna spółka sama ułożyła wodociąg do Łoży-Wybudowania. W miejscowej hydroforni wymieniła też złoża filtracyjne, bo w wodzie było za dużo mikroorganizmów. [137](https://bip.czarne.pl/pobierz/12746)
+
+Raport za 2025 rok wymienia przebudowę wodociągu z Wyczech do Łoży i stację podnoszenia ciśnienia wśród wykonanych prac. Zakończenie części kanalizacyjnej jest tam na liście zadań. Czy domy w Łoży są już podłączone, raport nie mówi. [138](https://bip.czarne.pl/pobierz/13669)
+
 ### Kiedy Łoża chciała mieć własne sołectwo
 
 W lipcu 2024 roku grupa mieszkańców złożyła wniosek o podział wspólnego sołectwa Wyczechy–Łoża. 9 września burmistrz zarządził konsultacje. Podczas głosowania 29 października za rozdzieleniem wsi opowiedziały się 42 osoby, 36 było przeciw. Według relacji Weekend FM frekwencja w całym sołectwie wyniosła 13,5 procent. [48](https://bip.czarne.pl/dokumenty/7855) [49](https://rada.czarne.pl/pliki/czarne/zalaczniki/340/protokol-z-obrad-xvii-sesji-rm-w-czarnem.pdf#page=5) [50](https://weekendfm.pl/?n=120540&slug=wyczechy-i-oza-w-gminie-czarne-nadal-beda-tworzyc-jedno-soectwo-radni-nie-zgodzili-sie-na-podzia)
@@ -654,6 +662,10 @@ Według spisu powszechnego z 2021 roku w Łoży mieszkały 94 osoby. Tę liczbę
 | 80 | 83 | 87 | 88 | 92 |
 
 Wszystkie liczby pokazują stan na koniec grudnia. 92 osoby gmina podawała już na 30 września 2025 roku i tyle samo wykazał raport za cały rok. W porównaniu z końcem 2021 roku liczba zameldowanych w Łoży wzrosła o dwanaście osób. [51](https://bip.czarne.pl/pobierz/13271#page=11) [73](https://bip.czarne.pl/dokumenty/8768)
+
+Spis powszechny z marca 2011 roku wykazał w Łoży 88 osób: 50 mężczyzn i 38 kobiet. Do spisu z 2021 roku przybyło więc sześciu mieszkańców. [136](https://stat.gov.pl/download/gfx/portalinformacyjny/pl/defaultaktualnosci/5670/21/1/1/1_miejscowosci_ludnosc_nsp2011.xlsx)
+
+W 2025 roku na plac zabaw w Łoży wydano z funduszu sołeckiego 6165,28 zł. [138](https://bip.czarne.pl/pobierz/13669)
 
 W planie po zmianach z 4 grudnia 2026 roku przy wspólnym sołectwie widnieje 63 834,72 zł. Z tej kwoty 7 657,13 zł przewidziano na doposażenie placu zabaw w samej Łoży. Z planu nie wynika, kiedy kupiono i zamontowano urządzenia. [52](https://czarne.pl/aktualnosci/gmina-czarne-fundusz-solecki-w-gminie-czarne-w-2026-roku.html) [92](https://bip.czarne.pl/pobierz/14108#page=6)
 
@@ -805,7 +817,11 @@ Wybierz datę, żeby przejść do odpowiedniego miejsca w kronice.
 
 **8 II 2002** — Rodzice zabiegają o dowóz dzieci do Wyczech. [91](https://bibliotekacyfrowa.eu/Content/15407/15106-0001.pdf#page=7)
 
+**31 III 2011** — Spis powszechny: 88 mieszkańców. [136](https://stat.gov.pl/download/gfx/portalinformacyjny/pl/defaultaktualnosci/5670/21/1/1/1_miejscowosci_ludnosc_nsp2011.xlsx)
+
 **29 X 2024** — Konsultacje w sprawie oddzielnego sołectwa. [49](https://rada.czarne.pl/pliki/czarne/zalaczniki/340/protokol-z-obrad-xvii-sesji-rm-w-czarnem.pdf#page=5) [50](https://weekendfm.pl/?n=120540&slug=wyczechy-i-oza-w-gminie-czarne-nadal-beda-tworzyc-jedno-soectwo-radni-nie-zgodzili-sie-na-podzia)
+
+**XII 2024** — Pozwolenie na kanalizację i wodociąg Wyczechy–Łoża. [137](https://bip.czarne.pl/pobierz/12746)
 
 **21 V 2025** — Spotkanie mieszkańców i radnych w Wyczechach. [49](https://rada.czarne.pl/pliki/czarne/zalaczniki/340/protokol-z-obrad-xvii-sesji-rm-w-czarnem.pdf#page=5)
 
@@ -1491,6 +1507,15 @@ Daty publikacji odróżniamy od dat opisanych wydarzeń. Przy jednostkach oznacz
 
 135. [Amts-Blatt der Königlichen Regierung zu Marienwerder, 1848, nr 44](https://archive.org/details/bub_gb_i8sDAAAAcAAJ/page/n917/mode/1up) · DE  
    S. 264, poz. 937, wykaz wpłat z 22–28 października 1848 r.: „Patrimonialgericht Loosen und Geglerfelde zu Hammerstein für die minorenne Caroline Prodöhl”, 20 talarów. — Odczyt ze skanu · XII 2026
+
+136. [Ludność w miejscowościach statystycznych, spis powszechny 2011](https://stat.gov.pl/download/gfx/portalinformacyjny/pl/defaultaktualnosci/5670/21/1/1/1_miejscowosci_ludnosc_nsp2011.xlsx) · PL  
+   Arkusz GUS, stan na 31 III 2011 r. Łoża, symbol 0742581: 88 osób, w tym 50 mężczyzn i 38 kobiet. — Odczyt danych · XII 2026
+
+137. [Raport o stanie Gminy Czarne za 2024 rok](https://bip.czarne.pl/pobierz/12746) · PL  
+   S. 140 i 142, obrazy 144 i 146. Ścieki, wodociąg do Łoży-Wybudowania, złoża filtracyjne, pozwolenie na budowę. — Odczyt ze skanu · XII 2026
+
+138. [Raport o stanie Gminy Czarne za 2025 rok](https://bip.czarne.pl/pobierz/13669) · PL  
+   S. 163 i 166, obrazy 165 i 168. Sieć wodociągowa Wyczechy–Łoża. S. 44, obraz 46, plac zabaw w Łoży. — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
