@@ -123,6 +123,8 @@ W indeksie znaleźliśmy 42 wiersze, w których obok siebie występują *Loosen*
 
 Pisownia części nazwisk zmienia się przy drugim odczycie. George Neumann traci ostatnią literę i zostaje Neumanem. Jeszcze większą różnicę widać między zapisami *Frantz Mantenfel* i *Frantz von Manteufel*. Przy poszukiwaniach genealogicznych pominięcie jednej pisowni ukryłoby część wyników. [8](https://www.odessa3.org/collections/land/wprussia/)
 
+Ile osób mieszkało w Łoży, policzył z odpisów tego samego katastru Georg Dabinnus. Wyszło mu 127 osób na 24 włókach. Franz von Manteuffel mieszkał wtedy na miejscu, z żoną, synem i córką. Dwa lata później inny spis zastał go już u córki w Człuchowie. [169](https://www.digitale-sammlungen.de/de/view/bsb00096791?page=138)
+
 > **Ile osób kryją 42 wiersze?**  
 > Na każdy z dwóch filmów przypada po 21 wpisów. Wspólny numer 18113044 i pozycja 10 pomagają je porównać. W indeksie nazwisk zachowaliśmy osobno warianty pisowni. Liczby mówią o wystąpieniach w indeksie. Ustalenie liczby gospodarzy wymaga wglądu w rękopisy. Na stronie 119 filmu 6039 stoi jeszcze 19 wierszy opisanych „Loosen/Gotzkau”, z nazwiskami takimi jak Beckier, Brummer, Heyck, Mendel czy Zimmerman. Czy dotyczą Łoży, czy sąsiedniego Gockowa, rozstrzygnie dopiero rękopis. [8](https://www.odessa3.org/collections/land/wprussia/)
 
@@ -917,6 +919,7 @@ Wybierz datę, żeby przejść do odpowiedniego miejsca w kronice.
 
 | Rok | Osoby | Kogo uwzględniono |
 |---|---|---|
+| 1772 | 127 | Cała wieś z dworem. Policzone z odpisów katastru. [169](https://www.digitale-sammlungen.de/de/view/bsb00096791?page=138) |
 | 1822 | 46 | Słownik Mützella i Kruga, liczba najpewniej niepełna. [101](https://archive.org/details/10000947bsb/page/n133/mode/1up) |
 | 1846 | 180 | Leksykon Huhna, rok wydania tomu. Wieś, 21 domów. [112](https://archive.org/details/11416182bsb/page/n181/mode/1up) |
 | 1858 | 316 | Wieś i dobra razem w podręczniku adresowym. [54](https://archive.org/details/WestPrussia-AddressBooks/Statistisch%20Topographisches%20Adress-Handbuch%20von%20Westpreussen%201858/page/n346/mode/1up) |
@@ -1697,6 +1700,9 @@ Daty publikacji odróżniamy od dat opisanych wydarzeń. Przy jednostkach oznacz
 
 168. [Königlich privilegirte Berlinische Zeitung, 1 IV 1848](https://www.digitale-sammlungen.de/de/view/bsb10505447?page=17) · DE  
    Odezwa z powiatu człuchowskiego z 26 III 1848 r., podpisy właścicieli dóbr i mieszczan. — Odczyt ze skanu · XII 2026
+
+169. [Georg Dabinnus, Die ländliche Bevölkerung Pommerellens im Jahre 1772, 1953](https://www.digitale-sammlungen.de/de/view/bsb00096791?page=138) · DE  
+   S. 128, poz. 463: „Loosen”, właściciel „F. v. Manteuffel”, 24 włóki, 127 mieszkańców. S. 25: rodzina właściciela. Praca na podstawie odpisów katastru z lat 1772–1773, bo oryginałów autor nie miał. — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
