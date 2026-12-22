@@ -158,7 +158,9 @@ Dwie następne teczki dotyczą rachunków z lat 1846–1848 i dzierżawy gruntó
 
 ### Czterdzieści sześć osób?
 
-Ten sam słownik podaje, że Łoża jest wsią szlachecką, a jako zwierzchność wpisuje Geglenfelde, czyli Wyczechy. Mieszkańców liczy zaledwie 46. To zagadka, bo w 1789 roku było tu dziewiętnaście palenisk, a w 1858 roku 316 osób. Liczba jest najpewniej niepełna, może obejmuje tylko część wsi. Autorzy tego nie wyjaśniają. [101](https://archive.org/details/10000947bsb/page/n133/mode/1up) [10](https://archive.org/details/10000859bsb/page/n272/mode/1up) [54](https://archive.org/details/WestPrussia-AddressBooks)
+Ten sam słownik podaje, że Łoża jest wsią szlachecką, a jako zwierzchność wpisuje Geglenfelde, czyli Wyczechy. Mieszkańców liczy zaledwie 46. To zagadka, bo w 1789 roku było tu dziewiętnaście palenisk, a w 1858 roku 316 osób. Liczba jest najpewniej niepełna, może obejmuje tylko część wsi. Autorzy tego nie wyjaśniają. [101](https://archive.org/details/10000947bsb/page/n133/mode/1up) [10](https://archive.org/details/10000859bsb/page/n272/mode/1up) [54](https://archive.org/details/WestPrussia-AddressBooks/Statistisch%20Topographisches%20Adress-Handbuch%20von%20Westpreussen%201858/page/n346/mode/1up)
+
+Leksykon Niemiec Eugena Huhna, w tomie z 1846 roku, liczy w Loosen 21 domów i 180 mieszkańców. [112](https://archive.org/details/11416182bsb/page/n181/mode/1up)
 
 ![Łoża w słowniku z 1822 roku](assets/slownik22.webp)
 
@@ -166,11 +168,11 @@ Pozycja 2986. W kolumnie zwierzchności Geglenfelde, czyli Wyczechy. Dalej fili
 
 ### Trzysta dwadzieścia osób pod trzydziestoma dachami
 
-Nazwisko Rieck pojawia się w druku już w 1858 roku. Podręcznik adresowy Prus Zachodnich podaje dla wsi i dóbr razem 316 mieszkańców i właściciela Riecka. Ewangelików przypisuje do parafii w Raciniewie, katolików i pocztę do Czarnego. Stronę wcześniej stoją Wyczechy ze 161 mieszkańcami. Ich właścicielem jest „Rieck zu Lessen”. To zapewne błąd druku zamiast Loosen. Jedna rodzina miała wtedy oba sąsiednie majątki. [54](https://archive.org/details/WestPrussia-AddressBooks)
+Nazwisko Rieck pojawia się w druku już w 1858 roku. Podręcznik adresowy Prus Zachodnich podaje dla wsi i dóbr razem 316 mieszkańców i właściciela Riecka. Ewangelików przypisuje do parafii w Raciniewie, katolików i pocztę do Czarnego. Stronę wcześniej stoją Wyczechy ze 161 mieszkańcami. Ich właścicielem jest „Rieck zu Lessen”. To zapewne błąd druku zamiast Loosen. Jedna rodzina miała wtedy oba sąsiednie majątki. [54](https://archive.org/details/WestPrussia-AddressBooks/Statistisch%20Topographisches%20Adress-Handbuch%20von%20Westpreussen%201858/page/n346/mode/1up)
 
 ![Rieck w Łoży i w Wyczechach, 1858](assets/rieck58.webp)
 
-Wiersz Loosen z podręcznika adresowego Prus Zachodnich. Trójkąt oznacza parafię ewangelicką, krzyż katolicką. Liczba 316 to mieszkańcy wsi i dóbr razem. [54](https://archive.org/details/WestPrussia-AddressBooks)
+Wiersz Loosen z podręcznika adresowego Prus Zachodnich. Trójkąt oznacza parafię ewangelicką, krzyż katolicką. Liczba 316 to mieszkańcy wsi i dóbr razem. [54](https://archive.org/details/WestPrussia-AddressBooks/Statistisch%20Topographisches%20Adress-Handbuch%20von%20Westpreussen%201858/page/n346/mode/1up)
 
 W podręczniku statystycznym wydanym w 1868 roku gmina i dobra zajmują jeden wiersz. Z 75 budynków trzydzieści było mieszkalnych. Spośród 320 mieszkańców 317 zapisano jako ewangelików, troje jako katolików. Ewangelicy należeli do parafii w Olszanowie, katolicy do parafii w Czarnem. [14](https://upload.wikimedia.org/wikipedia/commons/f/f8/Topographisch-statistisches_Handbuch_f%C3%BCr_den_Regierungsbezirk_Marienwerder._Nach_amtlichen_Quellen_im_Auftrage_der_K%C3%B6niglichen_Regierung_%28IA_bub_gb_cQMrAQAAMAAJ%29.pdf#page=222)
 
@@ -182,7 +184,7 @@ U góry wieś i majątek, okręg policyjny i parafie. Na dole ziemia, budynki, l
 
 Przy powierzchni pojawiają się dwie liczby. Na wieś przypadały nieco ponad 934 morgi, na dobra prawie 2869. Granicę pomiędzy nimi urzędnicy mieli jeszcze nieraz przesuwać. Polski słownik wymienia przy majątku wraz z folwarkiem Grünhof Charlotę Rieck. Powtarza też liczby mieszkańców i budynków znane z podręcznika. Nie należy traktować ich jako niezależnego pomiaru z 1884 roku. [14](https://upload.wikimedia.org/wikipedia/commons/f/f8/Topographisch-statistisches_Handbuch_f%C3%BCr_den_Regierungsbezirk_Marienwerder._Nach_amtlichen_Quellen_im_Auftrage_der_K%C3%B6niglichen_Regierung_%28IA_bub_gb_cQMrAQAAMAAJ%29.pdf#page=222) [7](https://dir.icm.edu.pl/pl/Slownik_geograficzny/Tom_V/762) [15](https://www.territorial.de/pommern/schlocha/loosen.htm)
 
-Jedna liczba w słowniku wymaga ostrożności. Hasło podaje „dobra mr. 2868 czyli hekt.” i dalej wylicza 881 hektarów. To dwie różne miary. Prawie 2869 mórg z 1868 roku to około 732 hektarów. Dla wsi rachunek się zgadza: 934 morgi to niespełna 239 hektarów, tyle co w spisie z 1885 roku. Liczba 881 pochodzi więc z innego, późniejszego zestawienia. Jej składniki sumują się zresztą do 879. Obszar dworski miał 867 hektarów w 1885 roku, 866 w 1903 i 891,5 w 1905 roku. Przeliczenie mórg jest nasze. [7](https://dir.icm.edu.pl/pl/Slownik_geograficzny/Tom_V/762) [14](https://upload.wikimedia.org/wikipedia/commons/f/f8/Topographisch-statistisches_Handbuch_f%C3%BCr_den_Regierungsbezirk_Marienwerder._Nach_amtlichen_Quellen_im_Auftrage_der_K%C3%B6niglichen_Regierung_%28IA_bub_gb_cQMrAQAAMAAJ%29.pdf#page=222) [19](https://pbc.gda.pl/dlibra/publication/11472/edition/7504) [27](https://archive.org/details/WestPrussia-AddressBooks) [28](https://kpbc.umk.pl/dlibra/publication/20642/edition/31688)
+Jedna liczba w słowniku wymaga ostrożności. Hasło podaje „dobra mr. 2868 czyli hekt.” i dalej wylicza 881 hektarów. To dwie różne miary. Prawie 2869 mórg z 1868 roku to około 732 hektarów. Dla wsi rachunek się zgadza: 934 morgi to niespełna 239 hektarów, tyle co w spisie z 1885 roku. Liczba 881 pochodzi więc z innego, późniejszego zestawienia. Jej składniki sumują się zresztą do 879. Obszar dworski miał 867 hektarów w 1885 roku, 866 w 1903 i 891,5 w 1905 roku. Przeliczenie mórg jest nasze. [7](https://dir.icm.edu.pl/pl/Slownik_geograficzny/Tom_V/762) [14](https://upload.wikimedia.org/wikipedia/commons/f/f8/Topographisch-statistisches_Handbuch_f%C3%BCr_den_Regierungsbezirk_Marienwerder._Nach_amtlichen_Quellen_im_Auftrage_der_K%C3%B6niglichen_Regierung_%28IA_bub_gb_cQMrAQAAMAAJ%29.pdf#page=222) [19](https://pbc.gda.pl/dlibra/publication/11472/edition/7504) [27](https://archive.org/details/WestPrussia-AddressBooks/Westpreussisches%20Gueter-Adressbuch-%201903/page/n179/mode/1up) [28](https://kpbc.umk.pl/dlibra/publication/20642/edition/31688)
 
 ## 1874–1899 · Gdzie zapisywano narodziny, śluby i zgony?
 
@@ -335,15 +337,15 @@ Relacja z listopada 1900 roku. Wzmianka dotyczy zasad stosowanych w Szczecinku. 
 
 ### Na co przeznaczano 866 hektarów
 
-W księdze adresowej majątków z 1903 roku nazwisko Gause stoi na prawej stronie rozkładówki. Po lewej zapisano, nad czym sprawował pieczę. Z 866 hektarów aż 475 stanowiła ziemia orna z ogrodami, 349 zajmował las, 14 łąki, a 11 pastwiska. Pozostałe 17 hektarów przypisano do wspólnej rubryki z nieużytkami, podwórzami i drogami. [27](https://archive.org/details/WestPrussia-AddressBooks)
+W księdze adresowej majątków z 1903 roku nazwisko Gause stoi na prawej stronie rozkładówki. Po lewej zapisano, nad czym sprawował pieczę. Z 866 hektarów aż 475 stanowiła ziemia orna z ogrodami, 349 zajmował las, 14 łąki, a 11 pastwiska. Pozostałe 17 hektarów przypisano do wspólnej rubryki z nieużytkami, podwórzami i drogami. [27](https://archive.org/details/WestPrussia-AddressBooks/Westpreussisches%20Gueter-Adressbuch-%201903/page/n179/mode/1up)
 
-W oborach i stajniach spisano 23 konie, 83 sztuki bydła, w tym 47 krów, a także 80 świń. Największe stado liczyło **557 owiec**. Na końcu wiersza pojawia się słowo *Stärkefabrik*. W majątku działała krochmalnia. Czysty dochód gruntowy wyceniono na 3015 marek. Jako pocztę i stację księga podaje Czarne, osiem i pół kilometra od dworu. [27](https://archive.org/details/WestPrussia-AddressBooks)
+W oborach i stajniach spisano 23 konie, 83 sztuki bydła, w tym 47 krów, a także 80 świń. Największe stado liczyło **557 owiec**. Na końcu wiersza pojawia się słowo *Stärkefabrik*. W majątku działała krochmalnia. Czysty dochód gruntowy wyceniono na 3015 marek. Jako pocztę i stację księga podaje Czarne, osiem i pół kilometra od dworu. [27](https://archive.org/details/WestPrussia-AddressBooks/Westpreussisches%20Gueter-Adressbuch-%201903/page/n179/mode/1up)
 
 Księga adresowa Rzeszy z 1906 roku pokazuje wieś od strony handlu. Przy Loosen wymienia 299 mieszkańców, kasę oszczędnościowo-pożyczkową, dwie gospody, Karla Dennina i W. Klaffkego, sklep Isidora Rosenberga, młyn Gustava Grotha i krochmalnię dr. Gausego. W wykazie dóbr tego samego tomu właściciel ma imię Max. [61](https://archive.org/details/Posen/1906%20Deutsches%20Reichs%20Adre%C3%9Fbuch%20Pommern%2C%20Posen%2C%20Ostpreu%C3%9Fen%2C%20Westpreu%C3%9Fen)
 
 ![Majątek Gausego w księdze z 1903 roku](assets/majatek.webp)
 
-U góry powierzchnia, zwierzęta i krochmalnia. U dołu właściciel, poczta, parafie i administracja. Warto zwrócić uwagę na podział kolumny bydła. [27](https://archive.org/details/WestPrussia-AddressBooks)
+U góry powierzchnia, zwierzęta i krochmalnia. U dołu właściciel, poczta, parafie i administracja. Warto zwrócić uwagę na podział kolumny bydła. [27](https://archive.org/details/WestPrussia-AddressBooks/Westpreussisches%20Gueter-Adressbuch-%201903/page/n179/mode/1up)
 
 Z dawnego zespołu dworskiego internetowa baza dworów i pałaców opisuje park krajobrazowy i oficynę z końca XIX wieku. Jej elewację wykonano z cegły licowej i ozdobiono ceramiką. Na liście członków niemieckiego towarzystwa dendrologicznego z 1908 roku pojawia się dr Gause z Loosen w Prusach Zachodnich. To ślad zainteresowania drzewami. Nie wystarcza do przypisania mu projektu parku. [11](https://dipp.info.pl/baza-dipp/pomorskie/powiat-czluchowski/gmina-czarne/palac-loza) [29](https://www.zobodat.at/pdf/Mitt-Deutschen-dendrol-Ges_17_0234-0279.pdf#page=20)
 
@@ -637,7 +639,9 @@ Wybierz datę, żeby przejść do odpowiedniego miejsca w kronice.
 
 **1830–1837** — Ustają regularne nabożeństwa. Siedem lat później wali się ściana kościoła. [7](https://dir.icm.edu.pl/pl/Slownik_geograficzny/Tom_V/762)
 
-**1858** — Podręcznik adresowy: 316 mieszkańców, właściciel Rieck. [54](https://archive.org/details/WestPrussia-AddressBooks)
+**1846** — Leksykon Huhna: 21 domów i 180 mieszkańców. [112](https://archive.org/details/11416182bsb/page/n181/mode/1up)
+
+**1858** — Podręcznik adresowy: 316 mieszkańców, właściciel Rieck. [54](https://archive.org/details/WestPrussia-AddressBooks/Statistisch%20Topographisches%20Adress-Handbuch%20von%20Westpreussen%201858/page/n346/mode/1up)
 
 **1868** — Opis Łoży w urzędowym podręczniku statystycznym. [14](https://upload.wikimedia.org/wikipedia/commons/f/f8/Topographisch-statistisches_Handbuch_f%C3%BCr_den_Regierungsbezirk_Marienwerder._Nach_amtlichen_Quellen_im_Auftrage_der_K%C3%B6niglichen_Regierung_%28IA_bub_gb_cQMrAQAAMAAJ%29.pdf#page=222)
 
@@ -667,7 +671,7 @@ Wybierz datę, żeby przejść do odpowiedniego miejsca w kronice.
 
 **1899–1900** — Wybór dr. Gausego do sejmiku powiatowego. [25](https://kpbc.umk.pl/Content/163280/PDF/KM_01427_1900_015.pdf#page=2)
 
-**1903** — Spis majątku wymienia krochmalnię i 557 owiec. [27](https://archive.org/details/WestPrussia-AddressBooks)
+**1903** — Spis majątku wymienia krochmalnię i 557 owiec. [27](https://archive.org/details/WestPrussia-AddressBooks/Westpreussisches%20Gueter-Adressbuch-%201903/page/n179/mode/1up)
 
 **1905–1910** — Liczba mieszkańców wsi i dóbr łącznie spada z 340 do 308. [28](https://kpbc.umk.pl/dlibra/publication/20642/edition/31688) [30](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3)
 
@@ -742,7 +746,8 @@ Wybierz datę, żeby przejść do odpowiedniego miejsca w kronice.
 | Rok | Osoby | Kogo uwzględniono |
 |---|---|---|
 | 1822 | 46 | Słownik Mützella i Kruga, liczba najpewniej niepełna. [101](https://archive.org/details/10000947bsb/page/n133/mode/1up) |
-| 1858 | 316 | Wieś i dobra razem w podręczniku adresowym. [54](https://archive.org/details/WestPrussia-AddressBooks) |
+| 1846 | 180 | Leksykon Huhna, rok wydania tomu. Wieś, 21 domów. [112](https://archive.org/details/11416182bsb/page/n181/mode/1up) |
+| 1858 | 316 | Wieś i dobra razem w podręczniku adresowym. [54](https://archive.org/details/WestPrussia-AddressBooks/Statistisch%20Topographisches%20Adress-Handbuch%20von%20Westpreussen%201858/page/n346/mode/1up) |
 | 1868 | 320 | Wieś i dobra w roku wydania podręcznika. [14](https://upload.wikimedia.org/wikipedia/commons/f/f8/Topographisch-statistisches_Handbuch_f%C3%BCr_den_Regierungsbezirk_Marienwerder._Nach_amtlichen_Quellen_im_Auftrage_der_K%C3%B6niglichen_Regierung_%28IA_bub_gb_cQMrAQAAMAAJ%29.pdf#page=222) |
 | 1885 | 343 | 220 we wsi i 123 w dobrach. [19](https://pbc.gda.pl/dlibra/publication/11472/edition/7504) |
 | 1905 | 340 | 192 we wsi i 148 w dobrach. [28](https://kpbc.umk.pl/dlibra/publication/20642/edition/31688) |
@@ -877,7 +882,7 @@ Liczba obok nazwiska oznacza, ile razy indeks wymienia je pod Loosen. Zachowano 
 
 ### Gdzie szukać metryk?
 
-Parafia ewangelicka zmieniała się. Spisy z 1868, 1885, 1905 i 1925 roku podają **Elsenau** (Olszanowo). Podręcznik z 1858 roku i spis z 1910 roku podają **Ruthenberg** (Raciniewo), tak samo niemiecki wykaz miejscowości. Ewangelickich wpisów trzeba więc szukać w obu parafiach. [14](https://upload.wikimedia.org/wikipedia/commons/f/f8/Topographisch-statistisches_Handbuch_f%C3%BCr_den_Regierungsbezirk_Marienwerder._Nach_amtlichen_Quellen_im_Auftrage_der_K%C3%B6niglichen_Regierung_%28IA_bub_gb_cQMrAQAAMAAJ%29.pdf#page=222) [19](https://pbc.gda.pl/dlibra/publication/11472/edition/7504) [28](https://kpbc.umk.pl/dlibra/publication/20642/edition/31688) [33](https://www.wbc.poznan.pl/dlibra/publication/edition/126785) [54](https://archive.org/details/WestPrussia-AddressBooks) [30](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3) [75](https://westpreussen.de/pages/forschungshilfen/ortsverzeichnis/details.php?ID=4029)
+Parafia ewangelicka zmieniała się. Spisy z 1868, 1885, 1905 i 1925 roku podają **Elsenau** (Olszanowo). Podręcznik z 1858 roku i spis z 1910 roku podają **Ruthenberg** (Raciniewo), tak samo niemiecki wykaz miejscowości. Ewangelickich wpisów trzeba więc szukać w obu parafiach. [14](https://upload.wikimedia.org/wikipedia/commons/f/f8/Topographisch-statistisches_Handbuch_f%C3%BCr_den_Regierungsbezirk_Marienwerder._Nach_amtlichen_Quellen_im_Auftrage_der_K%C3%B6niglichen_Regierung_%28IA_bub_gb_cQMrAQAAMAAJ%29.pdf#page=222) [19](https://pbc.gda.pl/dlibra/publication/11472/edition/7504) [28](https://kpbc.umk.pl/dlibra/publication/20642/edition/31688) [33](https://www.wbc.poznan.pl/dlibra/publication/edition/126785) [54](https://archive.org/details/WestPrussia-AddressBooks/Statistisch%20Topographisches%20Adress-Handbuch%20von%20Westpreussen%201858/page/n346/mode/1up) [30](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3) [75](https://westpreussen.de/pages/forschungshilfen/ortsverzeichnis/details.php?ID=4029)
 
 Wspólne dla wszystkich wsi pomoce są na portalu Ziemia Czarne: [przewodnik po dawnych nazwach, parafiach i księgach](https://adamzorib.github.io/czarne/przodkowie.html), [skorowidz nazwisk](https://adamzorib.github.io/czarne/nazwiska.html) oraz [słownik dawnych miar i urzędów](https://adamzorib.github.io/czarne/slownik.html).
 
@@ -937,7 +942,7 @@ W 1942 roku połączenia do dr. Dietza w Biernatce szukano pod hasłem Loosen. N
 
 ### Raciniewo (Ruthenberg)
 
-Według późniejszej noty dobra w Łoży miał kupić w 1804 roku Paweł Przytarski z Raciniewa. W 1858 i 1910 roku ewangelików z Łoży zaliczano do tutejszej parafii. Niemiecką nazwę wsi nosi arkusz mapy całej okolicy. [11](https://dipp.info.pl/baza-dipp/pomorskie/powiat-czluchowski/gmina-czarne/palac-loza) [54](https://archive.org/details/WestPrussia-AddressBooks) [30](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3) [38](http://igrek.amzp.pl/details.php?id=7233)
+Według późniejszej noty dobra w Łoży miał kupić w 1804 roku Paweł Przytarski z Raciniewa. W 1858 i 1910 roku ewangelików z Łoży zaliczano do tutejszej parafii. Niemiecką nazwę wsi nosi arkusz mapy całej okolicy. [11](https://dipp.info.pl/baza-dipp/pomorskie/powiat-czluchowski/gmina-czarne/palac-loza) [54](https://archive.org/details/WestPrussia-AddressBooks/Statistisch%20Topographisches%20Adress-Handbuch%20von%20Westpreussen%201858/page/n346/mode/1up) [30](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3) [38](http://igrek.amzp.pl/details.php?id=7233)
 
 ### Bińcze (Bärenwalde)
 
@@ -945,7 +950,7 @@ Po wyprowadzce barona von der Goltza z Bińcza jego miejsce w sejmiku zajął w�
 
 ### Wyczechy (Geglenfelde)
 
-W obu wsiach miał dobra Franz von Manteuffel, a w XIX wieku rodzina Rieck. W księdze zgonów urzędu Loosen z 1876 roku pierwszy wpis sporządzono właśnie w Wyczechach. Od 1954 roku Łoża należała do gromady Wyczechy. [9](https://digital.martin-opitz-bibliothek.de/detailseite/id/3321/page/33) [54](https://archive.org/details/WestPrussia-AddressBooks) [16](https://metryki.genealodzy.pl/id5347) [65](https://archive.org/details/jbc.bj.uj.edu.pl.0018_NDIGCZAS038477_106109773)
+W obu wsiach miał dobra Franz von Manteuffel, a w XIX wieku rodzina Rieck. W księdze zgonów urzędu Loosen z 1876 roku pierwszy wpis sporządzono właśnie w Wyczechach. Od 1954 roku Łoża należała do gromady Wyczechy. [9](https://digital.martin-opitz-bibliothek.de/detailseite/id/3321/page/33) [54](https://archive.org/details/WestPrussia-AddressBooks/Statistisch%20Topographisches%20Adress-Handbuch%20von%20Westpreussen%201858/page/n346/mode/1up) [16](https://metryki.genealodzy.pl/id5347) [65](https://archive.org/details/jbc.bj.uj.edu.pl.0018_NDIGCZAS038477_106109773)
 
 ### Domisław (Domslaff)
 
@@ -985,7 +990,7 @@ Im Vasallenverzeichnis von 1774–1776 ist Franz von Manteuffel als Besitzer von
 
 Bis 1830 kam der katholische Pfarrer aus Hammerstein gewöhnlich jeden dritten Sonntag zum Gottesdienst. 1837 stürzte eine Wand der Kirche ein. Für die evangelische Schule sind 1887 zwei Klassen und 182 Kinder verzeichnet. Neben dem Hauptlehrer Wilhelm Kramm war eine zweite Stelle vorgesehen. Sie war damals unbesetzt. [7](https://dir.icm.edu.pl/pl/Slownik_geograficzny/Tom_V/762) [21](https://dlibra.bibliotekaelblaska.pl/Content/10211/PDF/34856_300.pdf#page=133)
 
-1910 lebten 147 Menschen in der Landgemeinde und 161 im Gutsbezirk. Am 30. September 1928 wurde der Gutsbezirk in die Landgemeinde eingegliedert. Für die Familienforschung sind die evangelischen Kirchspiele Elsenau und Ruthenberg, die katholische Pfarrei Hammerstein und das Standesamt Loosen wichtige Anlaufstellen. Im Juni 1890 brannte das Herrenhaus des Ritterguts ab. Besitzer war damals der Berliner Ratsmaurermeister Gause. [57](https://archive.org/details/dlibra.bibliotekaelblaska.pl.136.9427811) [54](https://archive.org/details/WestPrussia-AddressBooks) [30](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3) [15](https://www.territorial.de/pommern/schlocha/loosen.htm) [33](https://www.wbc.poznan.pl/dlibra/publication/edition/126785) [17](https://westpreussen.de/pages/forschungshilfen/standesamtsregister/quellen.php?ID=354)
+1910 lebten 147 Menschen in der Landgemeinde und 161 im Gutsbezirk. Am 30. September 1928 wurde der Gutsbezirk in die Landgemeinde eingegliedert. Für die Familienforschung sind die evangelischen Kirchspiele Elsenau und Ruthenberg, die katholische Pfarrei Hammerstein und das Standesamt Loosen wichtige Anlaufstellen. Im Juni 1890 brannte das Herrenhaus des Ritterguts ab. Besitzer war damals der Berliner Ratsmaurermeister Gause. [57](https://archive.org/details/dlibra.bibliotekaelblaska.pl.136.9427811) [54](https://archive.org/details/WestPrussia-AddressBooks/Statistisch%20Topographisches%20Adress-Handbuch%20von%20Westpreussen%201858/page/n346/mode/1up) [30](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3) [15](https://www.territorial.de/pommern/schlocha/loosen.htm) [33](https://www.wbc.poznan.pl/dlibra/publication/edition/126785) [17](https://westpreussen.de/pages/forschungshilfen/standesamtsregister/quellen.php?ID=354)
 
 1570 und 1653 gehörten auch Ruthenberg und Geglenfelde zur Pfarrei Loosen. Am 20. August 1908 wurde die Erhebung des Gutsherrn Max Gause in den preußischen Adelsstand bekannt gegeben. In den deutschen Verlustlisten von 1914 bis 1919 gibt es 73 Einträge zu Loosen, fünfzehn davon betreffen Gefallene und Verstorbene. [100](https://archive.org/details/dlibra.bibliotekaelblaska.pl.Heft74.25892327/page/n157/mode/1up) [94](https://archive.org/details/archiv-fur-stamm-und-wappenkunde-10-r-11-r/page/n31/mode/1up) [107](https://des.genealogy.net/eingabe-verlustlisten/search)
 
@@ -1075,7 +1080,7 @@ Daty publikacji odróżniamy od dat opisanych wydarzeń. Przy jednostkach oznacz
 26. [Der Gesellige, nr 278](https://archive.org/details/kpbc.umk.pl.KM_02475_1900_278_260969/page/n1/mode/1up) · DE  
    28 XI 1900, s. 2. Relacja ze zjazdu rolników w Człuchowie, pytanie o magazyny zbożowe. — Sprawdzono na obrazie strony · XII 2026
 
-27. [Westpreussisches Güter-Adressbuch, wyd. Niekammera](https://archive.org/details/WestPrussia-AddressBooks) · DE  
+27. [Westpreussisches Güter-Adressbuch, wyd. Niekammera](https://archive.org/details/WestPrussia-AddressBooks/Westpreussisches%20Gueter-Adressbuch-%201903/page/n179/mode/1up) · DE  
    Szczecin 1903, s. 144–145, Loosen, Rittergut. W pliku z 1903 r. obrazy 180–181. Zestawiono nagłówki i odpowiadające sobie wiersze dwóch stron. — Sprawdzono na obrazie strony · XII 2026
 
 28. [Gemeindelexikon für die Provinz Westpreußen, spis z 1 XII 1905](https://kpbc.umk.pl/dlibra/publication/20642/edition/31688) · DE  
@@ -1156,7 +1161,7 @@ Daty publikacji odróżniamy od dat opisanych wydarzeń. Przy jednostkach oznacz
 53. [Polska w liczbach, wieś Łoża, gmina Czarne](https://www.polskawliczbach.pl/wies_Loza_czarne_pomorskie) · PL  
    Zestawienie danych NSP 2021 dla miejscowości o identyfikatorze SIMC 0742581. Dane spisowe i współrzędne miejscowości. — Liczbę sprawdzono w Banku Danych Lokalnych GUS · samej strony nie otwierano · XII 2026
 
-54. [Statistisch-Topographisches Adress-Handbuch von Westpreussen, 1858](https://archive.org/details/WestPrussia-AddressBooks) · DE  
+54. [Statistisch-Topographisches Adress-Handbuch von Westpreussen, 1858](https://archive.org/details/WestPrussia-AddressBooks/Statistisch%20Topographisches%20Adress-Handbuch%20von%20Westpreussen%201858/page/n346/mode/1up) · DE  
    S. 199: „Loosen, Ritterg. und Df., 316 E., Besitzer Rieck”, parafia ewangelicka Ruthenberg, katolicka i poczta Hammerstein. S. 198: Geglenfelde, 161 mieszkańców, „Rittergutsbes. Rieck zu Lessen”. — Sprawdzono na obrazie strony · XII 2026
 
 55. [C. Leuchs, Adressbuch aller Länder der Erde, tom dla Prus Zachodnich, 1885](https://archive.org/details/17524144128888bsb-11654085) · DE  
@@ -1329,6 +1334,9 @@ Daty publikacji odróżniamy od dat opisanych wydarzeń. Przy jednostkach oznacz
 
 111. [H. Freytag, Ein Stolper Ordiniertenverzeichnis von 1574–1591](https://archive.org/details/archiv-fur-reformationsgeschichte-10/page/n382/mode/1up) · DE  
    Archiv für Reformationsgeschichte, t. 10, 1912/13, s. 368 i 369, nr 54 i 64, z objaśnieniami wydawcy. Rok 1589 na następnym obrazie, n383. — Sprawdzono na obrazie strony · XII 2026
+
+112. [Eugen Huhn, Topographisch-statistisch-historisches Lexikon von Deutschland, t. 4](https://archive.org/details/11416182bsb/page/n181/mode/1up) · DE  
+   Hildburghausen 1846, s. 168. „Loosen”, powiat Schlochau, wieś, 21 domów i 180 mieszkańców. Na tej samej stronie dwie inne miejscowości o tej nazwie. Leksykon korzystał ze starszych wykazów, więc liczby mogą być wcześniejsze. — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
