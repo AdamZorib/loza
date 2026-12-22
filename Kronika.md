@@ -51,7 +51,7 @@ Pierwszy wiersz zaczyna się od słów „Losen integram”, czyli „całą Ło
 
 31 października 1557 roku w Wilnie przywilej potwierdził Zygmunt August. Pokazał mu go Henning a Walde z Łoży, poseł księcia pomorskiego Filipa. Prosił także w imieniu czterech braci. Byli to Baltazar, doktor praw i starosta w Ueckermünde, Mateusz, Jerzy i Ewald. Czy ten Henning to właściciel z 1526 roku, czy jego syn, z wpisu nie wynika. [130](http://agadd2.home.net.pl/metrykalia/MK/0091/PL_1_4_1-091_0026.html)
 
-24 lipca 1569 roku w Lublinie król wyznaczył 200 florenów rocznie innemu lub temu samemu posłowi z Pomorza. Zapisano go jako *Emigius a Walden*. Może to Henning z Łoży, ale pewności nie mamy. [131](http://agadd2.home.net.pl/metrykalia/MK/0105/PL_1_4_1-105_0584.html)
+24 lipca 1569 roku w Lublinie król wyznaczył 200 florenów rocznej pensji posłowi księcia pomorskiego. Zapisano go jako *Emigius a Walden*. Może to Henning z Łoży, ale pewności nie mamy. [131](http://agadd2.home.net.pl/metrykalia/MK/0105/PL_1_4_1-105_0584.html)
 
 ### Dziedzic jako świadek
 
