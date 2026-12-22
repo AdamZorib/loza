@@ -95,6 +95,8 @@ Dwa wpisy z końca XVI wieku w omówieniu słupskich ordynacji. Krzemieniewo wys
 
 Zaledwie pokolenie później ślad miejscowej świątyni prowadzi do źródeł katolickich. W 1617 roku arcybiskup Gembicki uwzględnił ją wśród dziewiętnastu kościołów nowego dekanatu w Czarnem. Nie zachowała się w tych wzmiankach odpowiedź na pytanie, czy obie wspólnoty korzystały kolejno z tego samego budynku. [6](https://poewangelicku.pl/przewodnik/dziedzictwo/de/loza-cmentarz.html)
 
+Historyk Lech Łbik uważa, że kościół w Łoży zbudowali luteranie. Zalicza go do osiemnastu nowych kościołów ewangelickich, które powstały w powiecie w drugiej połowie XVI wieku. Cztery z nich, w tym łoski, przejęli w XVII wieku katolicy. [159](https://archive.org/details/kpbc.umk.pl.EOD_OPEN_010_13_242955/page/n68/mode/1up)
+
 ### Kiedy Łoża miała własną parafię
 
 Ernst Bahr, badacz dawnych granic Prus Królewskich, opisał w 1938 roku podział okolicy na parafie. Według niego i w 1570, i w **1653 roku** do Łoży należały Raciniewo i Wyczechy. W 1570 roku przypisano do niej także Richenwalde. Sam rejestr z 1570 roku potwierdza to tylko częściowo. Do parafii Loiisen zalicza Raciniewo i Richenwaldt. To późniejsze Richenwalde, po wojnie Zalesie. [122](https://archive.org/details/jbc.bj.uj.edu.pl.0006_NDIGCZAS038538_106406086/page/n50/mode/1up) Przy Wyczechach zapisano natomiast własny kościół, a Gockowo przypisano do parafii w Wyczechach. Na czym Bahr oparł inny podział, nie wiemy. [110](https://jbc.bj.uj.edu.pl/Content/798568/NDIGDRUK048573.pdf#page=258) Łoża była w każdym razie przez pewien czas ośrodkiem dla sąsiadów, a nie filią cudzego kościoła. Zgadza się to z polskim słownikiem, według którego Raciniewo i Wyczechy świadczyły na tutejszy kościół. [100](https://archive.org/details/dlibra.bibliotekaelblaska.pl.Heft74.25892327/page/n157/mode/1up) [7](https://dir.icm.edu.pl/pl/Slownik_geograficzny/Tom_V/762)
@@ -172,7 +174,7 @@ W wieży wisiał dzwon, w kościele był też mały dzwonek. W ołtarzu stała r
 
 Późniejsze opracowania podają Gerdesa jako właściciela Łoży pod 1816 rokiem. [69](https://zabytek.pl/pl/obiekty/park-palacowy-862979) [11](https://dipp.info.pl/baza-dipp/pomorskie/powiat-czluchowski/gmina-czarne/palac-loza) To najpewniej ten sam człowiek, który trzy lata wcześniej kierował obławą w powiecie. [134](https://archive.org/details/kpbc.umk.pl.Gromadzenie_POPC_031_21_252542/page/n155/mode/1up) W 1822 roku landrat Gerdes mieszkał w Niewiesczynie w powiecie świeckim. Landrat stał na czele powiatu. [143](https://www.digitale-sammlungen.de/de/view/bsb10001681?page=184)
 
-Landrat zmarł przed październikiem 1823 roku. Dziennik urzędowy zapowiedział wtedy wyprzedaż jego ruchomości w Niewiesczynie koło Świecia. Miała się zacząć 7 października i trwać kilka dni. Niewiesczyn wiąże więc landrata ze Świecia z późniejszymi ogłoszeniami o spadku. [147](https://www.digitale-sammlungen.de/de/view/bsb10014897?page=341)
+4 września 1823 roku landrat już nie żył. Z tego dnia pochodzi zapowiedź wyprzedaży jego ruchomości w Niewiesczynie koło Świecia. Miała się zacząć 7 października i trwać kilka dni. Niewiesczyn wiąże więc landrata ze Świecia z późniejszymi ogłoszeniami o spadku. [147](https://www.digitale-sammlungen.de/de/view/bsb10014897?page=341)
 
 W kwietniu 1825 roku Łoża i Wyczechy należały do spadku po „zmarłym landracie Gerdesie” i były pod zarządem przymusowym. Kurator, czyli wyznaczony zarządca, Konietzka szukał dzierżawcy na trzy lata, od świętego Jana. Licytację wyznaczono na 16 maja we dworze w Hammersteinie. Pola miały być obsiane, a do majątku należały żywy i martwy inwentarz oraz pokaźna owczarnia. Sam inwentarz, bez owiec, wyceniono na 1119 talarów. Dzierżawca musiał dać 1800 talarów kaucji. Rok wcześniej dobra też wydzierżawiano. [146](https://www.digitale-sammlungen.de/de/view/bsb10014899?page=265)
 
@@ -1612,7 +1614,7 @@ Daty publikacji odróżniamy od dat opisanych wydarzeń. Przy jednostkach oznacz
    S. 115–116 (obrazy 265–266). Ogłoszenie z 1 kwietnia 1825 r., podpisał Konietzka, kurator dóbr Loosen i Geglenfelde. — Odczyt ze skanu · XII 2026
 
 147. [Amts-Blatt der Königlichen Regierung zu Marienwerder, 1823, dodatek z ogłoszeniami](https://www.digitale-sammlungen.de/de/view/bsb10014897?page=341) · DE  
-   S. 297 (obraz 341): „Mobiliar-Nachlaß des verstorbenen Landrath Gerdes”. — Odczyt ze skanu · XII 2026
+   S. 297–298 (obrazy 341–342). Ogłoszenie z 4 września 1823 r.: „Mobiliar-Nachlaß des verstorbenen Landrath Gerdes”. — Odczyt ze skanu · XII 2026
 
 148. [Amts-Blatt der Königlichen Regierung zu Marienwerder, 1852, dodatek nadzwyczajny do nr 40](https://www.digitale-sammlungen.de/de/view/bsb10014924?page=327) · DE  
    6 X 1852, s. 6–7 dodatku (obrazy 326–327). Lista wyborców 10. okręgu do Pierwszej Izby, poz. 17: „Rieck, Rittergutsbes. auf Loosen”, podatek gruntowy 129 talarów 14 srebrnych groszy 1 fenig, dochodowy 60 talarów. — Odczyt ze skanu · XII 2026
@@ -1646,6 +1648,9 @@ Daty publikacji odróżniamy od dat opisanych wydarzeń. Przy jednostkach oznacz
 
 158. [GUS, Bank Danych Lokalnych, ludność miejscowości Łoża w 1998 i 2002 roku](https://bdl.stat.gov.pl/bdl/dane/podgrup/temat) · PL  
    Miejscowość o identyfikatorze 0742581, tematy P2883 i P2867. 1998: 99 osób, 2002: 100 osób. — Odczyt danych · XII 2026
+
+159. [Lech Łbik, Średniowieczne parafie w Ostrowitem i Silnie koło Chojnic](https://archive.org/details/kpbc.umk.pl.EOD_OPEN_010_13_242955/page/n68/mode/1up) · PL  
+   Baszta 13, Chojnice 2016, s. 67 i przypis 7. Wykaz osiemnastu kościołów wzniesionych przez luteranów w powiecie człuchowskim w drugiej połowie XVI wieku. — Sprawdzono na obrazie strony · XII 2026
 
 ## O opracowaniu
 
