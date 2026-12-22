@@ -146,6 +146,8 @@ Kościół św. Franciszka miał ściany o drewnianym szkielecie z wypełnieniem
 
 Według późniejszego opisu w 1837 roku runęła jedna strona kościoła. Wkrótce rozebrano resztę. Autor hasła w *Słowniku geograficznym*, podpisany „Kś. F.”, obarczył odpowiedzialnością patrona o nazwisku Rieck, któremu zarzucał upór w sprawie remontu. Tekst opublikowano blisko pół wieku po katastrofie. Nie znamy z niego stanowiska drugiej strony. [7](https://dir.icm.edu.pl/pl/Slownik_geograficzny/Tom_V/762)
 
+Z tego samego roku mamy jeszcze jedno nazwisko. 12 maja 1837 roku, o dziewiątej rano, w dworze w Łoży sprzedawano rzeczy po zmarłym Ludwigu Schwarzu: meble, sprzęty domowe, wozy i zapasy gospodarskie. Sąd dworski w ogłoszeniu nazwał go „byłym właścicielem majątku”. Jakiego, nie dopisał. Skoro rzeczy stały w tutejszym dworze, najpewniej chodziło o Łożę. Kiedy ją miał, od kogo kupił i czy sprzedał ją Rieckowi, nie wiemy. [113](https://archive.org/details/bub_gb_X68DAAAAcAAJ/page/n370/mode/1up)
+
 Daty nie są pewne. Niemiecka kronika kościołów ewangelickich z 1890 roku pisze, że katolicki kościół w Loosen przestał istnieć „przed czterdziestu laty”, czyli około 1850 roku. Łukasz Sikorra zauważa jeszcze dwie różnice między książką z 1880 roku a hasłem słownika: dziesięcinę liczoną raz w korcach, raz w kopach żyta, oraz nazwisko patrona, Rick albo Rieck. [76](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34892_300.232454812/page/n270/mode/1up) [6](https://poewangelicku.pl/przewodnik/dziedzictwo/de/loza-cmentarz.html) [7](https://dir.icm.edu.pl/pl/Slownik_geograficzny/Tom_V/762)
 
 ![Łoza bez kropki nad „z”](assets/slownik.webp)
@@ -173,6 +175,10 @@ Nazwisko Rieck pojawia się w druku już w 1858 roku. Podręcznik adresowy Pru
 ![Rieck w Łoży i w Wyczechach, 1858](assets/rieck58.webp)
 
 Wiersz Loosen z podręcznika adresowego Prus Zachodnich. Trójkąt oznacza parafię ewangelicką, krzyż katolicką. Liczba 316 to mieszkańcy wsi i dóbr razem. [54](https://archive.org/details/WestPrussia-AddressBooks/Statistisch%20Topographisches%20Adress-Handbuch%20von%20Westpreussen%201858/page/n346/mode/1up)
+
+Rok wcześniej, latem 1857 roku, dziennik urzędowy nazwał Riecka z Łoży właścicielem dóbr rycerskich i oskarżycielem policyjnym w tutejszym okręgu dworskim. Zastępcą wyznaczono mu Hellera, burmistrza Czarnego. [116](https://archive.org/details/bub_gb_UTgEAAAAcAAJ/page/n275/mode/1up)
+
+Dwór miał też własny sąd. W 1845 roku sędzią był Knoch, radca z Czarnego. Jesienią tego roku sąd wystawił na licytację gospodarstwo numer 12, należące do spadkobierców Joachima Christiana Pankowa. Liczyło 60 mórg i 121 prętów, czyli około 15 hektarów. Wyceniono je na 615 talarów i 15 srebrnych groszy. Sprzedaż miała się odbyć w Łoży 6 lutego 1846 roku. Wyniku nie znamy. [115](https://archive.org/details/bub_gb_i8oDAAAAcAAJ/page/n140/mode/1up) [114](https://archive.org/details/bub_gb_i8oDAAAAcAAJ/page/n717/mode/1up)
 
 W podręczniku statystycznym wydanym w 1868 roku gmina i dobra zajmują jeden wiersz. Z 75 budynków trzydzieści było mieszkalnych. Spośród 320 mieszkańców 317 zapisano jako ewangelików, troje jako katolików. Ewangelicy należeli do parafii w Olszanowie, katolicy do parafii w Czarnem. [14](https://upload.wikimedia.org/wikipedia/commons/f/f8/Topographisch-statistisches_Handbuch_f%C3%BCr_den_Regierungsbezirk_Marienwerder._Nach_amtlichen_Quellen_im_Auftrage_der_K%C3%B6niglichen_Regierung_%28IA_bub_gb_cQMrAQAAMAAJ%29.pdf#page=222)
 
@@ -639,7 +645,13 @@ Wybierz datę, żeby przejść do odpowiedniego miejsca w kronice.
 
 **1830–1837** — Ustają regularne nabożeństwa. Siedem lat później wali się ściana kościoła. [7](https://dir.icm.edu.pl/pl/Slownik_geograficzny/Tom_V/762)
 
+**12 V 1837** — We dworze sprzedają rzeczy po Ludwigu Schwarzu, byłym właścicielu majątku. [113](https://archive.org/details/bub_gb_X68DAAAAcAAJ/page/n370/mode/1up)
+
+**6 II 1846** — Termin licytacji gospodarstwa nr 12 spadkobierców Pankowa. [114](https://archive.org/details/bub_gb_i8oDAAAAcAAJ/page/n717/mode/1up)
+
 **1846** — Leksykon Huhna: 21 domów i 180 mieszkańców. [112](https://archive.org/details/11416182bsb/page/n181/mode/1up)
+
+**1857** — Rieck z Łoży jest właścicielem dóbr i oskarżycielem policyjnym. [116](https://archive.org/details/bub_gb_UTgEAAAAcAAJ/page/n275/mode/1up)
 
 **1858** — Podręcznik adresowy: 316 mieszkańców, właściciel Rieck. [54](https://archive.org/details/WestPrussia-AddressBooks/Statistisch%20Topographisches%20Adress-Handbuch%20von%20Westpreussen%201858/page/n346/mode/1up)
 
@@ -839,6 +851,12 @@ Wybierz datę, żeby przejść do odpowiedniego miejsca w kronice.
 **Puttkammer, Joachim Gottfried von** — Właściciel z 1700 roku według maszynopisu z 1979 roku. Trop.
 
 **Przytarski, Paweł** — Domniemany nabywca dóbr w 1804 r. Nazwisko wymaga potwierdzenia.
+
+**Schwarz, Ludwig** — Były właściciel majątku, zmarł przed kwietniem 1837 roku.
+
+**Pankow, Joachim Christian** — Jego spadkobiercy mieli gospodarstwo nr 12, 1845.
+
+**Knoch** — Sędzia dworski z Czarnego, 1845.
 
 **Rieck, Charlotte** — Właścicielka w opisach z 1884 i 1885 roku.
 
@@ -1337,6 +1355,18 @@ Daty publikacji odróżniamy od dat opisanych wydarzeń. Przy jednostkach oznacz
 
 112. [Eugen Huhn, Topographisch-statistisch-historisches Lexikon von Deutschland, t. 4](https://archive.org/details/11416182bsb/page/n181/mode/1up) · DE  
    Hildburghausen 1846, s. 168. „Loosen”, powiat Schlochau, wieś, 21 domów i 180 mieszkańców. Na tej samej stronie dwie inne miejscowości o tej nazwie. Leksykon korzystał ze starszych wykazów, więc liczby mogą być wcześniejsze. — Odczyt ze skanu · XII 2026
+
+113. [Amts-Blatt der Königlichen Regierung zu Marienwerder, 1837, dodatek z ogłoszeniami](https://archive.org/details/bub_gb_X68DAAAAcAAJ/page/n370/mode/1up) · DE  
+   S. 201. Ogłoszenie sądu patrymonialnego Loosen z 18 kwietnia 1837 r. o sprzedaży rzeczy po Ludwigu Schwarzu. — Odczyt ze skanu · XII 2026
+
+114. [Amts-Blatt der Königlichen Regierung zu Marienwerder, 1845, dodatek z ogłoszeniami](https://archive.org/details/bub_gb_i8oDAAAAcAAJ/page/n717/mode/1up) · DE  
+   S. 417, poz. 16. Ogłoszenie sądu patrymonialnego Loosen z 25 października 1845 r. o licytacji gospodarstwa nr 12. — Odczyt ze skanu · XII 2026
+
+115. [Amts-Blatt der Königlichen Regierung zu Marienwerder, 1845](https://archive.org/details/bub_gb_i8oDAAAAcAAJ/page/n140/mode/1up) · DE  
+   S. 67, wykaz sędziów patrymonialnych z 14 lutego 1845 r., poz. 16: Knoch, Hammerstein i Loosen. — Odczyt ze skanu · XII 2026
+
+116. [Amts-Blatt der Königlichen Regierung zu Marienwerder, 1857](https://archive.org/details/bub_gb_UTgEAAAAcAAJ/page/n275/mode/1up) · DE  
+   S. 216, kronika osobowa, pkt V. Rieck auf Loosen, właściciel dóbr rycerskich i oskarżyciel policyjny. — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
