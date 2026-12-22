@@ -599,6 +599,8 @@ W tytule części VI widnieje siedziba gminy. W wierszu 4 wymieniono wieś Łoż
 
 Latem 1947 roku wojewoda podzielił powiat na cztery okręgi kominiarskie. Łoża trafiła do drugiego, razem z Wyczechami, Raciniewem, Olszanowem i całą gminą Cierznie. W październiku starosta ogłosił cennik. Kominiarz miał przychodzić do domów raz w miesiącu. Jeśli nie mógł pracować, bo na strychu wisiała bielizna albo zabrakło klucza, należała mu się zwykła zapłata. Za niewpuszczenie go groziła kara do 10 000 złotych. [117](https://archive.org/details/jbc.bj.uj.edu.pl.0010_NDIGCZAS038538_106406091/page/n12/mode/1up) [118](https://archive.org/details/jbc.bj.uj.edu.pl.0013_NDIGCZAS038538_106406096/page/n4/mode/1up)
 
+W sierpniu 1948 roku powiatowi człuchowskiemu przydzielono 200 koni z Danii. Miały trafić na kredyt do najbiedniejszych rolników, którzy nie mieli konia i objęli gospodarstwo w tym samym roku. Koń kosztował od 78 650 do 133 650 złotych. Przy odbiorze rolnik wpłacał 25 000, a resztę spłacał przez trzy lata. Czy któryś z tych koni trafił do Łoży, nie wiemy. [164](https://archive.org/details/jbc.bj.uj.edu.pl.0017_NDIGCZAS038538_106406124/page/n2/mode/1up)
+
 Na początku 1949 roku Łoża figuruje w wykazie trzyletnich szkół przysposobienia rolniczego. Z tej samej gminy wymieniono też Biskupnicę i Olszanowo. Liczby uczniów wykaz nie podaje. [119](https://archive.org/details/jbc.bj.uj.edu.pl.0003_NDIGCZAS038538_106406145/page/n3/mode/1up)
 
 Majątek Zielonka, dawny Grünhof, wkrótce zmienił nazwę. Od stycznia 1950 roku urzędowo nazywał się Przyjezierze. [120](https://archive.org/details/jbc.bj.uj.edu.pl.0012_NDIGCZAS038538_106406183/page/n2/mode/1up)
@@ -1671,6 +1673,9 @@ Daty publikacji odróżniamy od dat opisanych wydarzeń. Przy jednostkach oznacz
 
 163. [Dziennik Urzędowy WRN w Koszalinie, nr 10 z 1971 r.](https://archive.org/details/jbc.bj.uj.edu.pl.0011_NDIGCZAS038527_106118411/page/n1/mode/1up) · PL  
    S. 2, poz. 87. Uchwała Prezydium WRN nr 81/740/71 z 8 XII 1971 r. o obniżonych stawkach podatku gruntowego. Gromada Wyczechy: 135 zł. — Odczyt ze skanu · XII 2026
+
+164. [Szczeciński Dziennik Wojewódzki, nr 16 z 1948 r.](https://archive.org/details/jbc.bj.uj.edu.pl.0017_NDIGCZAS038538_106406124/page/n2/mode/1up) · PL  
+   Poz. 123, s. 283–284. Pismo Wydziału Osiedleńczego z 10 VIII 1948 r.: rozdział 4000 koni między powiaty, ceny i warunki kredytu. — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
