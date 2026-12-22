@@ -176,7 +176,7 @@ Landrat zmarł przed październikiem 1823 roku. Dziennik urzędowy zapowiedział
 
 W kwietniu 1825 roku Łoża i Wyczechy należały do spadku po „zmarłym landracie Gerdesie” i były pod zarządem przymusowym. Kurator, czyli wyznaczony zarządca, Konietzka szukał dzierżawcy na trzy lata, od świętego Jana. Licytację wyznaczono na 16 maja we dworze w Hammersteinie. Pola miały być obsiane, a do majątku należały żywy i martwy inwentarz oraz pokaźna owczarnia. Sam inwentarz, bez owiec, wyceniono na 1119 talarów. Dzierżawca musiał dać 1800 talarów kaucji. Rok wcześniej dobra też wydzierżawiano. [146](https://www.digitale-sammlungen.de/de/view/bsb10014899?page=265)
 
-W grudniu 1826 roku Łoża należała już, razem z Wyczechami, do Landschaftu, czyli ziemskiego towarzystwa kredytowego Prus Zachodnich. Dobra przysądzono mu najpewniej za niespłacony dług. Dłużnikiem był najpewniej zmarły landrat Gerdes. Licytację wyznaczono na 5 kwietnia 1827 roku o dziesiątej rano w Czarnem. Oba majątki wyceniono w 1824 roku na 19 046 talarów. Miały razem 5636 mórg i trzy folwarki: w Łoży, w Wyczechach i w Grünhofie. W Łoży było ponad tysiąc mórg pola, w Grünhofie 76. Późniejsze opracowanie pisze, że Rieck miał Łożę po 1827 roku. Ta data dobrze pasuje do licytacji, ale nazwiska kupującego w druku nie znaleźliśmy. [142](https://www.digitale-sammlungen.de/de/view/bsb10795738?page=62)
+W grudniu 1826 roku Łoża należała już, razem z Wyczechami, do Landschaftu, czyli ziemskiego towarzystwa kredytowego Prus Zachodnich. Dobra przysądzono mu najpewniej za niespłacony dług. Dłużnikiem był najpewniej zmarły landrat Gerdes. Licytację wyznaczono na 5 kwietnia 1827 roku o dziesiątej rano w Czarnem. Oba majątki wyceniono w 1824 roku na 19 046 talarów. Miały razem 5636 mórg i trzy folwarki: w Łoży, w Wyczechach i w Grünhofie. W Łoży było ponad tysiąc mórg pola, w Grünhofie 76. Późniejsze opracowanie pisze, że Rieck miał Łożę po 1827 roku. Ta data dobrze pasuje do licytacji, ale nazwiska kupującego w druku nie znaleźliśmy. [142](https://www.digitale-sammlungen.de/de/view/bsb10795738?page=62) Najstarszy znany nam druk z epoki, który nazywa Riecka właścicielem Łoży, pochodzi dopiero z 1852 roku. [148](https://www.digitale-sammlungen.de/de/view/bsb10014924?page=327)
 
 W lutym 1833 roku sąd w Kwidzynie wystawił na sprzedaż także sąsiednie dobra Hammerstein. Należały do masy likwidacyjnej landrata Gerdesa, czyli do majątku przeznaczonego na spłatę wierzycieli. [143](https://www.digitale-sammlungen.de/de/view/bsb10001681?page=184)
 
@@ -214,17 +214,21 @@ Pozycja 2986. W kolumnie zwierzchności Geglenfelde, czyli Wyczechy. Dalej fili
 
 ### Trzysta dwadzieścia osób pod trzydziestoma dachami
 
-Nazwisko Rieck pojawia się w druku już w 1858 roku. Podręcznik adresowy Prus Zachodnich podaje dla wsi i dóbr razem 316 mieszkańców i właściciela Riecka. Ewangelików przypisuje do parafii w Raciniewie, katolików i pocztę do Czarnego. Stronę wcześniej stoją Wyczechy ze 161 mieszkańcami. Ich właścicielem jest „Rieck zu Lessen”. To zapewne błąd druku zamiast Loosen. Jedna rodzina miała wtedy oba sąsiednie majątki. [54](https://archive.org/details/WestPrussia-AddressBooks/Statistisch%20Topographisches%20Adress-Handbuch%20von%20Westpreussen%201858/page/n346/mode/1up)
+W październiku 1852 roku Rieck, właściciel dóbr rycerskich w Łoży, był na liście trzydziestu wyborców, którzy mieli wybrać posła do Pierwszej Izby, wyższej izby pruskiego parlamentu. O miejscu na liście decydowały podatki. Rieck płacił rocznie 129 talarów i 14 srebrnych groszy podatku gruntowego oraz 60 talarów dochodowego. To najstarsza znana nam drukowana wiadomość z epoki o Rieckach w Łoży. Czy to ten sam człowiek, którego „Kś. F.” obwinił o los kościoła, nie wiemy. [148](https://www.digitale-sammlungen.de/de/view/bsb10014924?page=327) [7](https://dir.icm.edu.pl/pl/Slownik_geograficzny/Tom_V/762)
+
+Sześć lat później, w 1858 roku, podręcznik adresowy Prus Zachodnich podaje dla wsi i dóbr razem 316 mieszkańców i właściciela Riecka. Ewangelików przypisuje do parafii w Raciniewie, katolików i pocztę do Czarnego. Stronę wcześniej stoją Wyczechy ze 161 mieszkańcami. Ich właścicielem jest „Rieck zu Lessen”. To zapewne błąd druku zamiast Loosen. Jedna rodzina miała wtedy oba sąsiednie majątki. [54](https://archive.org/details/WestPrussia-AddressBooks/Statistisch%20Topographisches%20Adress-Handbuch%20von%20Westpreussen%201858/page/n346/mode/1up)
 
 ![Rieck w Łoży i w Wyczechach, 1858](assets/rieck58.webp)
 
 Wiersz Loosen z podręcznika adresowego Prus Zachodnich. Trójkąt oznacza parafię ewangelicką, krzyż katolicką. Liczba 316 to mieszkańcy wsi i dóbr razem. [54](https://archive.org/details/WestPrussia-AddressBooks/Statistisch%20Topographisches%20Adress-Handbuch%20von%20Westpreussen%201858/page/n346/mode/1up)
 
-Rok wcześniej, latem 1857 roku, dziennik urzędowy nazwał Riecka z Łoży właścicielem dóbr rycerskich i oskarżycielem policyjnym w tutejszym okręgu dworskim. Zastępcą wyznaczono mu Hellera, burmistrza Czarnego. [116](https://archive.org/details/bub_gb_UTgEAAAAcAAJ/page/n275/mode/1up)
+Od 1 stycznia 1857 roku dwór w Łoży miał własnego oskarżyciela policyjnego. Został nim Rieck. Wcześniej tę funkcję pełnił tu Heller z Czarnego. [149](https://www.digitale-sammlungen.de/de/view/bsb10014929?page=24) Latem tego roku dziennik urzędowy znów nazwał Riecka z Łoży właścicielem dóbr rycerskich i oskarżycielem policyjnym w tutejszym okręgu dworskim. Zastępcą wyznaczono mu Hellera, burmistrza Czarnego. [116](https://archive.org/details/bub_gb_UTgEAAAAcAAJ/page/n275/mode/1up)
 
 Z tego samego roku pochodzi wykaz dóbr rycerskich całych Prus. Riecka podaje przy sąsiednim Geglenfelde, czyli w Wyczechach. Łoży wśród dóbr powiatu człuchowskiego nie wymienia w ogóle. Powodu nie znamy. Mogła być wtedy liczona razem z Wyczechami, ale to tylko przypuszczenie. [139](https://iiif.onb.ac.at/images/ABO/Z22511040X/00000067/full/full/0/native.jpg)
 
 Dwór miał też własny sąd. W 1845 roku sędzią był Knoch, radca z Czarnego. Jesienią tego roku sąd wystawił na licytację gospodarstwo numer 12, należące do spadkobierców Joachima Christiana Pankowa. Liczyło 60 mórg i 121 prętów, czyli około 15 hektarów. Wyceniono je na 615 talarów i 15 srebrnych groszy. Sprzedaż miała się odbyć w Łoży 6 lutego 1846 roku. Wyniku nie znamy. [115](https://archive.org/details/bub_gb_i8oDAAAAcAAJ/page/n140/mode/1up) [114](https://archive.org/details/bub_gb_i8oDAAAAcAAJ/page/n717/mode/1up)
+
+Szkoła w Łoży działała już wcześniej. 8 stycznia 1843 roku władze w Kwidzynie publicznie pochwaliły nauczyciela Ulricha z Łoży. Założył szkółkę drzew i sadził szlachetne odmiany. Razem z nim wyróżniono Haßa z Czarnego. Ulrich jest najstarszym nauczycielem z Łoży, którego nazwisko znamy. [150](https://www.digitale-sammlungen.de/de/view/bsb10014915?page=58)
 
 Trzy lata później ten sam sąd obejmował już dwa majątki. Jesienią 1848 roku zapisano go jako sąd patrymonialny Łoży i Wyczech z siedzibą w Czarnem. Wpłacił 20 talarów w imieniu nieletniej Caroline Prodöhl, gdy zbierano dobrowolne wpłaty na potrzeby państwa. Wspólny sąd sugeruje, że oba majątki miały wtedy jednego właściciela. Nazwiska wykaz nie podaje. [135](https://archive.org/details/bub_gb_i8sDAAAAcAAJ/page/n917/mode/1up)
 
@@ -323,7 +327,9 @@ Jesienią 1904 roku prasa informowała już o nadzorze nad nową szkołą w Raci
 
 ### Licytacja, pożar i mistrz murarski z Berlina
 
-W lipcu 1889 roku toruńska gazeta doniosła, że dobra rycerskie Loosen pod Czarnem zostaną 13 września zlicytowane na wniosek jednego ze spadkobierców. Liczba hektarów stoi w zagięciu strony i jest słabo czytelna, zapewne 853. Wyniku licytacji i nazwiska nabywcy nie znaleźliśmy. [56](https://archive.org/details/kpbc.umk.pl.KM_01427_1889_161_154375)
+W lipcu 1889 roku toruńska gazeta doniosła, że dobra rycerskie Loosen pod Czarnem zostaną 13 września zlicytowane na wniosek jednego ze spadkobierców. Liczba hektarów stoi w zagięciu strony i jest słabo czytelna, zapewne 853. Wyniku licytacji nie znaleźliśmy. [56](https://archive.org/details/kpbc.umk.pl.KM_01427_1889_161_154375)
+
+Mniej więcej wtedy Rieck opuścił Łożę. W październiku 1888 roku był tu jeszcze przełożonym obszaru dworskiego i został zastępcą urzędnika stanu cywilnego. Zajął miejsce Schmidta, który wyjechał z powiatu. 17 grudnia 1889 roku ogłoszono już następcę, Grunenwalda. Rieck, jak napisano, wyprowadził się z Łoży. Imienia Riecka druki nie podają. [151](https://www.digitale-sammlungen.de/de/view/bsb11575914?page=797) [152](https://www.digitale-sammlungen.de/de/view/bsb11575915?page=457)
 
 Niespełna rok później właściciel jest już znany. W nocy na 11 czerwca 1890 roku spłonął dom pański w dobrach Loosen, należących do berlińskiego mistrza murarskiego Gausego. Mieszkańcy już spali i uratowano ich z wielkim trudem. To najstarsza znana nam wzmianka o tej rodzinie w Łoży. [57](https://archive.org/details/dlibra.bibliotekaelblaska.pl.136.9427811)
 
@@ -331,11 +337,13 @@ Niespełna rok później właściciel jest już znany. W nocy na 11 czerwca 1890
 
 Korespondencja z Czarnego w elbląskiej gazecie. Druga wiadomość, po myślniku, dotyczy Łoży. Właścicielem jest berliński mistrz murarski Gause. [57](https://archive.org/details/dlibra.bibliotekaelblaska.pl.136.9427811)
 
-Maszynopis z 1979 roku podaje, że dobra kupił w 1888 roku Gustaw Gause z Berlina, że pałac spłonął w 1890 roku i że odbudowano go w 1893 roku. Rok pożaru zgadza się z gazetą. Rok zakupu kłóci się z zapowiedzią licytacji z 1889 roku, a roku odbudowy nie potwierdza żadne inne znane nam źródło. [69](https://zabytek.pl/pl/obiekty/park-palacowy-862979) [56](https://archive.org/details/kpbc.umk.pl.KM_01427_1889_161_154375) [57](https://archive.org/details/dlibra.bibliotekaelblaska.pl.136.9427811)
+Maszynopis z 1979 roku podaje, że dobra kupił w 1888 roku Gustaw Gause z Berlina, że pałac spłonął w 1890 roku i że odbudowano go w 1893 roku. Rok pożaru zgadza się z gazetą. Rok zakupu kłóci się z zapowiedzią licytacji z 1889 roku i z tym, że jeszcze jesienią 1888 roku dworem kierował Rieck, a roku odbudowy nie potwierdza żadne inne znane nam źródło. [69](https://zabytek.pl/pl/obiekty/park-palacowy-862979) [56](https://archive.org/details/kpbc.umk.pl.KM_01427_1889_161_154375) [57](https://archive.org/details/dlibra.bibliotekaelblaska.pl.136.9427811)
 
 W czerwcu 1899 roku niemiecka gazeta z Chicago odnotowała, że w Wiesbaden zmarł w wieku 78 lat berliński mistrz murarski Gustav Gause. Notatka nie wymienia Łoży. Zgadzają się imię, zawód i miasto, a kilka miesięcy później w prasie pojawia się asesor dr Gause z Łoży. Tożsamość zmarłego z właścicielem dóbr jest więc prawdopodobna, ale nie dowiedziona. Pokrewieństwa obu Gausów źródła nie podają. [60](https://archive.org/details/sim_abendpost-sonntagpost_1899-06-25_26) [25](https://kpbc.umk.pl/Content/163280/PDF/KM_01427_1900_015.pdf#page=2)
 
 Berlińskiego Gustava Gausego można dziś opisać dokładniej. Według niemieckiej Wikipedii żył w latach 1821–1899 i miał tytuł *Ratsmaurermeister*. Tak samo gazeta z 1890 roku nazwała właściciela Łoży. Rok śmierci i wiek zgadzają się z notatką z Chicago. Jego synem był **Carl Gause**, architekt berlińskich hoteli Bristol i Savoy. Ojciec i syn od 1880 roku prowadzili razem firmę budowlaną. Nie mamy dowodu, że to ona odbudowała dwór w Łoży. [95](https://de.wikipedia.org/wiki/Carl_Gause) [57](https://archive.org/details/dlibra.bibliotekaelblaska.pl.136.9427811) [60](https://archive.org/details/sim_abendpost-sonntagpost_1899-06-25_26)
+
+Berliński właściciel nie przeprowadził się na wieś. Księga adresowa z 1896 roku podaje pod Łożą: „Gausse, właściciel dóbr rycerskich w Berlinie”. [153](https://www.digitale-sammlungen.de/de/view/bsb11815715?page=374)
 
 Kilkanaście dni po notatce z Chicago pojawia się kolejny ślad. 12 lipca 1899 roku grudziądzka gazeta podała, że asesora sądowego dr. Gausego przeniesiono z okręgu berlińskiego sądu Kammergericht do sądu w Czarnem. Dr Gause z Łoży przyjechał więc najpewniej z Berlina, tak jak poprzedni właściciel, i to zaraz po jego śmierci. Najprościej wyjaśniałoby to dziedziczenie. Żadne ze znanych nam źródeł tego jednak nie potwierdza. [99](https://archive.org/details/kpbc.umk.pl.KM_02475_1899_161_259406/page/n4/mode/1up) [60](https://archive.org/details/sim_abendpost-sonntagpost_1899-06-25_26) [25](https://kpbc.umk.pl/Content/163280/PDF/KM_01427_1900_015.pdf#page=2)
 
@@ -390,6 +398,8 @@ Jeszcze w tym samym roku Gause pojawił się w prasie przy okazji dyskusji o cen
 ![Kiedy rolnik otrzymywał zapłatę?](assets/zboze.webp)
 
 Relacja z listopada 1900 roku. Wzmianka dotyczy zasad stosowanych w Szczecinku. Nie wynika z niej, że podobny magazyn powstał w Łoży. [26](https://archive.org/details/kpbc.umk.pl.KM_02475_1900_278_260969/page/n1/mode/1up)
+
+Gause działał też w polityce. W lipcu 1901 roku przewodniczył w powiecie człuchowskim grupie Związku Floty, organizacji zabiegającej o rozbudowę marynarki wojennej. [154](https://www.digitale-sammlungen.de/de/view/bsb12041646?page=116) W 1903 roku konserwatyści chcieli wystawić go w wyborach do pruskiego sejmu w okręgu Chojnice–Człuchów. Związek Rolników popierał innego kandydata, Hilgendorffa. Pismo, które o tym donosiło, dodało szczegół z 1900 roku: w staraniach o urząd landrata Gause omal nie pokonał von Macha. Wydawało je stowarzyszenie walczące z antysemityzmem. Zanotowało, że w tej sprawie między oboma kandydatami nie ma podobno dużej różnicy. Jak skończyła się ta kandydatura, nie ustaliliśmy. [155](https://www.digitale-sammlungen.de/de/view/bsb00000907?page=283)
 
 ### Na co przeznaczano 866 hektarów
 
@@ -555,6 +565,8 @@ W sierpniu 1948 roku mieszkańcy mogli przeczytać w dzienniku wojewódzkim, że
 Rok 1945 przyniósł zmianę granicy i niemal całkowitą zmianę życia na ziemi człuchowskiej. Część niemieckich mieszkańców uciekła w czasie wojny, kolejnych wysiedlono po jej zakończeniu. Do wsi w powiecie przyjeżdżały polskie rodziny. W dokumentach urzędu w Człuchowie obok siebie występują informacje o wyjazdach ludności niemieckiej, wykazy przybyłych i zestawienia dostępnych gospodarstw. [42](https://www.szukajwarchiwach.gov.pl/de/zespol/-/zespol/68299)
 
 W przypadku Łoży opowieść o konkretnym domu można zacząć od zachowanych w Słupsku akt gminy z lat 1946–1954. Urzędnicy ustalali, ile osób pomieszczą budynki, kto objął ziemię i co na niej zasiano. W zbiorze są księgi meldunkowe, wykazy osadników rolnych, protokoły zebrań i spisy osób przesiedlonych w ramach akcji „Wisła”, określonej w opisie skrótem „W”. [43](https://www.szukajwarchiwach.gov.pl/zespol/-/zespol/76970)
+
+Ile rodzin mieszkało w Łoży po pierwszych dwóch latach? 14 września 1947 roku starostwo naliczyło dziesięć rodzin polskich i jedną ukraińską. To liczba rodzin, nie osób. Rodzina ukraińska znalazła się tu w ramach akcji „Wisła”. Tak nazwano przymusowe wysiedlenie ludności ukraińskiej z południowo-wschodniej Polski, które wojsko rozpoczęło 28 kwietnia 1947 roku, i osiedlenie jej w rozproszeniu na ziemiach zachodnich i północnych. Zielonki tabela nie wymienia. Nie wiemy, czy ją pominięto, czy policzono razem z Łożą. [156](https://bazhum.muzhp.pl/media/texts/supskie-studia-historyczne/1997-tom-5/slupskie_studia_historyczne-r1997-t5-s227-238.pdf#page=12)
 
 > **Gdzie szukać śladów jednej rodziny?**  
 > W katalogu wybierz zespół **27/804/0**. Zanim połączysz nazwisko z domem we wsi, sprawdź nazwę gromady w nagłówku wykazu. Akta obejmują całą ówczesną gminę. Sam fakt, że w zespole są listy przesiedleńców, nie mówi jeszcze, do której z jej wsi trafili. [43](https://www.szukajwarchiwach.gov.pl/zespol/-/zespol/76970) [45](https://jbc.bj.uj.edu.pl/Content/673456/0014_NDIGCZAS038538_106406120.pdf#page=18)
@@ -743,11 +755,15 @@ Wybierz datę, żeby przejść do odpowiedniego miejsca w kronice.
 
 **12 V 1837** — We dworze sprzedają rzeczy po Ludwigu Schwarzu, byłym właścicielu majątku. [113](https://archive.org/details/bub_gb_X68DAAAAcAAJ/page/n370/mode/1up)
 
+**8 I 1843** — Nauczyciel Ulrich pochwalony za szkółkę drzew. [150](https://www.digitale-sammlungen.de/de/view/bsb10014915?page=58)
+
 **6 II 1846** — Termin licytacji gospodarstwa nr 12 spadkobierców Pankowa. [114](https://archive.org/details/bub_gb_i8oDAAAAcAAJ/page/n717/mode/1up)
 
 **1846** — Leksykon Huhna: 21 domów i 180 mieszkańców. [112](https://archive.org/details/11416182bsb/page/n181/mode/1up)
 
 **X 1848** — Wspólny sąd patrymonialny Łoży i Wyczech w Czarnem. [135](https://archive.org/details/bub_gb_i8sDAAAAcAAJ/page/n917/mode/1up)
+
+**6 X 1852** — Rieck na liście wyborców do Pierwszej Izby. [148](https://www.digitale-sammlungen.de/de/view/bsb10014924?page=327)
 
 **1857** — Rieck z Łoży jest właścicielem dóbr i oskarżycielem policyjnym. [116](https://archive.org/details/bub_gb_UTgEAAAAcAAJ/page/n275/mode/1up)
 
@@ -769,6 +785,8 @@ Wybierz datę, żeby przejść do odpowiedniego miejsca w kronice.
 
 **13 IX 1889** — Termin licytacji dóbr na wniosek spadkobiercy. [56](https://archive.org/details/kpbc.umk.pl.KM_01427_1889_161_154375)
 
+**17 XII 1889** — Rieck już wyprowadził się z Łoży, zastępuje go Grunenwald. [152](https://www.digitale-sammlungen.de/de/view/bsb11575915?page=457)
+
 **11 VI 1890** — Nocny pożar dworu. Właścicielem jest berliński mistrz murarski Gause. [57](https://archive.org/details/dlibra.bibliotekaelblaska.pl.136.9427811)
 
 **1892** — Ogłoszenie w sprawie miejsca pobytu Louisa Sommera. [23](https://pbc.gda.pl/Content/73369/Nr_041.pdf#page=1)
@@ -784,6 +802,8 @@ Wybierz datę, żeby przejść do odpowiedniego miejsca w kronice.
 **12 VII 1899** — Asesor dr Gause przeniesiony z Berlina do sądu w Czarnem. [99](https://archive.org/details/kpbc.umk.pl.KM_02475_1899_161_259406/page/n4/mode/1up)
 
 **1899–1900** — Wybór dr. Gausego do sejmiku powiatowego. [25](https://kpbc.umk.pl/Content/163280/PDF/KM_01427_1900_015.pdf#page=2)
+
+**1901–1903** — Dr Gause w Związku Floty i jako kandydat konserwatystów do sejmu. [154](https://www.digitale-sammlungen.de/de/view/bsb12041646?page=116) [155](https://www.digitale-sammlungen.de/de/view/bsb00000907?page=283)
 
 **1903** — Spis majątku wymienia krochmalnię i 557 owiec. [27](https://archive.org/details/WestPrussia-AddressBooks/Westpreussisches%20Gueter-Adressbuch-%201903/page/n179/mode/1up)
 
@@ -818,6 +838,8 @@ Wybierz datę, żeby przejść do odpowiedniego miejsca w kronice.
 **6 III 1947** — Urząd wojewódzki ogłasza nazwę Łojża. [64](https://archive.org/details/jbc.bj.uj.edu.pl.0007_NDIGCZAS038538_106406087)
 
 **27 VII 1947** — Łoża w drugim okręgu kominiarskim powiatu. [117](https://archive.org/details/jbc.bj.uj.edu.pl.0010_NDIGCZAS038538_106406091/page/n12/mode/1up)
+
+**14 IX 1947** — W Łoży jest dziesięć rodzin polskich i jedna ukraińska. [156](https://bazhum.muzhp.pl/media/texts/supskie-studia-historyczne/1997-tom-5/slupskie_studia_historyczne-r1997-t5-s227-238.pdf#page=12)
 
 **12 II 1948** — Ogłoszenie urzędowej polskiej nazwy wsi. [44](https://eli.gov.pl/api/acts/MP/1948/55/text/I/M19480055.pdf#page=8)
 
@@ -982,6 +1004,10 @@ Wybierz datę, żeby przejść do odpowiedniego miejsca w kronice.
 **Rieck, Charlotte** — Właścicielka w opisach z 1884 i 1885 roku.
 
 **Rieck, Hermann** — Zapisany w Wyczechach w księdze adresowej z 1885 roku.
+
+**Rieck** — Właściciel Łoży w drukach z 1852 i 1857 roku.
+
+**Ulrich** — Nauczyciel w 1843 roku.
 
 **Schmidt** — Zastępca urzędnika stanu cywilnego w 1884 roku.
 
@@ -1581,6 +1607,33 @@ Daty publikacji odróżniamy od dat opisanych wydarzeń. Przy jednostkach oznacz
 
 147. [Amts-Blatt der Königlichen Regierung zu Marienwerder, 1823, dodatek z ogłoszeniami](https://www.digitale-sammlungen.de/de/view/bsb10014897?page=341) · DE  
    S. 297 (obraz 341): „Mobiliar-Nachlaß des verstorbenen Landrath Gerdes”. — Odczyt ze skanu · XII 2026
+
+148. [Amts-Blatt der Königlichen Regierung zu Marienwerder, 1852, dodatek nadzwyczajny do nr 40](https://www.digitale-sammlungen.de/de/view/bsb10014924?page=327) · DE  
+   6 X 1852, s. 6–7 dodatku (obrazy 326–327). Lista wyborców 10. okręgu do Pierwszej Izby, poz. 17: „Rieck, Rittergutsbes. auf Loosen”, podatek gruntowy 129 talarów 14 srebrnych groszy 1 fenig, dochodowy 60 talarów. — Odczyt ze skanu · XII 2026
+
+149. [Amts-Blatt der Königlichen Regierung zu Marienwerder, 1857, nr 1](https://www.digitale-sammlungen.de/de/view/bsb10014929?page=24) · DE  
+   S. 8 (obraz 24). Tabela okręgów oskarżycieli policyjnych wydzielonych od 1 I 1857 r. Okręg dworski Loosen: Rieck, właściciel dóbr. Wcześniej: Heller w Czarnem. — Odczyt ze skanu · XII 2026
+
+150. [Amts-Blatt der Königlichen Regierung zu Marienwerder, 1843](https://www.digitale-sammlungen.de/de/view/bsb10014915?page=58) · DE  
+   S. 18 (obraz 58), pkt IV, 8 I 1843 r. Pochwała dla nauczycieli Ulricha z Loosen i Haßa z Hammersteinu za szkółki drzew. — Odczyt ze skanu · XII 2026
+
+151. [Amts-Blatt der Königlichen Regierung zu Marienwerder, 1888, nr 43](https://www.digitale-sammlungen.de/de/view/bsb11575914?page=797) · DE  
+   24 X 1888, s. 309 (obraz 797), pkt 2. Przełożony obszaru dworskiego Rieck zastępcą urzędnika stanu cywilnego w miejsce Schmidta, który opuścił powiat. — Odczyt ze skanu · XII 2026
+
+152. [Amts-Blatt der Königlichen Regierung zu Marienwerder, 1889, grudzień](https://www.digitale-sammlungen.de/de/view/bsb11575915?page=457) · DE  
+   S. 369 (obraz 457). Obwieszczenie z Gdańska, 17 XII 1889 r.: Grunenwald z Loosen drugim zastępcą urzędnika stanu cywilnego w miejsce Riecka, który wyprowadził się z Loosen. — Odczyt ze skanu · XII 2026
+
+153. [C. Leuchs, Adressbuch aller Länder der Erde, tom 11a, 1896](https://www.digitale-sammlungen.de/de/view/bsb11815715?page=374) · DE  
+   S. 220 (obraz 374): „Loosen (Hammerstein): Gausse, Rittergutsbes. in Berlin, Rittergut”. Rok wydania według katalogu biblioteki. — Odczyt ze skanu · XII 2026
+
+154. [Die Flotte, 1901, nr 7](https://www.digitale-sammlungen.de/de/view/bsb12041646?page=116) · DE  
+   Lipiec 1901, s. 112 (obraz 116). Grupa powiatowa Schlochau, przewodniczący: dr Gause z Loosen. — Odczyt ze skanu · XII 2026
+
+155. [Mitteilungen aus dem Verein zur Abwehr des Antisemitismus, 1903](https://www.digitale-sammlungen.de/de/view/bsb00000907?page=283) · DE  
+   S. 275 (obraz 283). Przygotowania do wyborów w okręgu Konitz-Schlochau, z omówieniem artykułu z „Danziger Zeitung” z 30 VIII. — Odczyt ze skanu · XII 2026
+
+156. [Roman Drozd, Osadnictwo ludności ukraińskiej na ziemi człuchowskiej w ramach akcji „Wisła”](https://bazhum.muzhp.pl/media/texts/supskie-studia-historyczne/1997-tom-5/slupskie_studia_historyczne-r1997-t5-s227-238.pdf#page=12) · PL  
+   Słupskie Studia Historyczne 5, 1997, s. 227–238. Tab. 1, s. 237: „Łoza”, 10 rodzin polskich i 1 ukraińska, stan z 14 IX 1947 r. Podstawa: sprawozdanie starostwa z 20 IX 1947 r. — Sprawdzono na obrazie strony · XII 2026
 
 ## O opracowaniu
 
