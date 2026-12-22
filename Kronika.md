@@ -57,6 +57,10 @@ Zaledwie pokolenie później ślad miejscowej świątyni prowadzi do źródeł k
 
 Franz von Manteuffel miał dwa majątki, w Łoży i Wyczechach. Kiedy w latach siedemdziesiątych XVIII wieku pruski urzędnik zapisywał, gdzie mieszka siedemdziesięcioletni właściciel, wskazał dom córki w Człuchowie. [9](https://digital.martin-opitz-bibliothek.de/detailseite/id/3321/page/33)
 
+### Kiedy Łoża miała własną parafię
+
+Ernst Bahr, badacz dawnych granic Prus Królewskich, opisał w 1938 roku podział okolicy na parafie. Według niego i w 1570, i w **1653 roku** do Łoży należały Raciniewo i Wyczechy. W 1570 roku przypisano do niej także Richenwalde. Łoża była więc przez pewien czas ośrodkiem dla sąsiadów, a nie filią cudzego kościoła. Zgadza się to z polskim słownikiem, według którego Raciniewo i Wyczechy świadczyły na tutejszy kościół. [100](https://archive.org/details/dlibra.bibliotekaelblaska.pl.Heft74.25892327/page/n157/mode/1up) [7](https://dir.icm.edu.pl/pl/Slownik_geograficzny/Tom_V/762)
+
 ### Ślady sprzed rozbioru
 
 W zapisach z 1648 i 1682 roku wieś figuruje jako *Łoza*. Z pierwszych dziesięcioleci XVIII wieku mamy znacznie mniej wiadomości. W regionalnym opisie majątku zachowała się także niedatowana informacja o części wsi należącej do Wojciecha Lipińskiego. Nie znamy stąd granic jego udziału ani pełnej kolejności właścicieli. [2](https://rcin.org.pl/ijp/dlibra/publication/15432/edition/2844) [11](https://dipp.info.pl/baza-dipp/pomorskie/powiat-czluchowski/gmina-czarne/palac-loza)
@@ -96,6 +100,8 @@ Punkty orientacyjne to Conitz, czyli Chojnice, oraz Hammerstein, dzisiejsze Czar
 
 Przy informacji o kościele widnieje tu *Elsenau*. Hasło polskiego Słownika geograficznego określa świątynię św. Franciszka jako filię Czarnego. Hasło jest podpisane „Kś. F.” i odsyła do książki o utraconych kościołach diecezji chełmińskiej z 1880 roku. Tę samą książkę ks. Fankidejskiego streszcza Łukasz Sikorra. Mamy więc jeden przekaz, powtórzony w trzech miejscach. Bez księgi wizytacji z tego samego okresu trudno ustalić, czy Goldbeck opisał przejściową zależność, czy też pomylił parafie. [10](https://archive.org/details/10000859bsb/page/n272/mode/1up) [7](https://dir.icm.edu.pl/pl/Slownik_geograficzny/Tom_V/762) [6](https://poewangelicku.pl/przewodnik/dziedzictwo/de/loza-cmentarz.html)
 
+Za Czarnem przemawia jeszcze jeden druk, niezależny od księdza Fankidejskiego. Słownik miejscowości Prus z 1822 roku nazywa Loosen filią Hammersteinu. Powstał, gdy kościół w Łoży jeszcze stał. [101](https://archive.org/details/10000947bsb/page/n133/mode/1up)
+
 W internetowej bazie dworów i pałaców podwójne nazwisko Manteuffel-Kiełpiński nosi pułkownik Piotr Ewald. Według noty miał Łożę i Olszanowo, a odziedziczył je po nim Franciszek Kiełpiński. Pruskie źródła z lat 1772–1789 tego obrazu nie potwierdzają. Wykaz wasali zna Franza starszego w Łoży i Wyczechach oraz Franza młodszego w Olszanowie, a Goldbeck pisze o kapitanie, nie o pułkowniku. Imienia Piotr w nich nie ma. Samo podobieństwo imion nie wystarcza też do utożsamienia Franciszka z którymś z dwóch Franzów. [11](https://dipp.info.pl/baza-dipp/pomorskie/powiat-czluchowski/gmina-czarne/palac-loza) [9](https://digital.martin-opitz-bibliothek.de/detailseite/id/3321/page/33) [10](https://archive.org/details/10000859bsb/page/n272/mode/1up)
 
 Według tej samej noty Kiełpińscy mieli sprzedać majątek w 1804 roku Pawłowi Przytarskiemu z Raciniewa. Wypisy Maxa Bära dla sąsiedniego Raciniewa przynoszą nazwisko Przywidzki, a przy innej posiadłości w powiecie także Przywicki. To wskazówka do poszukiwań. Brakuje aktu sprzedaży Łoży, który potwierdzałby imię, nazwisko kupującego oraz datę transakcji. [11](https://dipp.info.pl/baza-dipp/pomorskie/powiat-czluchowski/gmina-czarne/palac-loza) [93](https://digital.martin-opitz-bibliothek.de/detailseite/id/3321/page/139)
@@ -114,7 +120,7 @@ Kościół św. Franciszka miał ściany o drewnianym szkielecie z wypełnieniem
 
 Według późniejszego opisu w 1837 roku runęła jedna strona kościoła. Wkrótce rozebrano resztę. Autor hasła w *Słowniku geograficznym*, podpisany „Kś. F.”, obarczył odpowiedzialnością patrona o nazwisku Rieck, któremu zarzucał upór w sprawie remontu. Tekst opublikowano blisko pół wieku po katastrofie. Nie znamy z niego stanowiska drugiej strony. [7](https://dir.icm.edu.pl/pl/Slownik_geograficzny/Tom_V/762)
 
-Daty nie są pewne. Niemiecka kronika kościołów ewangelickich z 1890 roku pisze, że katolicki kościół w Loosen przestał istnieć „przed czterdziestu laty”, czyli około 1850 roku. Znamy to zdanie tylko z tekstu rozpoznanego maszynowo. Łukasz Sikorra zauważa jeszcze dwie różnice między książką z 1880 roku a hasłem słownika: dziesięcinę liczoną raz w korcach, raz w kopach żyta, oraz nazwisko patrona, Rick albo Rieck. [76](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34892_300.232454812) [6](https://poewangelicku.pl/przewodnik/dziedzictwo/de/loza-cmentarz.html) [7](https://dir.icm.edu.pl/pl/Slownik_geograficzny/Tom_V/762)
+Daty nie są pewne. Niemiecka kronika kościołów ewangelickich z 1890 roku pisze, że katolicki kościół w Loosen przestał istnieć „przed czterdziestu laty”, czyli około 1850 roku. Łukasz Sikorra zauważa jeszcze dwie różnice między książką z 1880 roku a hasłem słownika: dziesięcinę liczoną raz w korcach, raz w kopach żyta, oraz nazwisko patrona, Rick albo Rieck. [76](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34892_300.232454812/page/n270/mode/1up) [6](https://poewangelicku.pl/przewodnik/dziedzictwo/de/loza-cmentarz.html) [7](https://dir.icm.edu.pl/pl/Slownik_geograficzny/Tom_V/762)
 
 ![Łoza bez kropki nad „z”](assets/slownik.webp)
 
@@ -123,6 +129,14 @@ Fragment hasła z 1884 roku. Obok opowieści o kościele znalazły się wielkoś
 W archiwum w Pile zachowały się opisy trzech teczek, dzięki którym można wrócić do tej sprawy. Pierwsza obejmuje prace przy kościele w latach 1821–1839. Czasowy zakres akt zaczyna się więc dziewięć lat przed ustaniem regularnych nabożeństw i kończy dwa lata po zawaleniu ściany. [13](https://www.szukajwarchiwach.gov.pl/seria?_Seria_cur=4&_Seria_delta=200&_Seria_id_serii=486237&_Seria_nameofjsp=jednostki&_Seria_resetCur=false&p_p_id=Seria&p_p_lifecycle=0&p_p_mode=view&p_p_state=normal)
 
 Dwie następne teczki dotyczą rachunków z lat 1846–1848 i dzierżawy gruntów plebańskich z lat 1869–1882. To wyjaśnia, dlaczego w archiwalnym spisie jeszcze długo po rozbiórce pojawia się kościół w Loosen. Nadal trzeba było rozliczać związany z nim majątek. [13](https://www.szukajwarchiwach.gov.pl/seria?_Seria_cur=4&_Seria_delta=200&_Seria_id_serii=486237&_Seria_nameofjsp=jednostki&_Seria_resetCur=false&p_p_id=Seria&p_p_lifecycle=0&p_p_mode=view&p_p_state=normal) [7](https://dir.icm.edu.pl/pl/Slownik_geograficzny/Tom_V/762)
+
+### Czterdzieści sześć osób?
+
+Ten sam słownik podaje, że Łoża jest wsią szlachecką, a jako zwierzchność wpisuje Geglenfelde, czyli Wyczechy. Mieszkańców liczy zaledwie 46. To zagadka, bo w 1789 roku było tu dziewiętnaście palenisk, a w 1858 roku 316 osób. Liczba jest najpewniej niepełna, może obejmuje tylko część wsi. Autorzy tego nie wyjaśniają. [101](https://archive.org/details/10000947bsb/page/n133/mode/1up) [10](https://archive.org/details/10000859bsb/page/n272/mode/1up) [54](https://archive.org/details/WestPrussia-AddressBooks)
+
+![Łoża w słowniku z 1822 roku](assets/slownik22.webp)
+
+Pozycja 2986. W kolumnie zwierzchności Geglenfelde, czyli Wyczechy. Dalej filia Hammersteinu i 46 osób. [101](https://archive.org/details/10000947bsb/page/n133/mode/1up)
 
 ### Trzysta dwadzieścia osób pod trzydziestoma dachami
 
@@ -149,6 +163,8 @@ Na pierwszej karcie księgi zgonów z 1876 roku ktoś starannie wpisał nazwę m
 ### Urząd po sąsiedzku
 
 18 czerwca 1874 roku z czterech gmin wiejskich i ośmiu obszarów dworskich utworzono *Amtsbezirk Loosen*. Do okręgu należały między innymi Łoża, Olszanowo, Raciniewo, Wyczechy i dobra Bińcze. Początkowo sprawami okręgu zajmował się naczelnik w Wyczechach. [15](https://www.territorial.de/pommern/schlocha/loosen.htm)
+
+Okręgiem kierowali kolejno ludzie z różnych majątków. W grudniu 1890 roku zastępcą naczelnika został Metzing, prywatny leśniczy z Bińcza. Pół roku później był nim Fink, właściciel dóbr Rittersberg, dzisiejszego Grodziska. W maju 1897 roku ogłoszono Finka naczelnikiem. [104](https://archive.org/details/pbc.gda.pl.Nr_19_76402/page/n7/mode/1up)
 
 Równolegle w źródłach pojawia się *Standesamt Loosen*. To urząd stanu cywilnego. Pod jego nazwą przechowuje się księgi obejmujące rodziny z kilku miejscowości. Miejsca sporządzenia aktu, zamieszkania zgłaszającego i samego zdarzenia mogą się różnić. Dlatego w odpisie rodzinnym warto zanotować każde z nich. [17](https://westpreussen.de/pages/forschungshilfen/standesamtsregister/quellen.php?ID=354) [16](https://metryki.genealodzy.pl/id5347) [34](https://agoff.de/?p=94682)
 
@@ -255,11 +271,21 @@ Obwieszczenie z 18 października 1899 roku. Zestawienie fragmentów dwóch kolum
 
 ### Agencja pocztowa i telegraf
 
-W kwietniu 1897 roku grudziądzka gazeta podała, że w Loosen, dotąd obsługiwanym z Czarnego, zaczęła działać agencja pocztowa. Dwa lata później, 10 czerwca 1899 roku, uruchomiono przy niej telegraf z publiczną rozmównicą telefoniczną. Wypadki można było zgłaszać telegraficznie także nocą. [58](https://archive.org/details/kpbc.umk.pl.KM_02475_1897_083_264444) [59](https://archive.org/details/pbc.gda.pl.Nr_024_72988)
+W kwietniu 1897 roku grudziądzka gazeta podała, że w Loosen, dotąd obsługiwanym z Czarnego, zaczęła działać agencja pocztowa. Dwa lata później, 10 czerwca 1899 roku, uruchomiono przy niej telegraf z publiczną rozmównicą telefoniczną. Wypadki można było zgłaszać telegraficznie także nocą. [58](https://archive.org/details/kpbc.umk.pl.KM_02475_1897_083_264444/page/n4/mode/1up) [59](https://archive.org/details/pbc.gda.pl.Nr_024_72988)
 
 ![Telegraf i publiczny telefon od 10 czerwca 1899 roku](assets/telegraf99.webp)
 
 Obwieszczenie Naddyrekcji Poczty w Bydgoszczy z 7 czerwca. Wpr. to skrót od Westpreußen, Prus Zachodnich. [59](https://archive.org/details/pbc.gda.pl.Nr_024_72988)
+
+### Ostre strzelanie od ósmej do dziesiątej
+
+Blisko Czarnego leżał poligon artylerii. W lipcu 1897 roku gdańska gazeta uprzedziła, że w poniedziałek 19 lipca, między ósmą a dziesiątą rano, oddział pułku artylerii polowej nr 2 będzie strzelał ostrą amunicją w kierunku wschodnim. Zagrożony teren wyznaczało kilkanaście miejscowości, wśród nich Łoża, Wyczechy, Nadziejewo i Olszanowo. [102](https://archive.org/details/pbc.gda.pl.X_533_2_1897_nr161/page/n8/mode/1up)
+
+![Ostre strzelanie pod Łożą, lipiec 1897](assets/strzelanie97.webp)
+
+Gdańska gazeta wymienia miejscowości wokół zagrożonego terenu, wśród nich Loosen. [102](https://archive.org/details/pbc.gda.pl.X_533_2_1897_nr161/page/n8/mode/1up)
+
+Rok później zapowiedź się powtórzyła. 15 sierpnia 1898 roku miał strzelać pułk nr 36, od piątej do jedenastej rano, a lista wsi była ta sama. O tym, jak mieszkańcy radzili sobie w takie dni i czy były szkody, gazeta nie pisze. [103](https://archive.org/details/pbc.gda.pl.X_533_2_1898_nr188/page/n9/mode/1up)
 
 ## 1900–1944 · Krochmalnia, młyn i telefon 134
 
@@ -327,6 +353,8 @@ Wiadomość z grudnia 1911 roku dotyczy wydziału powiatowego, po niemiecku Krei
 
 W wykazie towarzystwa dendrologicznego z 1908 roku stoi jeszcze samo „Gause, Dr.”. W grudniu 1911 roku gazeta pisze już „Dr. von Gause”. W 1916 roku wybrano go zastępcą członka komisji odwoławczej podatku dochodowego w rejencji kwidzyńskiej. Toruńska gazeta także nazwała go wtedy właścicielem fideikomisu. [29](https://www.zobodat.at/pdf/Mitt-Deutschen-dendrol-Ges_17_0234-0279.pdf#page=20) [31](https://kpbc.umk.pl/Content/166460/PDF/KM_01427_1911_II_298.pdf#page=6) [63](https://archive.org/details/kpbc.umk.pl.KM_01427_1916_I_054_169620)
 
+Przyrodą interesował się dłużej. W maju 1914 roku „von Gause, Loosen Wpr.” był członkiem Zachodniopruskiego Towarzystwa Botaniczno-Zoologicznego w Gdańsku. W 1922 roku do towarzystwa dendrologicznego wstąpił z kolei Tassilo von Gause, właściciel dóbr Zawadda koło Przechlewa w tym samym powiecie. To samo nazwisko i ten sam powiat czynią pokrewieństwo prawdopodobnym, a wzmacnia je lista strat z 1914 roku. Wprost żadne znane nam źródło go nie potwierdza. [105](https://archive.org/details/berichtdeswestpr3619west/page/n48/mode/1up) [106](https://archive.org/details/mitteilungenderd3133deut/page/n839/mode/1up)
+
 ![Szlachectwo dla właściciela Łoży, 1908](assets/szlachectwo08.webp)
 
 Wykaz nadań z 1908 roku. Pełne imiona, stopień wojskowy i data ogłoszenia: 20 sierpnia. [94](https://archive.org/details/archiv-fur-stamm-und-wappenkunde-10-r-11-r/page/n31/mode/1up)
@@ -344,6 +372,42 @@ W kalendarzu na 1928 rok obok nazwiska i imienia członka rady wydrukowano nazw�
 ![Trzy klasy i 57 dzieci](assets/loza1927.jpg)
 
 Strona 74, czwarty wiersz od dołu. Nr 247, Loosen. W kolumnach 9 i 10 osobno chłopcy i dziewczęta, w jedenastej suma. [82](https://archive.org/details/dlibra.bibliotekaelblaska.pl.KD.2791.2_300.1137143112)
+
+### Siedemdziesiąt trzy wpisy na listach strat
+
+W czasie pierwszej wojny światowej niemieckie władze wojskowe drukowały listy rannych, zaginionych i zabitych. Indeks internetowy przypisuje Łoży 75 wpisów. Dwa odrzuciliśmy, bo w druku jest inna miejscowość, „Lobowen, Posen”. Zostają 73: 47 o rannych, 11 o zaginionych i 15 o zmarłych. To liczba wpisów, a nie ludzi. Różnych nazwisk z imieniem jest około sześćdziesięciu. [107](https://des.genealogy.net/eingabe-verlustlisten/search)
+
+Trzeba je czytać ostrożnie. Miejscowość przy nazwisku to z reguły miejsce urodzenia, a nie zamieszkania. Data na liście to dzień jej wydania, a nie dzień rany czy śmierci. Od grudnia 1916 do końca 1918 roku pomijano oddział. Zdarzają się też błędne nazwy, na przykład „Zossen, Schlochau”. Takie wpisy przypisał Łoży dopiero indeks. [107](https://des.genealogy.net/eingabe-verlustlisten/search)
+
+Polegli i zmarli urodzeni w Łoży. W nawiasie data wydania listy: [107](https://des.genealogy.net/eingabe-verlustlisten/search)
+
+- **Hermann Konitzer**, podoficer, 21. rezerwowy pułk piechoty, poległ (3 II 1915)
+- **Gustav Patzwald**, 12. rezerwowy pułk piechoty, poległ (18 VI 1915)
+- **Wilhelm Knop**, wicefeldfebel lotnictwa polowego, zginął w katastrofie lotniczej (25 III 1916)
+- **Paul Scherf**, gefrajter, 1. rezerwowy zapasowy pułk piechoty, poległ (21 VI 1916)
+- **Wilhelm Dorau**, 61. pułk piechoty, poległ (28 X 1916)
+- **August Henning**, sierżant, urodzony 15 VIII 1884, zginął w wypadku (8 III 1917)
+- **Paul Priedöhl**, urodzony 14 IX 1888, według tej listy poległ 29 VIII 1914 (14 IV 1917)
+- **Robert Balkow**, gefrajter, urodzony 27 II 1879, zmarł z choroby (21 V 1917)
+- **Karl Gietz**, urodzony 26 IX 1892, poległ 11 XII 1914 (28 VII 1917)
+- **Otto Felix**, poległ (8 IX 1917)
+- **Karl Neitzel**, poległ (22 XI 1917)
+- **Otto Sengpiel**, gefrajter, zmarł z choroby (23 II 1918)
+- **Otto Schulz**, zmarł z choroby (1 VIII 1918)
+- **Paul Dennin**, gefrajter, urodzony 23 X 1883, zmarł z choroby 3 X 1918 w lazarecie w Bydgoszczy (6 III 1919)
+- **Karl Kollin**, sierżant, 81. pułk artylerii polowej, urodzony 17 I 1890, zmarł z choroby 16 IX 1918 (11 VIII 1919)
+
+Rodziny czekały na druk nieraz latami. O śmierci Karla Gietza z grudnia 1914 roku lista doniosła dopiero w lipcu 1917. Przy Paulu Priedöhlu druki sobie przeczą. W marcu 1917 roku podano, że został ranny 24 lipca 1915 roku, a trzy tygodnie później, że poległ 29 sierpnia 1914 roku. Data urodzenia jest w obu miejscach ta sama. Która wiadomość jest prawdziwa, nie wiemy. [107](https://des.genealogy.net/eingabe-verlustlisten/search)
+
+#### Dwaj Paulowie i dwaj von Gause
+
+Paul Dennin był na listach dwa razy, ale to dwaj różni ludzie. Jeden urodził się 23 października, drugi 10 marca. Wilhelm Knop najpierw służył w 3. pułku gwardii i w kwietniu 1915 roku był na liście lekko rannych. Rok później zginął jako lotnik. Stopień wicefeldfebla jest w obu wpisach, więc to najpewniej ten sam człowiek. [107](https://des.genealogy.net/eingabe-verlustlisten/search)
+
+![Porucznik Manfred von Gause, 1918](assets/gause18.webp)
+
+U góry lista z 12 lipca 1918 roku: „Loosen, Schlochau — vermißt”, zaginiony. Niżej lista z 28 września: dotąd zaginiony, w niewoli. [107](https://des.genealogy.net/eingabe-verlustlisten/search)
+
+Urodzony w Łoży porucznik **Manfred von Gause** w lipcu 1918 roku był zaginiony, a 28 września podano, że jest w niewoli. Najpewniej należał do rodziny właścicieli majątku, ale pokrewieństwa lista nie podaje. Ochotnik **Tassilo von Gause** z 208. rezerwowego pułku piechoty jest na liście z 3 grudnia 1914 roku jako lekko ranny. Przy nazwisku stoi „Lose”, najpewniej skrócona nazwa Loosen. To imię nosił też późniejszy właściciel Zawaddy. [107](https://des.genealogy.net/eingabe-verlustlisten/search) [106](https://archive.org/details/mitteilungenderd3133deut/page/n839/mode/1up)
 
 ### Jeden numer zamiast dwóch
 
@@ -519,6 +583,8 @@ Wybierz datę, żeby przejść do odpowiedniego miejsca w kronice.
 
 **ok. 1569** — Dziedzic Łoży świadkuje przy powołaniu pastora w Człuchowie. [4](https://dlibra.bibliotekaelblaska.pl/Content/49813/PDF/Heft48.pdf#page=78)
 
+**1570** — Raciniewo i Wyczechy w parafii Łoża, tak samo w 1653 roku. [100](https://archive.org/details/dlibra.bibliotekaelblaska.pl.Heft74.25892327/page/n157/mode/1up)
+
 **1586 i 1589** — Ordynacje duchownych dla Łoży i Krzemieniewa. [4](https://dlibra.bibliotekaelblaska.pl/Content/49813/PDF/Heft48.pdf#page=78)
 
 **1617** — Kościół w spisie nowego dekanatu w Czarnem. [6](https://poewangelicku.pl/przewodnik/dziedzictwo/de/loza-cmentarz.html)
@@ -530,6 +596,8 @@ Wybierz datę, żeby przejść do odpowiedniego miejsca w kronice.
 **1789** — Goldbeck odnotowuje dziewiętnaście palenisk. [10](https://archive.org/details/10000859bsb/page/n272/mode/1up)
 
 **1804** — Według bazy dworów dobra miał kupić Paweł Przytarski z Raciniewa. [11](https://dipp.info.pl/baza-dipp/pomorskie/powiat-czluchowski/gmina-czarne/palac-loza)
+
+**1822** — Słownik Mützella i Kruga: wieś szlachecka, filia Czarnego, 46 osób. [101](https://archive.org/details/10000947bsb/page/n133/mode/1up)
 
 **1830–1837** — Ustają regularne nabożeństwa. Siedem lat później wali się ściana kościoła. [7](https://dir.icm.edu.pl/pl/Slownik_geograficzny/Tom_V/762)
 
@@ -553,7 +621,9 @@ Wybierz datę, żeby przejść do odpowiedniego miejsca w kronice.
 
 **1892** — Ogłoszenie w sprawie miejsca pobytu Louisa Sommera. [23](https://pbc.gda.pl/Content/73369/Nr_041.pdf#page=1)
 
-**IV 1897** — W Łoży zaczyna działać agencja pocztowa. [58](https://archive.org/details/kpbc.umk.pl.KM_02475_1897_083_264444)
+**IV 1897** — W Łoży zaczyna działać agencja pocztowa. [58](https://archive.org/details/kpbc.umk.pl.KM_02475_1897_083_264444/page/n4/mode/1up)
+
+**19 VII 1897** — Zapowiedziane ostre strzelanie artylerii w pobliżu wsi. [102](https://archive.org/details/pbc.gda.pl.X_533_2_1897_nr161/page/n8/mode/1up)
 
 **10 VI 1899** — Telegraf i publiczny telefon przy agencji pocztowej. [59](https://archive.org/details/pbc.gda.pl.Nr_024_72988)
 
@@ -570,6 +640,10 @@ Wybierz datę, żeby przejść do odpowiedniego miejsca w kronice.
 **1911** — Almanach umieszcza Łożę w grupie szkół z dwoma nauczycielami. [81](https://pbc.gda.pl/Content/79781/Od_17240_8_1911.pdf#page=89)
 
 **1916** — Dr von Gause w komisji odwoławczej podatku dochodowego. [63](https://archive.org/details/kpbc.umk.pl.KM_01427_1916_I_054_169620)
+
+**1914–1919** — Listy strat: 73 wpisy z Łożą, w tym 15 o zmarłych. [107](https://des.genealogy.net/eingabe-verlustlisten/search)
+
+**1922** — Tassilo von Gause z Zawaddy w towarzystwie dendrologicznym. [106](https://archive.org/details/mitteilungenderd3133deut/page/n839/mode/1up)
 
 **16 VI 1925** — W spisie wydanym w 1930 roku podano 295 mieszkańców. [33](https://www.wbc.poznan.pl/dlibra/publication/edition/126785)
 
@@ -629,6 +703,7 @@ Wybierz datę, żeby przejść do odpowiedniego miejsca w kronice.
 
 | Rok | Osoby | Kogo uwzględniono |
 |---|---|---|
+| 1822 | 46 | Słownik Mützella i Kruga, liczba najpewniej niepełna. [101](https://archive.org/details/10000947bsb/page/n133/mode/1up) |
 | 1858 | 316 | Wieś i dobra razem w podręczniku adresowym. [54](https://archive.org/details/WestPrussia-AddressBooks) |
 | 1868 | 320 | Wieś i dobra w roku wydania podręcznika. [14](https://upload.wikimedia.org/wikipedia/commons/f/f8/Topographisch-statistisches_Handbuch_f%C3%BCr_den_Regierungsbezirk_Marienwerder._Nach_amtlichen_Quellen_im_Auftrage_der_K%C3%B6niglichen_Regierung_%28IA_bub_gb_cQMrAQAAMAAJ%29.pdf#page=222) |
 | 1885 | 343 | 220 we wsi i 123 w dobrach. [19](https://pbc.gda.pl/dlibra/publication/11472/edition/7504) |
@@ -678,9 +753,15 @@ Wybierz datę, żeby przejść do odpowiedniego miejsca w kronice.
 
 **Donner, Christian** — Dwa wpisy w indeksie katastru.
 
+**Fink** — Właściciel Grodziska, naczelnik okręgu Łoża od 1897 roku.
+
 **Gause, Gustav** — Berliński mistrz murarski, zm. 1899. Zapewne właściciel dóbr z 1890 roku i ojciec architekta Carla Gausego.
 
 **Gause, Max von** — Właściciel majątku, od 1908 roku szlachcic, członek rady ubezpieczonych.
+
+**Gause, Tassilo von** — Właściciel Zawaddy koło Przechlewa w 1922 roku.
+
+**Gause, Manfred von** — Porucznik urodzony w Łoży, w 1918 roku w niewoli.
 
 **Groth i Grothe** — Młynarze z wykazów z 1906 i 1942 roku.
 
@@ -699,6 +780,8 @@ Wybierz datę, żeby przejść do odpowiedniego miejsca w kronice.
 **Lipiński, Wojciech** — Według katalogu dworów miał część Łoży.
 
 **Manteuffel, Franz von** — Ojciec i syn w wykazie wasali.
+
+**Metzing** — Leśniczy z Bińcza, od 1890 roku zastępca naczelnika okręgu.
 
 **Neumann, George** — W innym zapisie Neuman.
 
@@ -778,7 +861,7 @@ Tych rzeczy nie udało się ustalić albo znamy je tylko z drugiej ręki. Każda
 
 7. Akt ustanowienia fideikomisu w Loosen. Powstał przed 20 sierpnia 1908 roku. Dokument powinien nazwać rodziców właściciela. [94](https://archive.org/details/archiv-fur-stamm-und-wappenkunde-10-r-11-r/page/n31/mode/1up)
 
-8. Teczki kościoła z lat 1821–1839 w Pile: kiedy naprawdę zawaliła się ściana i kto odmówił naprawy. [13](https://www.szukajwarchiwach.gov.pl/seria?_Seria_cur=4&_Seria_delta=200&_Seria_id_serii=486237&_Seria_nameofjsp=jednostki&_Seria_resetCur=false&p_p_id=Seria&p_p_lifecycle=0&p_p_mode=view&p_p_state=normal) [76](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34892_300.232454812)
+8. Teczki kościoła z lat 1821–1839 w Pile: kiedy naprawdę zawaliła się ściana i kto odmówił naprawy. [13](https://www.szukajwarchiwach.gov.pl/seria?_Seria_cur=4&_Seria_delta=200&_Seria_id_serii=486237&_Seria_nameofjsp=jednostki&_Seria_resetCur=false&p_p_id=Seria&p_p_lifecycle=0&p_p_mode=view&p_p_state=normal) [76](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34892_300.232454812/page/n270/mode/1up)
 
 9. Luty 1945 roku. Dwie publikacje znane nam tylko z tekstu rozpoznanego maszynowo podają zajęcie Olszanowa i Łoży 25 lutego. O walkach w samej wsi nic nie znaleźliśmy. Walki w sąsiedztwie opisuje Kronika Bińcza. [77](https://adamzorib.github.io/bincze/)
 
@@ -1033,8 +1116,8 @@ Daty publikacji odróżniamy od dat opisanych wydarzeń. Przy jednostkach oznacz
 57. [Altpreussische Zeitung, 1890, nr 136](https://archive.org/details/dlibra.bibliotekaelblaska.pl.136.9427811) · DE  
    Elbląg, 14 VI 1890. Korespondencja „Hammerstein, 11. Juni”: pożar domu pańskiego w dobrach Loosen, własności „Rathsmaurermeister Gause in Berlin”. — Sprawdzono na obrazie strony · XII 2026
 
-58. [Der Gesellige. Graudenzer Zeitung, 1897, nr 83](https://archive.org/details/kpbc.umk.pl.KM_02475_1897_083_264444) · DE  
-   8 IV 1897. Notatka o uruchomieniu agencji pocztowej w Loosen, dotąd obsługiwanym z Hammerstein. — Odczytano XII 2026 · tekst rozpoznany maszynowo, na obrazie widać tylko początek notatki
+58. [Der Gesellige. Graudenzer Zeitung, 1897, nr 83](https://archive.org/details/kpbc.umk.pl.KM_02475_1897_083_264444/page/n4/mode/1up) · DE  
+   8 IV 1897. Notatka o uruchomieniu agencji pocztowej w Loosen, dotąd obsługiwanym z Hammerstein. — Sprawdzono na obrazie strony · XII 2026
 
 59. [Amts-Blatt der Königlichen Regierung zu Marienwerder, 1899, nr 24](https://archive.org/details/pbc.gda.pl.Nr_024_72988) · DE  
    14 VI 1899, s. 226, pkt 14. Obwieszczenie Naddyrekcji Poczty w Bydgoszczy z 7 VI: od 10 czerwca telegraf z publiczną rozmównicą i nocną służbą zgłaszania wypadków przy agencji pocztowej w Loosen. — Sprawdzono na obrazie strony · XII 2026
@@ -1087,8 +1170,8 @@ Daty publikacji odróżniamy od dat opisanych wydarzeń. Przy jednostkach oznacz
 75. [Westpreussen.de, Ortsverzeichnis: Loosen](https://westpreussen.de/pages/forschungshilfen/ortsverzeichnis/details.php?ID=4029) · DE  
    Urzędy, parafie, liczby ludności 1885–1939, literatura. Kościół ewangelicki: Ruthenberg. — Sprawdzono ze źródłem · XII 2026
 
-76. [Agathon Harnoch, Chronik und Statistik der evangelischen Kirchen in den Provinzen Ost- und Westpreußen](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34892_300.232454812) · DE  
-   Nidzica 1890, s. 496, parafia Elsenau: Loosen wśród miejscowości szkolnych i zdanie o katolickim kościele w Loosen, który „przed 40 laty” przestał istnieć. — Odczytano XII 2026 · tekst rozpoznany maszynowo, bez porównania z obrazem strony
+76. [Agathon Harnoch, Chronik und Statistik der evangelischen Kirchen in den Provinzen Ost- und Westpreußen](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34892_300.232454812/page/n270/mode/1up) · DE  
+   Nidzica 1890, s. 496, parafia Elsenau: Loosen wśród miejscowości szkolnych i zdanie o katolickim kościele w Loosen, który „przed 40 laty” przestał istnieć. — Sprawdzono na obrazie strony · XII 2026
 
 77. [Kronika Bińcza](https://adamzorib.github.io/bincze/) · PL  
    Siostrzana kronika sąsiedniej wsi. Tam źródła do wyjazdu barona von der Goltza, do grudniowej korespondencji z 1899 r. i do walk w lutym 1945 r. — Siostrzana kronika tego samego zespołu
@@ -1158,6 +1241,30 @@ Daty publikacji odróżniamy od dat opisanych wydarzeń. Przy jednostkach oznacz
 
 99. [Der Gesellige. Graudenzer Zeitung, 1899, nr 161](https://archive.org/details/kpbc.umk.pl.KM_02475_1899_161_259406/page/n4/mode/1up) · DE  
    12 VII 1899, drugi arkusz, obraz 4. „Personalien vom Gericht”: asesor sądowy dr Gause przeniesiony z okręgu berlińskiego Kammergericht do sądu w Hammerstein. Notatka nie wymienia Loosen. — Sprawdzono na obrazie strony · XII 2026
+
+100. [Ernst Bahr, Die Verwaltungsgebiete Königlich-Preußens 1454–1772](https://archive.org/details/dlibra.bibliotekaelblaska.pl.Heft74.25892327/page/n157/mode/1up) · DE  
+   Zeitschrift des Westpreußischen Geschichtsvereins, z. 74, 1938, s. 157–158 (obrazy 156–157). Dekanat Hammerstein i podział na parafie: „Zu Loosen gehörten sowohl 1570 als auch 1653 Ruthenberg und Geglenfelde”. — Sprawdzono na obrazie strony · XII 2026
+
+101. [Mützell i Krug, Neues topographisch-statistisch-geographisches Wörterbuch, t. 3](https://archive.org/details/10000947bsb/page/n133/mode/1up) · DE  
+   Halle 1822, s. 131, poz. 2986 (obraz 133): Loosen, wieś szlachecka, Geglenfelde, filia Hammersteinu, 46 dusz, poczta Hammerstein. — Sprawdzono na obrazie strony · XII 2026
+
+102. [Danziger Neueste Nachrichten, 1897, nr 161 · ostre strzelanie](https://archive.org/details/pbc.gda.pl.X_533_2_1897_nr161/page/n8/mode/1up) · DE  
+   Korespondencja z Człuchowa z 11 VII 1897 (obraz 8). Oddział pułku artylerii polowej nr 2 z poligonu Hammerstein, 19 VII. — Sprawdzono na obrazie strony · XII 2026
+
+103. [Danziger Neueste Nachrichten, 1898, nr 188 · ostre strzelanie](https://archive.org/details/pbc.gda.pl.X_533_2_1898_nr188/page/n9/mode/1up) · DE  
+   Korespondencja z Człuchowa z 11 VIII 1898 (obraz 9). Pułk artylerii polowej nr 36, 15 VIII, te same miejscowości graniczne. — Sprawdzono na obrazie strony · XII 2026
+
+104. [Amts-Blatt der Königlichen Regierung zu Marienwerder, 1890–1897 · naczelnicy okręgu Loosen](https://archive.org/details/pbc.gda.pl.Nr_19_76402/page/n7/mode/1up) · DE  
+   Nr 19 z 12 V 1897, s. 182 (obraz 7): Fink z Rittersbergu naczelnikiem. Wcześniej nr 52 z 24 XII 1890, zastępca Metzing z Bärenwalde (element pbc.gda.pl.Nr_52_75081, obraz 3), i nr 25 z 24 VI 1891, zastępca Fink (element pbc.gda.pl.Nr_25_75240, obraz 4). — Sprawdzono na obrazie strony · XII 2026
+
+105. [36. Bericht des Westpreußischen Botanisch-Zoologischen Vereins](https://archive.org/details/berichtdeswestpr3619west/page/n48/mode/1up) · DE  
+   Gdańsk 1914. Wykaz członków, stan na 1 V 1914 (obraz 48): „von Gause, Loosen Wpr.”. — Sprawdzono na obrazie strony · XII 2026
+
+106. [Mitteilungen der Deutschen Dendrologischen Gesellschaft, 1922 · nowi członkowie](https://archive.org/details/mitteilungenderd3133deut/page/n839/mode/1up) · DE  
+   Neue Mitglieder 1922, s. (86) (obraz 839): „von Gause, Tassilo, Rgtsbes., Zawadda b. Prechlau, Kr. Schlochau”. — Sprawdzono na obrazie strony · XII 2026
+
+107. [Deutsche Verlustlisten 1914–1919, wpisy z miejscowością Loosen](https://des.genealogy.net/eingabe-verlustlisten/search) · DE  
+   Indeks i skany: Verein für Computergenealogie (CompGen), licencja CC0, doi 10.5281/zenodo.18330751. Indeks przypisuje Łoży 75 wpisów. Na skanach obejrzeliśmy wszystkie 15 o zmarłych i 11 innych. Dwa wpisy Brunona Schlinkego odrzuciliśmy, bo w druku jest „Lobowen, Posen”. Manfred von Gause: s. 25009 i 26598. Tassilo von Gause: s. 3261. — Zmarli i opisane osoby sprawdzeni na obrazie strony, reszta według indeksu · XII 2026
 
 ## O opracowaniu
 
