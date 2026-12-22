@@ -635,7 +635,7 @@ W raporcie gminy za 2025 rok Łoża ma już własny wiersz w tabeli dowozów do 
 
 W 2024 roku Łoża nie miała jeszcze zbiorczej kanalizacji. Ścieki wywożono do oczyszczalni w Czarnem. Nową sieć z Wyczech do Łoży planowano razem z przebudową wodociągu. Projekt opóźniły uzgodnienia z właścicielami gruntów. Pozwolenie na budowę uzyskano dopiero w połowie grudnia 2024 roku, a prace miały się skończyć w maju następnego roku. [137](https://bip.czarne.pl/pobierz/12746)
 
-W 2019 roku ścieki z Łoży trafiały gdzie indziej. Raport wymienia oczyszczalnię w Wyczechach i drugą, wojskową, w Czarnem. Tę w Wyczechach zamknięto 1 listopada 2022 roku, bo nie spełniała norm. [140](https://bip.czarne.pl/pobierz/8176) [141](https://bip.czarne.pl/pobierz/10945)
+W 2019 roku ścieki z Łoży trafiały gdzie indziej. Raport wymienia głównie oczyszczalnię w Wyczechach i drugą, wojskową, w Czarnem. Tę w Wyczechach zamknięto 1 listopada 2022 roku, bo nie spełniała norm i nie mogła dostać nowego pozwolenia. [140](https://bip.czarne.pl/pobierz/8176) [141](https://bip.czarne.pl/pobierz/10945)
 
 W 2024 roku gminna spółka sama ułożyła wodociąg do Łoży-Wybudowania. W miejscowej hydroforni wymieniła też złoża filtracyjne, bo w wodzie było za dużo mikroorganizmów. [137](https://bip.czarne.pl/pobierz/12746)
 
@@ -825,7 +825,7 @@ Wybierz datę, żeby przejść do odpowiedniego miejsca w kronice.
 
 **31 III 2011** — Spis powszechny: 88 mieszkańców. [136](https://stat.gov.pl/download/gfx/portalinformacyjny/pl/defaultaktualnosci/5670/21/1/1/1_miejscowosci_ludnosc_nsp2011.xlsx)
 
-**1 XI 2022** — Zamknięcie oczyszczalni w Wyczechach, do której wożono ścieki z Łoży. [141](https://bip.czarne.pl/pobierz/10945)
+**1 XI 2022** — Zamknięcie oczyszczalni w Wyczechach. Jeszcze w 2019 roku wożono do niej ścieki z Łoży i innych wsi. [141](https://bip.czarne.pl/pobierz/10945)
 
 **29 X 2024** — Konsultacje w sprawie oddzielnego sołectwa. [49](https://rada.czarne.pl/pliki/czarne/zalaczniki/340/protokol-z-obrad-xvii-sesji-rm-w-czarnem.pdf#page=5) [50](https://weekendfm.pl/?n=120540&slug=wyczechy-i-oza-w-gminie-czarne-nadal-beda-tworzyc-jedno-soectwo-radni-nie-zgodzili-sie-na-podzia)
 
@@ -1532,7 +1532,7 @@ Daty publikacji odróżniamy od dat opisanych wydarzeń. Przy jednostkach oznacz
    S. 95, obraz 97. Dokąd wożono ścieki. — Odczyt ze skanu · XII 2026
 
 141. [Raport o stanie Gminy Czarne za 2022 rok](https://bip.czarne.pl/pobierz/10945) · PL  
-   S. 132, obraz 136. Zamknięcie oczyszczalni w Wyczechach. — Odczyt ze skanu · XII 2026
+   S. 131–132, obrazy 135–136. Zamknięcie oczyszczalni w Wyczechach. — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
