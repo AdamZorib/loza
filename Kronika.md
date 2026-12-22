@@ -57,7 +57,7 @@ Pierwszy wiersz zaczyna się od słów „Losen integram”, czyli „całą Ło
 
 W czasach Rzeczypospolitej Łoża była wsią szlachecką w województwie pomorskim, na terenie starostwa człuchowskiego. Jednego z właścicieli spotykamy przy okazji wydarzenia w odległym o kilkanaście kilometrów Człuchowie. W 1569 roku lub niedługo potem starosta Stanisław Latalski powołał tam na pastora Johannesa Elarda. Sam rok 1569 to u Freytaga data odejścia poprzednika, brata Elarda. Dnia powołania historyk nie podaje. Na dokumencie jako świadek wystąpił dziedzic Łoży, Mathäus de Sylva. [4](https://dlibra.bibliotekaelblaska.pl/Content/49813/PDF/Heft48.pdf#page=78) [6](https://poewangelicku.pl/przewodnik/dziedzictwo/de/loza-cmentarz.html)
 
-Historyk Hermann Freytag obok łacińskiego *de Sylva* wpisał niemieckie *vom Walde*. Przypuszczał, że świadek był ewangelikiem i krewnym pomorskiego ochmistrza o tym nazwisku. Obok niego świadczyli Christian Manteuffel z Woltersdorfu oraz bracia Petrus i Markus Borne. Oba nazwiska wrócą w dziejach Łoży: Borne w 1589 roku, Manteuffel w XVIII wieku. Pokrewieństwa tych osób nie znamy. W polskim herbarzu pod rokiem 1570 spotykamy z kolei Macieja a Walde. Obok siebie pojawiają się nazwy trzech miejscowości, które dziś należą do gminy Czarne. To Łoża, Raciniewo i Wyczechy. Herbarz nie objaśnia nazwy Gilgenfeld. Jej połączenie z Wyczechami to nasz wniosek. [4](https://dlibra.bibliotekaelblaska.pl/Content/49813/PDF/Heft48.pdf#page=78) [5](https://bc.radom.pl/Content/44457/53-2764.pdf#page=137)
+Historyk Hermann Freytag obok łacińskiego *de Sylva* wpisał niemieckie *vom Walde*. Przypuszczał, że świadek był ewangelikiem i krewnym pomorskiego ochmistrza o tym nazwisku. Obok niego świadczyli Christian Manteuffel z Woltersdorfu oraz bracia Petrus i Markus Borne. Oba nazwiska wrócą w dziejach Łoży: Borne w 1589 roku, Manteuffel w XVIII wieku. Pokrewieństwa tych osób nie znamy. W polskim herbarzu pod rokiem 1570 spotykamy z kolei Macieja a Walde. Obok siebie pojawiają się nazwy trzech miejscowości, które dziś należą do gminy Czarne. To Łoża, Raciniewo i Wyczechy. Herbarz nie objaśnia nazwy Gilgenfeld. Jej połączenie z Wyczechami to nasz wniosek. Potwierdza go rejestr z 1570 roku, bo Maciej a Walde płacił także w Wyczechach. [110](https://jbc.bj.uj.edu.pl/Content/798568/NDIGDRUK048573.pdf#page=258) [4](https://dlibra.bibliotekaelblaska.pl/Content/49813/PDF/Heft48.pdf#page=78) [5](https://bc.radom.pl/Content/44457/53-2764.pdf#page=137)
 
 O braciach Borne można powiedzieć coś więcej. Freytag nazywa ich dziedzicami Breitenfelde, czyli Sierpowa. W rejestrze poborowym z 1570 roku Piotr i Marek Bornowie płacą właśnie tam podatek od 28 osiadłych łanów. Zgadzają się imiona, wieś i czas. Wnioskujemy więc, że to ci sami ludzie, choć rejestr nie nazywa ich braćmi. Czy krewnym braci był pastor Johann Borne, nie wiemy. [110](https://jbc.bj.uj.edu.pl/Content/798568/NDIGDRUK048573.pdf#page=258) [4](https://dlibra.bibliotekaelblaska.pl/Content/49813/PDF/Heft48.pdf#page=78)
 
@@ -216,6 +216,12 @@ Pozycja 2986. W kolumnie zwierzchności Geglenfelde, czyli Wyczechy. Dalej fili
 
 ### Trzysta dwadzieścia osób pod trzydziestoma dachami
 
+Szkoła w Łoży działała już w 1843 roku. 8 stycznia władze w Kwidzynie publicznie pochwaliły nauczyciela Ulricha z Łoży. Założył szkółkę drzew i sadził szlachetne gatunki drzew. Razem z nim wyróżniono Haßa z Czarnego. Ulrich jest najstarszym nauczycielem z Łoży, którego nazwisko znamy. [150](https://www.digitale-sammlungen.de/de/view/bsb10014915?page=58)
+
+Dwór miał też własny sąd. W 1845 roku sędzią był Knoch, radca z Czarnego. Jesienią tego roku sąd wystawił na licytację gospodarstwo numer 12, należące do spadkobierców Joachima Christiana Pankowa. Liczyło 60 mórg i 121 prętów, czyli około 15 hektarów. Wyceniono je na 615 talarów i 15 srebrnych groszy. Sprzedaż miała się odbyć w Łoży 6 lutego 1846 roku. Wyniku nie znamy. [115](https://archive.org/details/bub_gb_i8oDAAAAcAAJ/page/n140/mode/1up) [114](https://archive.org/details/bub_gb_i8oDAAAAcAAJ/page/n717/mode/1up)
+
+Trzy lata później ten sam sąd obejmował już dwa majątki. Jesienią 1848 roku zapisano go jako sąd patrymonialny Łoży i Wyczech z siedzibą w Czarnem. Wpłacił 20 talarów w imieniu nieletniej Caroline Prodöhl, gdy zbierano dobrowolne wpłaty na potrzeby państwa. Wspólny sąd sugeruje, że oba majątki miały wtedy jednego właściciela. Nazwiska wykaz nie podaje. [135](https://archive.org/details/bub_gb_i8sDAAAAcAAJ/page/n917/mode/1up)
+
 W październiku 1852 roku Rieck, właściciel dóbr rycerskich w Łoży, był na liście trzydziestu wyborców, którzy mieli wybrać posła do Pierwszej Izby, wyższej izby pruskiego parlamentu. O miejscu na liście decydowały podatki. Rieck płacił rocznie 129 talarów i 14 srebrnych groszy podatku gruntowego oraz 60 talarów dochodowego. To najstarsza znana nam drukowana wiadomość z epoki o Rieckach w Łoży. Czy to ten sam człowiek, którego „Kś. F.” obwinił o los kościoła, nie wiemy. [148](https://www.digitale-sammlungen.de/de/view/bsb10014924?page=327) [7](https://dir.icm.edu.pl/pl/Slownik_geograficzny/Tom_V/762)
 
 Od 1 stycznia 1857 roku dwór w Łoży miał własnego oskarżyciela policyjnego. Został nim Rieck. Wcześniej tę funkcję pełnił tu Heller z Czarnego. [149](https://www.digitale-sammlungen.de/de/view/bsb10014929?page=24) Latem tego roku dziennik urzędowy znów nazwał Riecka z Łoży właścicielem dóbr rycerskich i oskarżycielem policyjnym w tutejszym okręgu dworskim. Zastępcą wyznaczono mu Hellera, burmistrza Czarnego. [116](https://archive.org/details/bub_gb_UTgEAAAAcAAJ/page/n275/mode/1up)
@@ -227,12 +233,6 @@ W 1858 roku podręcznik adresowy Prus Zachodnich podaje dla wsi i dóbr razem 31
 ![Rieck w Łoży i w Wyczechach, 1858](assets/rieck58.webp)
 
 Wiersz Loosen z podręcznika adresowego Prus Zachodnich. Trójkąt oznacza parafię ewangelicką, krzyż katolicką. Liczba 316 to mieszkańcy wsi i dóbr razem. [54](https://archive.org/details/WestPrussia-AddressBooks/Statistisch%20Topographisches%20Adress-Handbuch%20von%20Westpreussen%201858/page/n346/mode/1up)
-
-Szkoła w Łoży działała już w 1843 roku. 8 stycznia władze w Kwidzynie publicznie pochwaliły nauczyciela Ulricha z Łoży. Założył szkółkę drzew i sadził szlachetne gatunki drzew. Razem z nim wyróżniono Haßa z Czarnego. Ulrich jest najstarszym nauczycielem z Łoży, którego nazwisko znamy. [150](https://www.digitale-sammlungen.de/de/view/bsb10014915?page=58)
-
-Dwór miał też własny sąd. W 1845 roku sędzią był Knoch, radca z Czarnego. Jesienią tego roku sąd wystawił na licytację gospodarstwo numer 12, należące do spadkobierców Joachima Christiana Pankowa. Liczyło 60 mórg i 121 prętów, czyli około 15 hektarów. Wyceniono je na 615 talarów i 15 srebrnych groszy. Sprzedaż miała się odbyć w Łoży 6 lutego 1846 roku. Wyniku nie znamy. [115](https://archive.org/details/bub_gb_i8oDAAAAcAAJ/page/n140/mode/1up) [114](https://archive.org/details/bub_gb_i8oDAAAAcAAJ/page/n717/mode/1up)
-
-Trzy lata później ten sam sąd obejmował już dwa majątki. Jesienią 1848 roku zapisano go jako sąd patrymonialny Łoży i Wyczech z siedzibą w Czarnem. Wpłacił 20 talarów w imieniu nieletniej Caroline Prodöhl, gdy zbierano dobrowolne wpłaty na potrzeby państwa. Wspólny sąd sugeruje, że oba majątki miały wtedy jednego właściciela. Nazwiska wykaz nie podaje. [135](https://archive.org/details/bub_gb_i8sDAAAAcAAJ/page/n917/mode/1up)
 
 W podręczniku statystycznym wydanym w 1868 roku gmina i dobra zajmują jeden wiersz. Z 75 budynków trzydzieści było mieszkalnych. Spośród 320 mieszkańców 317 zapisano jako ewangelików, troje jako katolików. Ewangelicy należeli do parafii w Olszanowie, katolicy do parafii w Czarnem. [14](https://upload.wikimedia.org/wikipedia/commons/f/f8/Topographisch-statistisches_Handbuch_f%C3%BCr_den_Regierungsbezirk_Marienwerder._Nach_amtlichen_Quellen_im_Auftrage_der_K%C3%B6niglichen_Regierung_%28IA_bub_gb_cQMrAQAAMAAJ%29.pdf#page=222)
 
@@ -647,9 +647,9 @@ Ten opis ma konkretną datę. Przy porównywaniu ze współczesnymi zdjęciami w
 
 Dziś w Łoży nie ma kościoła ani kaplicy. Wieś należy do parafii Świętej Rodziny w Bińczu, erygowanej w 1974 roku. Najbliższy kościół filialny stoi w Wyczechach. [72](https://diecezjakoszalin.pl/parafia/szczegoly/42/swietej-rodziny-bincze) [77](https://adamzorib.github.io/bincze/)
 
-### Listonosz z Wyczech
+### Drogi i listonosz z Wyczech
 
-Wcześniejszy spis pokazuje stan z końca 1966 roku. Łoża była wtedy węzłem dróg lokalnych. Prowadziły stąd do Gockowa, Zalesia, Wyczech i Biskupnicy, do Breńska przez Strzeszyn oraz do Raciniewa i Ostrowa. Do gospodarstwa w Łoży wiodła droga zakładowa, a utrzymywał ją PGR Wyczechy. Pięć lat później w spisie dróg lokalnych zostały dwie przez Łożę: z Wyczech do Biskupnicy i przez Raciniewo do Nadziejewa. [126](https://archive.org/details/jbc.bj.uj.edu.pl.0003_NDIGCZAS038477_107665341/page/n7/mode/1up) [127](https://archive.org/details/jbc.bj.uj.edu.pl.0003_NDIGCZAS038477_107665341/page/n44/mode/1up) [128](https://archive.org/details/jbc.bj.uj.edu.pl.0011_NDIGCZAS038527_106118426/page/n5/mode/1up)
+Urzędowy spis dróg pokazuje stan z końca 1966 roku. Łoża była wtedy węzłem dróg lokalnych. Prowadziły stąd do Gockowa, Zalesia, Wyczech i Biskupnicy, do Breńska przez Strzeszyn oraz do Raciniewa i Ostrowa. Do gospodarstwa w Łoży wiodła droga zakładowa, a utrzymywał ją PGR Wyczechy. Pięć lat później w spisie dróg lokalnych zostały dwie przez Łożę: z Wyczech do Biskupnicy i przez Raciniewo do Nadziejewa. [126](https://archive.org/details/jbc.bj.uj.edu.pl.0003_NDIGCZAS038477_107665341/page/n7/mode/1up) [127](https://archive.org/details/jbc.bj.uj.edu.pl.0003_NDIGCZAS038477_107665341/page/n44/mode/1up) [128](https://archive.org/details/jbc.bj.uj.edu.pl.0011_NDIGCZAS038527_106118426/page/n5/mode/1up)
 
 W wykazie dróg zakładowych, ogłoszonym w lipcu 1988 roku, Łoża występuje sześć razy. Cztery kolejne numery należały do PGR Wyczechy. Numer 39 06 123 Z zaczynał się przy drodze 39 476. Dalej zapisano drogi z Gockowa i Zalesia, wreszcie pod numerem 39 06 126 Z drogę z Łoży do Raciniewa. Dwiema dalszymi, z Łoży do drogi 201 i z Łoży do Biernatki, zarządzało Nadleśnictwo Człuchów. [87](https://bibliotekacyfrowa.eu/Content/434/465.pdf#page=11)
 
@@ -922,6 +922,7 @@ Wybierz datę, żeby przejść do odpowiedniego miejsca w kronice.
 | 1988 | 99 | Narodowy spis powszechny. [158](https://bdl.stat.gov.pl/bdl/start) |
 | 1994 | 108 | Liczba z lokalnego artykułu o poczcie. [88](https://bibliotekacyfrowa.eu/Content/27227/29238-0001.pdf#page=6) |
 | 2002 | 100 | Narodowy spis powszechny. [158](https://bdl.stat.gov.pl/bdl/start) |
+| 2011 | 88 | Narodowy spis powszechny. [136](https://stat.gov.pl/download/gfx/portalinformacyjny/pl/defaultaktualnosci/5670/21/1/1/1_miejscowosci_ludnosc_nsp2011.xlsx) |
 | 2021 | 94 | Spis powszechny, wieś Łoża. [53](https://www.polskawliczbach.pl/wies_Loza_czarne_pomorskie) |
 | 2021 | 80 | Ewidencja meldunkowa na koniec roku. [51](https://bip.czarne.pl/pobierz/13271#page=11) |
 | 2025 | 92 | Ewidencja meldunkowa na 31 grudnia. [73](https://bip.czarne.pl/dokumenty/8768) |
@@ -979,7 +980,7 @@ Wybierz datę, żeby przejść do odpowiedniego miejsca w kronice.
 
 **Gause, Manfred von** — Porucznik urodzony w Łoży, w 1918 roku w niewoli.
 
-**Gerdes** — Landrat. Łoża i Wyczechy należały do spadku po nim. Zmarł przed październikiem 1823 roku.
+**Gerdes** — Landrat. Łoża i Wyczechy należały do spadku po nim. 4 września 1823 roku już nie żył.
 
 **Groth i Grothe** — Młynarze z wykazów z 1906 i 1942 roku.
 
@@ -1011,7 +1012,7 @@ Wybierz datę, żeby przejść do odpowiedniego miejsca w kronice.
 
 **Przytarski, Paweł** — Domniemany nabywca dóbr w 1804 r. Nazwisko wymaga potwierdzenia.
 
-**Schwarz, Ludwig** — Były właściciel majątku, zmarł przed kwietniem 1837 roku.
+**Schwarz, Ludwig** — Były właściciel majątku, zmarł najpóźniej w kwietniu 1837 roku.
 
 **Pankow, Joachim Christian** — Jego spadkobiercy mieli gospodarstwo nr 12, 1845.
 
