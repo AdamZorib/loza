@@ -653,7 +653,7 @@ Wybierz datę, żeby przejść do odpowiedniego miejsca w kronice.
 
 **1822** — Słownik Mützella i Kruga: wieś szlachecka, filia Czarnego, 46 osób. [101](https://archive.org/details/10000947bsb/page/n133/mode/1up)
 
-**1830–1837** — Ustają regularne nabożeństwa. Siedem lat później wali się ściana kościoła. [7](https://dir.icm.edu.pl/pl/Slownik_geograficzny/Tom_V/762)
+**1830–1837** — Około 1830 roku ustają regularne nabożeństwa. Około 1837 roku wali się ściana kościoła. Daty nie są pewne. [7](https://dir.icm.edu.pl/pl/Slownik_geograficzny/Tom_V/762)
 
 **12 V 1837** — We dworze sprzedają rzeczy po Ludwigu Schwarzu, byłym właścicielu majątku. [113](https://archive.org/details/bub_gb_X68DAAAAcAAJ/page/n370/mode/1up)
 
