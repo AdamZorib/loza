@@ -347,6 +347,8 @@ W 1896 roku właściciel mieszkał w Berlinie. Księga adresowa z tego roku poda
 
 W czerwcu 1899 roku niemiecka gazeta z Chicago odnotowała, że w Wiesbaden zmarł w wieku 78 lat berliński mistrz murarski Gustav Gause. Notatka nie wymienia Łoży. Zgadzają się imię, zawód i miasto, a kilka miesięcy później w prasie pojawia się asesor dr Gause z Łoży. Tożsamość zmarłego z właścicielem dóbr jest więc prawdopodobna, ale nie dowiedziona. Pokrewieństwa obu Gausów źródła nie podają. [60](https://archive.org/details/sim_abendpost-sonntagpost_1899-06-25_26) [25](https://kpbc.umk.pl/Content/163280/PDF/KM_01427_1900_015.pdf#page=2)
 
+Dr Max Gause był jednak związany z Łożą wcześniej. W lipcu 1895 roku berlińska gazeta podała wśród wiadomości rodzinnych jego ślub z Marie Pintsch i dopisała: „dobra Loosen”. Żył wtedy jeszcze Gustav Gause. To mocno wskazuje, że Max należał do jego rodziny, ale stopnia pokrewieństwa gazeta nie podaje. [167](https://www.digitale-sammlungen.de/de/view/bsb11461147?page=739)
+
 Berlińskiego Gustava Gausego można dziś opisać dokładniej. Według niemieckiej Wikipedii żył w latach 1821–1899 i miał tytuł *Ratsmaurermeister*. Tak samo gazeta z 1890 roku nazwała właściciela Łoży. Rok śmierci i wiek zgadzają się z notatką z Chicago. Jego synem był **Carl Gause**, architekt berlińskich hoteli Bristol i Savoy. Ojciec i syn od 1880 roku prowadzili razem firmę budowlaną. Nie mamy dowodu, że to ona odbudowała dwór w Łoży. [95](https://de.wikipedia.org/wiki/Carl_Gause) [57](https://archive.org/details/dlibra.bibliotekaelblaska.pl.136.9427811) [60](https://archive.org/details/sim_abendpost-sonntagpost_1899-06-25_26)
 
 Kilkanaście dni po notatce z Chicago pojawia się kolejny ślad. 12 lipca 1899 roku grudziądzka gazeta podała, że asesora sądowego dr. Gausego przeniesiono z okręgu berlińskiego sądu Kammergericht do sądu w Czarnem. Dr Gause z Łoży przyjechał więc najpewniej z Berlina, tak jak poprzedni właściciel, i to zaraz po jego śmierci. Najprościej wyjaśniałoby to dziedziczenie. Żadne ze znanych nam źródeł tego jednak nie potwierdza. [99](https://archive.org/details/kpbc.umk.pl.KM_02475_1899_161_259406/page/n4/mode/1up) [60](https://archive.org/details/sim_abendpost-sonntagpost_1899-06-25_26) [25](https://kpbc.umk.pl/Content/163280/PDF/KM_01427_1900_015.pdf#page=2)
@@ -1687,6 +1689,9 @@ Daty publikacji odróżniamy od dat opisanych wydarzeń. Przy jednostkach oznacz
 
 166. [Marko Syrnyk, Ukrajinśke szkilnyctwo na Koszalinszczyni 1952–2005, „Ridna mowa” nr 8, 2007](https://osvita.org.pl/uploads/images/01/rm08.pdf) · UK  
    S. 67–68, tab. 4: punkty nauki ukraińskiego planowane na rok szkolny 1953/1954. Łoża: 15 dzieci, jedna grupa. Żadnego punktu nie otwarto. — Odczyt ze skanu · XII 2026
+
+167. [Berliner Börsen-Courier, lipiec 1895](https://www.digitale-sammlungen.de/de/view/bsb11461147?page=739) · DE  
+   Wiadomości rodzinne, „Verbindungen”: „Hr. Dr. Max Gause mit Frl. Marie Pintsch (Rittergut Loosen)”. — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
