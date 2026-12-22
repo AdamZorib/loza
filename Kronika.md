@@ -22,6 +22,10 @@ Sam przywilej wystawiono w Człuchowie **22 kwietnia 1360 roku**. Wielki mistrz 
 
 Początek dokumentu nr 73 w wydaniu Paula Panskego. Nad tekstem Loosen, w treści Bircholcze. Zapis XLIIII oznacza 44. [1](https://kpbc.umk.pl/dlibra/publication/4307/edition/10318)
 
+W pierwszej połowie XV wieku zakon spisywał swoje dochody i ludzi winnych mu służbę. Lotar Weber zestawił z takich ksiąg majątki komturii człuchowskiej. Łoża stoi wśród dóbr lennych, czyli takich, których posiadacze służyli zakonowi. Wsie płacące czynsz mają osobną listę. Ważnym źródłem był spis z lat 1437–1438, lecz przy samych nazwach Weber nie podaje daty. [124](https://archive.org/details/kpbc.umk.pl.EOD_OPEN_021_06_255251/page/n380/mode/1up)
+
+Był to zły czas. W 1433 roku kraj niszczyli husyci, a po nich wpadali Pomorzanie. Cztery lata później we wsiach należących do samego zakonu zajęta była niewiele ponad jedna czwarta gospodarstw. Historyk Karl Kasiske przypuszcza, że dobra rycerskie ucierpiały podobnie. Liczb dla Łoży nie podaje i my ich nie znamy. [125](https://archive.org/details/dlibra.bibliotekaelblaska.pl.35313.24054815/page/n51/mode/1up)
+
 ### Owies na świętego Marcina
 
 O ziemi dowiadujemy się czegoś więcej niż tylko tego, ile jej było. Wystawca wprost przyznał, że rola jest słaba. Tym uzasadnił ulgę. Każdego roku w dzień św. Marcina należało oddać jako płużne po jednym szeflu owsa z każdej **zasiedlonej** włóki. To jedno słowo zmienia rachunek. Bez wiadomości o tym, ile włók już obsadzono, nie da się ustalić, ile ziarna trafiało do zakonu. [1](https://kpbc.umk.pl/dlibra/publication/4307/edition/10318)
@@ -630,6 +634,8 @@ Wybierz datę, żeby przejść do odpowiedniego miejsca w kronice.
 **22 IV 1360** — W Człuchowie wystawiono przywilej na 44 włóki. [1](https://kpbc.umk.pl/dlibra/publication/4307/edition/10318)
 
 **1437** — W źródle z czasów krzyżackich wieś zapisano jako Losin. [2](https://rcin.org.pl/ijp/dlibra/publication/15432/edition/2844)
+
+**XV wiek** — Loosen wśród dóbr lennych komturii człuchowskiej. [124](https://archive.org/details/kpbc.umk.pl.EOD_OPEN_021_06_255251/page/n380/mode/1up)
 
 **ok. 1569** — Dziedzic Łoży świadkuje przy powołaniu pastora w Człuchowie. [4](https://dlibra.bibliotekaelblaska.pl/Content/49813/PDF/Heft48.pdf#page=78)
 
@@ -1406,6 +1412,12 @@ Daty publikacji odróżniamy od dat opisanych wydarzeń. Przy jednostkach oznacz
 
 123. [Der Gesellige, nr 256 z 1897 r.](https://archive.org/details/kpbc.umk.pl.KM_02475_1897_256_264783/page/n1/mode/1up) · DE  
    Wiadomość z Człuchowa z 29 października: „Auf dem Wege von Gotzkau nach Loosen verunglückte vor einigen Tagen der Arbeiter Friedrich Michalke aus Gotzkau”. — Odczyt ze skanu · XII 2026
+
+124. [Lotar Weber, Preussen vor 500 Jahren](https://archive.org/details/kpbc.umk.pl.EOD_OPEN_021_06_255251/page/n380/mode/1up) · DE  
+   Gdańsk 1878. Komturia człuchowska, s. 368–371. Dobra lenne, s. 369, „Loosen”. O spisie z lat 1437–1438 i jego lukach początek rozdziału 14. — Odczyt ze skanu · XII 2026
+
+125. [Karl Kasiske, Ordenskomturei Schlochau](https://archive.org/details/dlibra.bibliotekaelblaska.pl.35313.24054815/page/n51/mode/1up) · DE  
+   Elbing 1937. S. 45–46, najazdy i pustki z 1437 roku. Dobra rycerskie tylko ogólnie, bez nazw wsi. — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
