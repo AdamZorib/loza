@@ -237,6 +237,8 @@ W czerwcu 1899 roku niemiecka gazeta z Chicago odnotowała, że w Wiesbaden zmar
 
 Berlińskiego Gustava Gausego można dziś opisać dokładniej. Według niemieckiej Wikipedii żył w latach 1821–1899 i miał tytuł *Ratsmaurermeister*. Tak samo gazeta z 1890 roku nazwała właściciela Łoży. Rok śmierci i wiek zgadzają się z notatką z Chicago. Jego synem był **Carl Gause**, architekt berlińskich hoteli Bristol i Savoy. Ojciec i syn od 1880 roku prowadzili razem firmę budowlaną. Nie mamy dowodu, że to ona odbudowała dwór w Łoży. [95](https://de.wikipedia.org/wiki/Carl_Gause) [57](https://archive.org/details/dlibra.bibliotekaelblaska.pl.136.9427811) [60](https://archive.org/details/sim_abendpost-sonntagpost_1899-06-25_26)
 
+Kilkanaście dni po notatce z Chicago pojawia się kolejny ślad. 12 lipca 1899 roku grudziądzka gazeta podała, że asesora sądowego dr. Gausego przeniesiono z okręgu berlińskiego sądu Kammergericht do sądu w Czarnem. Dr Gause z Łoży przyjechał więc najpewniej z Berlina, tak jak poprzedni właściciel, i to zaraz po jego śmierci. Najprościej wyjaśniałoby to dziedziczenie. Żadne ze znanych nam źródeł tego jednak nie potwierdza. [99](https://archive.org/details/kpbc.umk.pl.KM_02475_1899_161_259406/page/n4/mode/1up) [60](https://archive.org/details/sim_abendpost-sonntagpost_1899-06-25_26) [25](https://kpbc.umk.pl/Content/163280/PDF/KM_01427_1900_015.pdf#page=2)
+
 ### Nazwisko robotnika w gazecie
 
 W spisach majątków giną z oczu ludzie, którzy zarabiali na życie pracą najemną. Jednym z nich był Louis Sommer. W październiku 1892 roku jego nazwisko trafiło do gdańskiego dodatku ogłoszeniowego. Prokurator z Chojnic zwrócił się z prośbą o wiadomość, gdzie przebywa robotnik z Loosen w powiecie człuchowskim. Nie podano przyczyny ani roli Sommera w sprawie. [23](https://pbc.gda.pl/Content/73369/Nr_041.pdf#page=1)
@@ -554,6 +556,8 @@ Wybierz datę, żeby przejść do odpowiedniego miejsca w kronice.
 **IV 1897** — W Łoży zaczyna działać agencja pocztowa. [58](https://archive.org/details/kpbc.umk.pl.KM_02475_1897_083_264444)
 
 **10 VI 1899** — Telegraf i publiczny telefon przy agencji pocztowej. [59](https://archive.org/details/pbc.gda.pl.Nr_024_72988)
+
+**12 VII 1899** — Asesor dr Gause przeniesiony z Berlina do sądu w Czarnem. [99](https://archive.org/details/kpbc.umk.pl.KM_02475_1899_161_259406/page/n4/mode/1up)
 
 **1899–1900** — Wybór dr. Gausego do sejmiku powiatowego. [25](https://kpbc.umk.pl/Content/163280/PDF/KM_01427_1900_015.pdf#page=2)
 
@@ -1151,6 +1155,9 @@ Daty publikacji odróżniamy od dat opisanych wydarzeń. Przy jednostkach oznacz
 
 98. [Ost-Dok 3. Gemeindeseelenlisten und Ortspläne, wykaz K.-D. Kreplina](https://www.pommerscher-greif.de/wp-content/uploads/2023/07/Gemeindeseelenlisten.pdf#page=49) · DE  
    Pommerscher Greif, powiat Schlochau, s. 49, poz. 42: Loosen, dwie listy mieszkańców i jeden plan. Wykaz informuje, że materiały istnieją. Ich treści nie podaje. — Sprawdzono w wykazie · samych list i planu nie widzieliśmy · XII 2026
+
+99. [Der Gesellige. Graudenzer Zeitung, 1899, nr 161](https://archive.org/details/kpbc.umk.pl.KM_02475_1899_161_259406/page/n4/mode/1up) · DE  
+   12 VII 1899, drugi arkusz, obraz 4. „Personalien vom Gericht”: asesor sądowy dr Gause przeniesiony z okręgu berlińskiego Kammergericht do sądu w Hammerstein. Notatka nie wymienia Loosen. — Sprawdzono na obrazie strony · XII 2026
 
 ## O opracowaniu
 
