@@ -166,6 +166,8 @@ Obławą w powiecie kierował Gerdes, właściciel dóbr i poborca podatków z
 
 Jest nowy ślad. W lutym 1833 roku sąd w Kwidzynie wystawił na sprzedaż sąsiednie dobra Hammerstein, należące do masy likwidacyjnej landrata Gerdesa. Człowiek o tym nazwisku i z tym urzędem miał więc majątek tuż obok Łoży. Landrat Gerdes mieszkał w 1822 roku w powiecie świeckim, w miejscowości Niewiesczyn. Chodzi więc najpewniej wciąż o jedną osobę. [143](https://www.digitale-sammlungen.de/de/view/bsb10001681?page=184)
 
+Landrat zmarł przed październikiem 1823 roku. Dziennik urzędowy zapowiedział wtedy wyprzedaż jego ruchomości w Niewiesczynie koło Świecia. Miała się zacząć 7 października i trwać kilka dni. Niewiesczyn wiąże więc landrata ze Świecia z późniejszymi ogłoszeniami o spadku. [147](https://www.digitale-sammlungen.de/de/view/bsb10014897?page=341)
+
 Potwierdza to ogłoszenie z kwietnia 1825 roku. Łoża i Wyczechy należały do spadku po „zmarłym landracie Gerdesie” i były pod zarządem przymusowym. Kurator Konietzka szukał dzierżawcy na trzy lata, od świętego Jana. Licytację wyznaczono na 16 maja we dworze w Hammersteinie. Pola miały być obsiane, a do majątku należały żywy i martwy inwentarz oraz pokaźna owczarnia. Sam inwentarz, bez owiec, wyceniono na 1119 talarów. Dzierżawca musiał dać 1800 talarów kaucji. Rok wcześniej dobra też wydzierżawiano. To Gerdes stracił więc Łożę, a po jego śmierci przejęło ją towarzystwo kredytowe. [146](https://www.digitale-sammlungen.de/de/view/bsb10014899?page=265)
 
 ## 1805–1873 · Co trzecią niedzielę z Czarnego
@@ -724,6 +726,8 @@ Wybierz datę, żeby przejść do odpowiedniego miejsca w kronice.
 **24 V 1813** — W Hammersteinie zbiera się pięć kompanii Landwehry powiatu chojnickiego. [134](https://archive.org/details/kpbc.umk.pl.Gromadzenie_POPC_031_21_252542/page/n155/mode/1up)
 
 **1822** — Słownik Mützella i Kruga: wieś szlachecka, filia Czarnego, 46 osób. [101](https://archive.org/details/10000947bsb/page/n133/mode/1up)
+
+**7 X 1823** — W Niewiesczynie wyprzedaż rzeczy po landracie Gerdesie, właścicielu Łoży. [147](https://www.digitale-sammlungen.de/de/view/bsb10014897?page=341)
 
 **16 V 1825** — Licytacja dzierżawy Łoży i Wyczech ze spadku po landracie Gerdesie. [146](https://www.digitale-sammlungen.de/de/view/bsb10014899?page=265)
 
@@ -1568,6 +1572,9 @@ Daty publikacji odróżniamy od dat opisanych wydarzeń. Przy jednostkach oznacz
 
 146. [Amts-Blatt der Königlichen Regierung zu Marienwerder, 1825, dodatek z ogłoszeniami](https://www.digitale-sammlungen.de/de/view/bsb10014899?page=265) · DE  
    S. 115–116 (obrazy 265–266). Ogłoszenie z 1 kwietnia 1825 r., podpisał Konietzka, kurator dóbr Loosen i Geglenfelde. — Odczyt ze skanu · XII 2026
+
+147. [Amts-Blatt der Königlichen Regierung zu Marienwerder, 1823, dodatek z ogłoszeniami](https://www.digitale-sammlungen.de/de/view/bsb10014897?page=341) · DE  
+   S. 297 (obraz 341): „Mobiliar-Nachlaß des verstorbenen Landrath Gerdes”. — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
