@@ -910,6 +910,8 @@ Wybierz datę, żeby przejść do odpowiedniego miejsca w kronice.
 | 1933 | 243 | Gmina Loosen u Rademachera. [36](https://www.eirenicon.com/rademacher/www.verwaltungsgeschichte.de/schlochau.html) |
 | 1939 | 209 | Gmina Loosen u Rademachera. [36](https://www.eirenicon.com/rademacher/www.verwaltungsgeschichte.de/schlochau.html) |
 | 1994 | 108 | Liczba z lokalnego artykułu o poczcie. [88](https://bibliotekacyfrowa.eu/Content/27227/29238-0001.pdf#page=6) |
+| 1998 | 99 | Dane GUS dla miejscowości. [158](https://bdl.stat.gov.pl/bdl/dane/podgrup/temat) |
+| 2002 | 100 | Narodowy spis powszechny. [158](https://bdl.stat.gov.pl/bdl/dane/podgrup/temat) |
 | 2021 | 94 | Spis powszechny, wieś Łoża. [53](https://www.polskawliczbach.pl/wies_Loza_czarne_pomorskie) |
 | 2021 | 80 | Ewidencja meldunkowa na koniec roku. [51](https://bip.czarne.pl/pobierz/13271#page=11) |
 | 2025 | 92 | Ewidencja meldunkowa na 31 grudnia. [73](https://bip.czarne.pl/dokumenty/8768) |
@@ -1641,6 +1643,9 @@ Daty publikacji odróżniamy od dat opisanych wydarzeń. Przy jednostkach oznacz
 
 157. [Spis telefonów szczecińskiego i koszalińskiego okręgu poczty i telekomunikacji na rok 1954](https://archive.org/details/cia-readingroom-document-cia-rdp82-00041r000100120001-4/page/n30/mode/1up) · PL  
    Warszawa 1954. S. 52, sieć Czarne k. Szczecinka, dział „Sołectwa”: Łoża, nr 14. S. 48, sieć Biskupnica: siedem numerów, w tym prezydium gminnej rady narodowej. — Sprawdzono na obrazie strony · XII 2026
+
+158. [GUS, Bank Danych Lokalnych, ludność miejscowości Łoża w 1998 i 2002 roku](https://bdl.stat.gov.pl/bdl/dane/podgrup/temat) · PL  
+   Miejscowość o identyfikatorze 0742581, tematy P2883 i P2867. 1998: 99 osób, 2002: 100 osób. — Odczyt danych · XII 2026
 
 ## O opracowaniu
 
