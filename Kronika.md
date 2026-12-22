@@ -79,7 +79,7 @@ Zaledwie pokolenie później ślad miejscowej świątyni prowadzi do źródeł k
 
 ### Kiedy Łoża miała własną parafię
 
-Ernst Bahr, badacz dawnych granic Prus Królewskich, opisał w 1938 roku podział okolicy na parafie. Według niego i w 1570, i w **1653 roku** do Łoży należały Raciniewo i Wyczechy. W 1570 roku przypisano do niej także Richenwalde. Sam rejestr z 1570 roku potwierdza to tylko częściowo. Do parafii Loiisen zalicza Raciniewo i Richenwaldt, dzisiejszy Rychwałd. Przy Wyczechach zapisano natomiast własny kościół, a Gockowo przypisano do parafii w Wyczechach. Na czym Bahr oparł inny podział, nie wiemy. [110](https://jbc.bj.uj.edu.pl/Content/798568/NDIGDRUK048573.pdf#page=258) Łoża była w każdym razie przez pewien czas ośrodkiem dla sąsiadów, a nie filią cudzego kościoła. Zgadza się to z polskim słownikiem, według którego Raciniewo i Wyczechy świadczyły na tutejszy kościół. [100](https://archive.org/details/dlibra.bibliotekaelblaska.pl.Heft74.25892327/page/n157/mode/1up) [7](https://dir.icm.edu.pl/pl/Slownik_geograficzny/Tom_V/762)
+Ernst Bahr, badacz dawnych granic Prus Królewskich, opisał w 1938 roku podział okolicy na parafie. Według niego i w 1570, i w **1653 roku** do Łoży należały Raciniewo i Wyczechy. W 1570 roku przypisano do niej także Richenwalde. Sam rejestr z 1570 roku potwierdza to tylko częściowo. Do parafii Loiisen zalicza Raciniewo i Richenwaldt. To późniejsze Richenwalde, po wojnie Zalesie. [122](https://archive.org/details/jbc.bj.uj.edu.pl.0006_NDIGCZAS038538_106406086/page/n50/mode/1up) Przy Wyczechach zapisano natomiast własny kościół, a Gockowo przypisano do parafii w Wyczechach. Na czym Bahr oparł inny podział, nie wiemy. [110](https://jbc.bj.uj.edu.pl/Content/798568/NDIGDRUK048573.pdf#page=258) Łoża była w każdym razie przez pewien czas ośrodkiem dla sąsiadów, a nie filią cudzego kościoła. Zgadza się to z polskim słownikiem, według którego Raciniewo i Wyczechy świadczyły na tutejszy kościół. [100](https://archive.org/details/dlibra.bibliotekaelblaska.pl.Heft74.25892327/page/n157/mode/1up) [7](https://dir.icm.edu.pl/pl/Slownik_geograficzny/Tom_V/762)
 
 ## 1700–1804 · Pod czyim dachem mieszkał dziedzic?
 
@@ -533,6 +533,14 @@ W skład gminy wchodziły Biskupnica, Dzików, Grodzisko, Łoża, Międzybórz, 
 
 W tytule części VI widnieje siedziba gminy. W wierszu 4 wymieniono wieś Łoża i majątek Zielonka. [45](https://jbc.bj.uj.edu.pl/Content/673456/0014_NDIGCZAS038538_106406120.pdf#page=18)
 
+Latem 1947 roku wojewoda podzielił powiat na cztery okręgi kominiarskie. Łoża trafiła do drugiego, razem z Wyczechami, Raciniewem, Olszanowem i całą gminą Cierznie. W październiku starosta ogłosił cennik. Kominiarz miał przychodzić do domów raz w miesiącu. Jeśli nie mógł pracować, bo na strychu wisiała bielizna albo zabrakło klucza, należała mu się zwykła zapłata. Za niewpuszczenie go groziła kara do 10 000 złotych. [117](https://archive.org/details/jbc.bj.uj.edu.pl.0010_NDIGCZAS038538_106406091/page/n12/mode/1up) [118](https://archive.org/details/jbc.bj.uj.edu.pl.0013_NDIGCZAS038538_106406096/page/n4/mode/1up)
+
+Na początku 1949 roku Łoża figuruje w wykazie trzyletnich szkół przysposobienia rolniczego. Z tej samej gminy wymieniono też Biskupnicę i Olszanowo. Liczby uczniów wykaz nie podaje. [119](https://archive.org/details/jbc.bj.uj.edu.pl.0003_NDIGCZAS038538_106406145/page/n3/mode/1up)
+
+Majątek Zielonka, dawny Grünhof, wkrótce zmienił nazwę. Od stycznia 1950 roku urzędowo nazywał się Przyjezierze. [120](https://archive.org/details/jbc.bj.uj.edu.pl.0012_NDIGCZAS038538_106406183/page/n2/mode/1up)
+
+Przed wyborami do Sejmu w 1952 roku mieszkańcom Łoży wyznaczono lokal w Wyczechach, w siedzibie zespołu PGR. [121](https://archive.org/details/jbc.bj.uj.edu.pl.0005_NDIGCZAS038477_106109582/page/n14/mode/1up)
+
 Uchwałą z 5 października 1954 roku Wojewódzka Rada Narodowa w Koszalinie utworzyła gromadę Wyczechy. Weszły do niej dotychczasowe gromady Wyczechy, Nadziejewo, Raciniewo, Łoża i Zalesie. Słowo „gromada” miało już inne znaczenie. W 1948 roku oznaczało część gminy. Teraz gromada przejęła rolę podstawowej jednostki administracyjnej i mogła obejmować kilka dawnych gromad. [65](https://archive.org/details/jbc.bj.uj.edu.pl.0018_NDIGCZAS038477_106109773) [46](https://bazhum.muzhp.pl/media/texts/supskie-studia-historyczne/1993-tom-2/slupskie_studia_historyczne-r1993-t2-s155-162.pdf#page=6) [45](https://jbc.bj.uj.edu.pl/Content/673456/0014_NDIGCZAS038538_106406120.pdf#page=18)
 
 ![Gromada Wyczechy w uchwale z 5 października 1954 roku](assets/gromada54.webp)
@@ -715,11 +723,17 @@ Wybierz datę, żeby przejść do odpowiedniego miejsca w kronice.
 
 **6 III 1947** — Urząd wojewódzki ogłasza nazwę Łojża. [64](https://archive.org/details/jbc.bj.uj.edu.pl.0007_NDIGCZAS038538_106406087)
 
+**27 VII 1947** — Łoża w drugim okręgu kominiarskim powiatu. [117](https://archive.org/details/jbc.bj.uj.edu.pl.0010_NDIGCZAS038538_106406091/page/n12/mode/1up)
+
 **12 II 1948** — Ogłoszenie urzędowej polskiej nazwy wsi. [44](https://eli.gov.pl/api/acts/MP/1948/55/text/I/M19480055.pdf#page=8)
 
 **5 VIII 1948** — W wykazie gminy Łoża, ogłoszonym tego dnia, jako siedziba widnieje Biskupnica. [45](https://jbc.bj.uj.edu.pl/Content/673456/0014_NDIGCZAS038538_106406120.pdf#page=18)
 
 **1948–1949** — Osobna teczka statystyczna dla Łoży i Grodziska. [83](https://www.szukajwarchiwach.gov.pl/seria?_Seria_id_serii=434531&_Seria_nameofjsp=jednostki&p_p_id=Seria&p_p_lifecycle=0&p_p_mode=view&p_p_state=normal) [84](https://www.szukajwarchiwach.gov.pl/seria?_Seria_id_serii=434529&_Seria_nameofjsp=jednostki&p_p_id=Seria&p_p_lifecycle=0&p_p_mode=view&p_p_state=normal) [85](https://www.szukajwarchiwach.gov.pl/seria?_Seria_id_serii=434530&_Seria_nameofjsp=jednostki&p_p_id=Seria&p_p_lifecycle=0&p_p_mode=view&p_p_state=normal)
+
+**II 1949** — Szkoła przysposobienia rolniczego w wykazie wojewódzkim. [119](https://archive.org/details/jbc.bj.uj.edu.pl.0003_NDIGCZAS038538_106406145/page/n3/mode/1up)
+
+**I 1950** — Zielonka staje się Przyjezierzem. [120](https://archive.org/details/jbc.bj.uj.edu.pl.0012_NDIGCZAS038538_106406183/page/n2/mode/1up)
 
 **5 X 1954** — Uchwała o utworzeniu gromady Wyczechy. [65](https://archive.org/details/jbc.bj.uj.edu.pl.0018_NDIGCZAS038477_106109773)
 
@@ -1367,6 +1381,24 @@ Daty publikacji odróżniamy od dat opisanych wydarzeń. Przy jednostkach oznacz
 
 116. [Amts-Blatt der Königlichen Regierung zu Marienwerder, 1857](https://archive.org/details/bub_gb_UTgEAAAAcAAJ/page/n275/mode/1up) · DE  
    S. 216, kronika osobowa, pkt V. Rieck auf Loosen, właściciel dóbr rycerskich i oskarżyciel policyjny. — Odczyt ze skanu · XII 2026
+
+117. [Szczeciński Dziennik Wojewódzki, nr 10 z 15 VIII 1947 r.](https://archive.org/details/jbc.bj.uj.edu.pl.0010_NDIGCZAS038538_106406091/page/n12/mode/1up) · PL  
+   Poz. 80, zarządzenie wojewody z 27 VII 1947 r. o podziale powiatu człuchowskiego na okręgi kominiarskie. — Odczyt ze skanu · XII 2026
+
+118. [Szczeciński Dziennik Wojewódzki, nr 13 z 20 XI 1947 r.](https://archive.org/details/jbc.bj.uj.edu.pl.0013_NDIGCZAS038538_106406096/page/n4/mode/1up) · PL  
+   Poz. 116, s. 380–381, zarządzenie starosty człuchowskiego z 22 X 1947 r. o opłatach i terminach czyszczenia kominów. — Odczyt ze skanu · XII 2026
+
+119. [Szczeciński Dziennik Wojewódzki, nr 3 z 28 II 1949 r.](https://archive.org/details/jbc.bj.uj.edu.pl.0003_NDIGCZAS038538_106406145/page/n3/mode/1up) · PL  
+   Wykaz trzyletnich szkół przysposobienia rolniczego w województwie, nr 53–64, powiat człuchowski. — Odczyt ze skanu · XII 2026
+
+120. [Szczeciński Dziennik Wojewódzki, nr 11 z 5 VI 1950 r.](https://archive.org/details/jbc.bj.uj.edu.pl.0012_NDIGCZAS038538_106406183/page/n2/mode/1up) · PL  
+   Ogłoszenie o zmianie nazw miejscowości. Trzy kolumny: nazwa dotychczasowa, nowa i niemiecka. — Odczyt ze skanu · XII 2026
+
+121. [Dziennik Urzędowy WRN w Koszalinie, nr 4 z 6 IX 1952 r.](https://archive.org/details/jbc.bj.uj.edu.pl.0005_NDIGCZAS038477_106109582/page/n14/mode/1up) · PL  
+   Uchwała Prezydium PRN w Człuchowie z sierpnia 1952 r. o obwodach głosowania, gmina Łoża, obwód z siedzibą w Wyczechach. — Odczyt ze skanu · XII 2026
+
+122. [Szczeciński Dziennik Wojewódzki, nr 6 z 29 III 1947 r.](https://archive.org/details/jbc.bj.uj.edu.pl.0006_NDIGCZAS038538_106406086/page/n50/mode/1up) · PL  
+   Poz. 35, wykaz przedsiębiorstw przechodzących na własność państwa, nr 5872: „Brauerei, Richenwalde, gem. Lossen. Gorzelnia, Zalesie, gm. Łoza”. — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
