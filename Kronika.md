@@ -118,6 +118,8 @@ Pod numerem 555 Franz starszy i synowie. Pod numerem 556 znów Franz, tym razem 
 
 W 1789 roku Johann Friedrich Goldbeck poświęcił Łoży jeden zwarty wiersz swojej topografii. Określił ją jako wieś szlachecką z folwarkiem. W rubryce *Feuerstellen* policzył dziewiętnaście palenisk. Taka jednostka pozwalała opisać wielkość osady bez wyliczania wszystkich domowników. Właściciela oznaczono jedynie stopniem kapitana i nazwiskiem von Manteuffel. W tej samej księdze przy Wyczechach, z jedenastoma paleniskami, w rubryce właściciela stoi „zu Loosen gehörig”, należące do Łoży. [10](https://archive.org/details/10000859bsb/page/n272/mode/1up)
 
+Imienia kapitana Goldbeck nie podaje. Być może był to Karl, najstarszy syn Franza, bo tylko przy nim wykaz wasali zapisał stopień kapitana. To jednak domysł, a nie ustalenie. [9](https://digital.martin-opitz-bibliothek.de/detailseite/id/3321/page/33) [10](https://archive.org/details/10000859bsb/page/n272/mode/1up)
+
 ![Jak odnaleźć właściwe Loosen w 1789 roku](assets/goldbeck.webp)
 
 Punkty orientacyjne to Conitz, czyli Chojnice, oraz Hammerstein, dzisiejsze Czarne. W trzeciej kolumnie liczba palenisk. [10](https://archive.org/details/10000859bsb/page/n272/mode/1up)
