@@ -39,6 +39,20 @@ Dalszy ciąg przywileju na s. 87. Uzasadnienie ulgi, termin płatności, wosk i 
 > **Brzozy czy wierzby?**  
 > Pierwszą nazwę badacze wiążą z niemieckimi wyrazami oznaczającymi brzozę i drewno. W wypadku późniejszych form *Losin* i *Losen* rozważają dwie możliwości. Jedna prowadzi do polskiej łozy, czyli wierzby, druga do niemieckiej nazwy osobowej *Lohse* lub *Loosen*. Sama dzisiejsza pisownia nie rozstrzyga tej kwestii. [2](https://rcin.org.pl/ijp/dlibra/publication/15432/edition/2844)
 
+### Henning i jego czterej bracia
+
+21 czerwca 1526 roku w Gdańsku Zygmunt Stary dał nowy przywilej szlachcicowi Henningowi de Wolde. Należała do niego cała Łoża, zapisana jako *Losen*. Miał też cztery łany w Raciniewie, młyn Wronckemühle oraz Wyczechy bez ośmiu łanów. Dawne dokumenty przepadły w czasie wojen w Prusach. Wojewoda pomorski Jerzy z Konopatu zaświadczył jednak, że Henning i jego przodkowie zawsze trzymali te dobra w spokoju. Król nadał je więc dziedzicznie i na zawsze. W zamian zastrzegł służbę wojenną, taką samą jak u innej szlachty pruskiej. [129](http://agadd2.home.net.pl/metrykalia/MK/0040/PL_1_4_1-040_0104.html)
+
+To najstarszy znany nam dokument, który wymienia właściciela Łoży po odejściu Krzyżaków. O jakie wojny chodziło, nie napisano. [129](http://agadd2.home.net.pl/metrykalia/MK/0040/PL_1_4_1-040_0104.html)
+
+![Cała wieś Losen w przywileju z 1526 roku](assets/mk1526.webp)
+
+Pierwszy wiersz zaczyna się od słów „Losen integram”, czyli „całą Łożę”. Dalej jest „Gegenwoelde”, Wyczechy, z wyjątkiem ośmiu łanów Thomasa Beckera. Metryka Koronna, księga 40, s. 96. [129](http://agadd2.home.net.pl/metrykalia/MK/0040/PL_1_4_1-040_0104.html)
+
+31 października 1557 roku w Wilnie przywilej potwierdził Zygmunt August. Pokazał mu go Henning a Walde z Łoży, poseł księcia pomorskiego Filipa. Prosił także w imieniu czterech braci. Byli to Baltazar, doktor praw i starosta w Ueckermünde, Mateusz, Jerzy i Ewald. Czy ten Henning to właściciel z 1526 roku, czy jego syn, z wpisu nie wynika. [130](http://agadd2.home.net.pl/metrykalia/MK/0091/PL_1_4_1-091_0026.html)
+
+24 lipca 1569 roku w Lublinie król wyznaczył 200 florenów rocznie innemu lub temu samemu posłowi z Pomorza. Zapisano go jako *Emigius a Walden*. Może to Henning z Łoży, ale pewności nie mamy. [131](http://agadd2.home.net.pl/metrykalia/MK/0105/PL_1_4_1-105_0584.html)
+
 ### Dziedzic jako świadek
 
 W czasach Rzeczypospolitej Łoża była wsią szlachecką w województwie pomorskim, na terenie starostwa człuchowskiego. Jednego z właścicieli spotykamy przy okazji wydarzenia w odległym o kilkanaście kilometrów Człuchowie. W 1569 roku lub niedługo potem starosta Stanisław Latalski powołał tam na pastora Johannesa Elarda. Sam rok 1569 to u Freytaga data odejścia poprzednika, brata Elarda. Dnia powołania historyk nie podaje. Na dokumencie jako świadek wystąpił dziedzic Łoży, Mathäus de Sylva. [4](https://dlibra.bibliotekaelblaska.pl/Content/49813/PDF/Heft48.pdf#page=78) [6](https://poewangelicku.pl/przewodnik/dziedzictwo/de/loza-cmentarz.html)
@@ -63,7 +77,7 @@ Herbarz tylko wymienia nazwy. Więcej mówi rejestr poboru, czyli podatku, z 15
 
 „Villa in qua templum” znaczy: wieś, w której jest kościół. Wydanie z 1911 roku, s. 238. W przypisie wydawca objaśnia nazwę: Loosen, Łoża. [110](https://jbc.bj.uj.edu.pl/Content/798568/NDIGDRUK048573.pdf#page=258)
 
-Łaciński *Matthias a Walde* i świadek *Mathäus de Sylva* to najpewniej ten sam człowiek. Sam Freytag zapisał świadka jako „de Sylva oder vom Walde”. *Sylva* po łacinie i *Wald* po niemiecku znaczą las, a oba zapisy dzieli najwyżej kilka lat. Niepewne pozostaje imię, bo Matthias i Mathäus to dwa różne imiona. Ten sam Maciej płacił także z Wyczech i z części Raciniewa. W 1360 roku Łoża dostała 44 włóki. Ile z nich w 1570 roku należało do folwarku, a ile leżało pustkami, rejestr nie podaje. [110](https://jbc.bj.uj.edu.pl/Content/798568/NDIGDRUK048573.pdf#page=258) [4](https://dlibra.bibliotekaelblaska.pl/Content/49813/PDF/Heft48.pdf#page=78) [1](https://kpbc.umk.pl/dlibra/publication/4307/edition/10318)
+Łaciński *Matthias a Walde* i świadek *Mathäus de Sylva* to najpewniej ten sam człowiek. Sam Freytag zapisał świadka jako „de Sylva oder vom Walde”. *Sylva* po łacinie i *Wald* po niemiecku znaczą las, a oba zapisy dzieli najwyżej kilka lat. Niepewne pozostaje imię, bo Matthias i Mathäus to dwa różne imiona. W potwierdzeniu z 1557 roku wśród braci z Łoży jest Mateusz, a Macieja nie ma. To przemawia za Mateuszem. [130](http://agadd2.home.net.pl/metrykalia/MK/0091/PL_1_4_1-091_0026.html) Ten sam Maciej płacił także z Wyczech i z części Raciniewa. W 1360 roku Łoża dostała 44 włóki. Ile z nich w 1570 roku należało do folwarku, a ile leżało pustkami, rejestr nie podaje. [110](https://jbc.bj.uj.edu.pl/Content/798568/NDIGDRUK048573.pdf#page=258) [4](https://dlibra.bibliotekaelblaska.pl/Content/49813/PDF/Heft48.pdf#page=78) [1](https://kpbc.umk.pl/dlibra/publication/4307/edition/10318)
 
 ### Dwóch pastorów i dziewiętnaście kościołów
 
@@ -91,7 +105,7 @@ Franz von Manteuffel miał dwa majątki, w Łoży i Wyczechach. Kiedy w latach s
 
 ### Ślady sprzed rozbioru
 
-W zapisach z 1648 i 1682 roku wieś figuruje jako *Łoza*. Z pierwszych dziesięcioleci XVIII wieku mamy znacznie mniej wiadomości. W regionalnym opisie majątku zachowała się także niedatowana informacja o części wsi należącej do Wojciecha Lipińskiego. Nie znamy stąd granic jego udziału ani pełnej kolejności właścicieli. [2](https://rcin.org.pl/ijp/dlibra/publication/15432/edition/2844) [11](https://dipp.info.pl/baza-dipp/pomorskie/powiat-czluchowski/gmina-czarne/palac-loza)
+W zapisach z 1648 i 1682 roku wieś figuruje jako *Łoza*. W rejestrze podatkowym z 1682 roku stoi wśród wsi szlacheckich. [132](https://archive.org/details/dlibra.bibliotekaelblaska.pl.Heft74.25892327/page/n100/mode/1up) Z pierwszych dziesięcioleci XVIII wieku mamy znacznie mniej wiadomości. W regionalnym opisie majątku zachowała się także niedatowana informacja o części wsi należącej do Wojciecha Lipińskiego. Nie znamy stąd granic jego udziału ani pełnej kolejności właścicieli. [2](https://rcin.org.pl/ijp/dlibra/publication/15432/edition/2844) [11](https://dipp.info.pl/baza-dipp/pomorskie/powiat-czluchowski/gmina-czarne/palac-loza)
 
 Dłuższy łańcuch właścicieli podaje maszynopis ewidencji parku z 1979 roku. Według niego do 1648 roku Łoża była połączona z Wyczechami, w drugiej połowie XVI wieku należała do M. Waldego, a w 1700 roku obie wsie miał Joachim Gottfried von Puttkammer. Autor nie wskazał źródeł. W części średniowiecznej myli się: odbiorcę nadania nazywa Tylikanem z Nakła i pisze o prawie rycerskim, gdy dokument mówi o prawie chełmińskim. Jedną wiadomość da się już sprawdzić: rejestr z 1570 roku wymienia Macieja a Walde jako właściciela w Łoży i w Wyczechach. [110](https://jbc.bj.uj.edu.pl/Content/798568/NDIGDRUK048573.pdf#page=258) Pozostałe traktujemy jako tropy do sprawdzenia. [69](https://zabytek.pl/pl/obiekty/park-palacowy-862979) [1](https://kpbc.umk.pl/dlibra/publication/4307/edition/10318)
 
@@ -639,6 +653,10 @@ Wybierz datę, żeby przejść do odpowiedniego miejsca w kronice.
 
 **XV wiek** — Loosen wśród dóbr lennych komturii człuchowskiej. [124](https://archive.org/details/kpbc.umk.pl.EOD_OPEN_021_06_255251/page/n380/mode/1up)
 
+**21 VI 1526** — Zygmunt Stary daje Henningowi de Wolde nowy przywilej na całą Łożę. [129](http://agadd2.home.net.pl/metrykalia/MK/0040/PL_1_4_1-040_0104.html)
+
+**31 X 1557** — Zygmunt August potwierdza przywilej Henningowi i czterem jego braciom. [130](http://agadd2.home.net.pl/metrykalia/MK/0091/PL_1_4_1-091_0026.html)
+
 **ok. 1569** — Dziedzic Łoży świadkuje przy powołaniu pastora w Człuchowie. [4](https://dlibra.bibliotekaelblaska.pl/Content/49813/PDF/Heft48.pdf#page=78)
 
 **1570** — Rejestr poborowy: kościół, folwark Macieja a Walde i dwanaście osiadłych łanów. [110](https://jbc.bj.uj.edu.pl/Content/798568/NDIGDRUK048573.pdf#page=258)
@@ -809,6 +827,7 @@ Wybierz datę, żeby przejść do odpowiedniego miejsca w kronice.
 | 1360 | Bircholcze, w nagłówku odpisu także Lozen [1](https://kpbc.umk.pl/dlibra/publication/4307/edition/10318) [2](https://rcin.org.pl/ijp/dlibra/publication/15432/edition/2844) |
 | 1437 i 1453 | Losin, von Losen [2](https://rcin.org.pl/ijp/dlibra/publication/15432/edition/2844) |
 | 1511–1512 | Loszan [2](https://rcin.org.pl/ijp/dlibra/publication/15432/edition/2844) |
+| 1526 i 1557 | Losen i Lossen [129](http://agadd2.home.net.pl/metrykalia/MK/0040/PL_1_4_1-040_0104.html) [130](http://agadd2.home.net.pl/metrykalia/MK/0091/PL_1_4_1-091_0026.html) |
 | 1570 | Loiisen w rejestrze poborowym i w herbarzu [110](https://jbc.bj.uj.edu.pl/Content/798568/NDIGDRUK048573.pdf#page=258) [5](https://bc.radom.pl/Content/44457/53-2764.pdf#page=137) |
 | 1648 i 1682 | Łoza [2](https://rcin.org.pl/ijp/dlibra/publication/15432/edition/2844) |
 | XVIII–XX w. | Loosen, najpierw pod Conitz, później Kreis Schlochau [10](https://archive.org/details/10000859bsb/page/n272/mode/1up) [14](https://upload.wikimedia.org/wikipedia/commons/f/f8/Topographisch-statistisches_Handbuch_f%C3%BCr_den_Regierungsbezirk_Marienwerder._Nach_amtlichen_Quellen_im_Auftrage_der_K%C3%B6niglichen_Regierung_%28IA_bub_gb_cQMrAQAAMAAJ%29.pdf#page=222) [33](https://www.wbc.poznan.pl/dlibra/publication/edition/126785) |
@@ -1431,6 +1450,18 @@ Daty publikacji odróżniamy od dat opisanych wydarzeń. Przy jednostkach oznacz
 
 128. [Dziennik Urzędowy WRN w Koszalinie, nr 10 z 15 IX 1972 r.](https://archive.org/details/jbc.bj.uj.edu.pl.0011_NDIGCZAS038527_106118426/page/n5/mode/1up) · PL  
    Poz. 57, wykaz dróg lokalnych i zakładowych według stanu z 31 XII 1971 r. Drogi lokalne powiatu człuchowskiego, s. 6–7. — Odczyt ze skanu · XII 2026
+
+129. [Metryka Koronna, księga MK 40, s. 95–97](http://agadd2.home.net.pl/metrykalia/MK/0040/PL_1_4_1-040_0104.html) · PL  
+   Archiwum Główne Akt Dawnych w Warszawie. Przywilej Zygmunta Starego dla Henninga de Wolde, Gdańsk, 21 czerwca 1526 r. Tekst łaciński. Streszczenie: „Matricularum Regni Poloniae summaria”, cz. 4, poz. 14634. — Odczyt ze skanu · XII 2026
+
+130. [Metryka Koronna, księga MK 91, k. 20–21v](http://agadd2.home.net.pl/metrykalia/MK/0091/PL_1_4_1-091_0026.html) · PL  
+   Archiwum Główne Akt Dawnych w Warszawie. Zygmunt August potwierdza przywilej braciom a Walde, Wilno, 31 października 1557 r. (data za streszczeniem). Tekst łaciński. Drukowane streszczenie, „Matricularum Regni Poloniae summaria”, cz. 5, poz. 8126, datuje starszy przywilej na 1506 rok. W księdze stoi 1526. — Odczyt ze skanu · XII 2026
+
+131. [Metryka Koronna, księga MK 105, k. 293](http://agadd2.home.net.pl/metrykalia/MK/0105/PL_1_4_1-105_0584.html) · PL  
+   Archiwum Główne Akt Dawnych w Warszawie. Roczna pensja dla Emigiusa a Walden, posła księcia pomorskiego, Lublin, 24 lipca 1569 r. Tekst łaciński. — Odczyt ze skanu · XII 2026
+
+132. [Ernst Bahr, Die Verwaltungsgebiete Königlich-Preußens, s. 101](https://archive.org/details/dlibra.bibliotekaelblaska.pl.Heft74.25892327/page/n100/mode/1up) · DE  
+   „Zeitschrift des Westpreußischen Geschichtsvereins”, z. 74, 1938. Loosen wśród wsi szlacheckich w rejestrze podatkowym z 1682 roku. Samego rejestru nie oglądaliśmy. — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
