@@ -83,7 +83,7 @@ Herbarz tylko wymienia nazwy. Więcej mówi rejestr poboru, czyli podatku, z 15
 
 W słupskim wykazie ordynacji Łoża dwukrotnie występuje razem z Krzemieniewem. 13 lutego 1586 roku do służby w obu kościołach ordynowano Jakoba Tulichiusa z Koszalina, a 3 kwietnia 1589 roku Johanna Bornego. Daty pozwalają odtworzyć obsadę duszpasterską. Nie wiemy, gdzie mieszkali ani jak często pokonywali drogę między wsiami. [4](https://dlibra.bibliotekaelblaska.pl/Content/49813/PDF/Heft48.pdf#page=78)
 
-Pełny tekst tego wykazu Freytag ogłosił kilka lat później. Tulichius został ordynowany „ad Eccles. Crummenseh et Lesen in vicina Prussia”, czyli dla kościołów w Krummensee i Lesen w sąsiednich Prusach. Przy Bornem zapisano „Crummenseh et Losen” oraz pochodzenie, „Baltensis”. Tego określenia nie umiemy pewnie odczytać. Lesen to według Freytaga „zapewne” Loosen, czyli Łoża. Dodał, że innych wiadomości o najdawniejszych ewangelickich czasach nie ma. [111](https://archive.org/details/archiv-fur-reformationsgeschichte-10/page/n382/mode/1up)
+Pełny tekst tego wykazu Freytag ogłosił kilka lat później. Przy Tulichiusie zapisano „ad Eccles. Crummenseh et Lesen in vicina Prussia”, czyli dla kościołów w Krummensee i Lesen w sąsiednich Prusach. Przy Bornem jest „Crummenseh et Losen” oraz pochodzenie, „Baltensis”. Tego określenia nie umiemy pewnie odczytać. Lesen to według Freytaga „zapewne” Loosen, czyli Łoża. Dodał, że innych wiadomości o najdawniejszych ewangelickich czasach nie ma. [111](https://archive.org/details/archiv-fur-reformationsgeschichte-10/page/n382/mode/1up)
 
 ![Tulichius i Borne w słupskim spisie ordynacji](assets/ordynacje86.webp)
 
@@ -359,13 +359,13 @@ W spisach majątków giną z oczu ludzie, którzy zarabiali na życie pracą naj
 
 Pozycja 4414 z 8 października 1892 roku. Kilka wierszy wystarcza do ustalenia imienia, nazwiska, zawodu i związku z miejscowością. [23](https://pbc.gda.pl/Content/73369/Nr_041.pdf#page=1)
 
+Pod koniec października 1897 roku na drodze z Gockowa do Łoży zginął Friedrich Michalke, robotnik z Gockowa. Przewoził młockarnię i dostał się pod jej koła. Zmarł na miejscu. Gazeta nie podała dokładnego dnia ani tego, dokąd wieziono maszynę. [123](https://archive.org/details/kpbc.umk.pl.KM_02475_1897_256_264783/page/n1/mode/1up)
+
 Jesienią 1899 roku nastąpiła kolejna zmiana w urzędzie stanu cywilnego. Dotychczasowy zastępca Grunewald wyprowadził się. Na jego miejsce powołano Schrödera z Łoży, zastępcę przełożonego obszaru dworskiego. Także tym razem praca dla majątku łączyła się z obowiązkami wobec rodzin w całej okolicy. [24](https://pbc.gda.pl/Content/74004/Nr_044.pdf#page=1)
 
 ![Schröder zastępuje Grunewalda](assets/zastepca.webp)
 
 Obwieszczenie z 18 października 1899 roku. Zestawienie fragmentów dwóch kolumn urzędowego druku. [24](https://pbc.gda.pl/Content/74004/Nr_044.pdf#page=1)
-
-Pod koniec października 1897 roku na drodze z Gockowa do Łoży zginął Friedrich Michalke, robotnik z Gockowa. Przewoził młockarnię i dostał się pod jej koła. Zmarł na miejscu. Gazeta nie podała dokładnego dnia ani tego, dokąd wieziono maszynę. [123](https://archive.org/details/kpbc.umk.pl.KM_02475_1897_256_264783/page/n1/mode/1up)
 
 ### Agencja pocztowa i telegraf
 
