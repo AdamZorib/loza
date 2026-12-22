@@ -721,7 +721,7 @@ Wybierz datę, żeby przejść do odpowiedniego miejsca w kronice.
 
 **1830–1837** — Około 1830 roku ustają regularne nabożeństwa. Około 1837 roku wali się ściana kościoła. Daty nie są pewne. [7](https://dir.icm.edu.pl/pl/Slownik_geograficzny/Tom_V/762)
 
-**12 VI 1833** — Termin licytacji sąsiednich dóbr Hammerstein po landracie Gerdesie. [143](https://www.digitale-sammlungen.de/de/view/bsb10001681?page=184)
+**12 VI 1833** — Termin licytacji sąsiednich dóbr Hammerstein z masy landrata Gerdesa. [143](https://www.digitale-sammlungen.de/de/view/bsb10001681?page=184)
 
 **12 V 1837** — We dworze sprzedają rzeczy po Ludwigu Schwarzu, byłym właścicielu majątku. [113](https://archive.org/details/bub_gb_X68DAAAAcAAJ/page/n370/mode/1up)
 
