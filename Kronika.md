@@ -305,6 +305,8 @@ Jesienią 1899 roku nastąpiła kolejna zmiana w urzędzie stanu cywilnego. Doty
 
 Obwieszczenie z 18 października 1899 roku. Zestawienie fragmentów dwóch kolumn urzędowego druku. [24](https://pbc.gda.pl/Content/74004/Nr_044.pdf#page=1)
 
+Pod koniec października 1897 roku na drodze z Gockowa do Łoży zginął Friedrich Michalke, robotnik z Gockowa. Przewoził młockarnię i dostał się pod jej koła. Zmarł na miejscu. Gazeta nie podała dokładnego dnia ani tego, dokąd wieziono maszynę. [123](https://archive.org/details/kpbc.umk.pl.KM_02475_1897_256_264783/page/n1/mode/1up)
+
 ### Agencja pocztowa i telegraf
 
 W kwietniu 1897 roku grudziądzka gazeta podała, że w Loosen, dotąd obsługiwanym z Czarnego, zaczęła działać agencja pocztowa. Dwa lata później, 10 czerwca 1899 roku, uruchomiono przy niej telegraf z publiczną rozmównicą telefoniczną. Wypadki można było zgłaszać telegraficznie także nocą. [58](https://archive.org/details/kpbc.umk.pl.KM_02475_1897_083_264444/page/n4/mode/1up) [59](https://archive.org/details/pbc.gda.pl.Nr_024_72988)
@@ -684,6 +686,8 @@ Wybierz datę, żeby przejść do odpowiedniego miejsca w kronice.
 **IV 1897** — W Łoży zaczyna działać agencja pocztowa. [58](https://archive.org/details/kpbc.umk.pl.KM_02475_1897_083_264444/page/n4/mode/1up)
 
 **19 VII 1897** — Zapowiedziane ostre strzelanie artylerii w pobliżu wsi. [102](https://archive.org/details/pbc.gda.pl.X_533_2_1897_nr161/page/n8/mode/1up)
+
+**X 1897** — Na drodze z Gockowa do Łoży ginie robotnik Friedrich Michalke. [123](https://archive.org/details/kpbc.umk.pl.KM_02475_1897_256_264783/page/n1/mode/1up)
 
 **10 VI 1899** — Telegraf i publiczny telefon przy agencji pocztowej. [59](https://archive.org/details/pbc.gda.pl.Nr_024_72988)
 
@@ -1399,6 +1403,9 @@ Daty publikacji odróżniamy od dat opisanych wydarzeń. Przy jednostkach oznacz
 
 122. [Szczeciński Dziennik Wojewódzki, nr 6 z 29 III 1947 r.](https://archive.org/details/jbc.bj.uj.edu.pl.0006_NDIGCZAS038538_106406086/page/n50/mode/1up) · PL  
    Poz. 35, wykaz przedsiębiorstw przechodzących na własność państwa, nr 5872: „Brauerei, Richenwalde, gem. Lossen. Gorzelnia, Zalesie, gm. Łoza”. — Odczyt ze skanu · XII 2026
+
+123. [Der Gesellige, nr 256 z 1897 r.](https://archive.org/details/kpbc.umk.pl.KM_02475_1897_256_264783/page/n1/mode/1up) · DE  
+   Wiadomość z Człuchowa z 29 października: „Auf dem Wege von Gotzkau nach Loosen verunglückte vor einigen Tagen der Arbeiter Friedrich Michalke aus Gotzkau”. — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
