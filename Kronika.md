@@ -166,6 +166,8 @@ Obławą w powiecie kierował Gerdes, właściciel dóbr i poborca podatków z
 
 Jest nowy ślad. W lutym 1833 roku sąd w Kwidzynie wystawił na sprzedaż sąsiednie dobra Hammerstein, należące do masy likwidacyjnej landrata Gerdesa. Człowiek o tym nazwisku i z tym urzędem miał więc majątek tuż obok Łoży. Landrat Gerdes mieszkał w 1822 roku w powiecie świeckim, w miejscowości Niewiesczyn. To wzmacnia przypuszczenie, że chodzi wciąż o jedną osobę. Ogłoszenie Łoży jednak nie wymienia, więc dowodu nadal nie ma. [143](https://www.digitale-sammlungen.de/de/view/bsb10001681?page=184)
 
+Potwierdza to ogłoszenie z kwietnia 1825 roku. Łoża i Wyczechy należały do spadku po „zmarłym landracie Gerdesie” i były pod zarządem przymusowym. Kurator Konietzka szukał dzierżawcy na trzy lata, od świętego Jana. Licytację wyznaczono na 16 maja we dworze w Hammersteinie. Pola miały być obsiane, a do majątku należały żywy i martwy inwentarz oraz pokaźna owczarnia. Sam inwentarz, bez owiec, wyceniono na 1119 talarów. Dzierżawca musiał dać 1800 talarów kaucji. Rok wcześniej dobra też wydzierżawiano. To Gerdes stracił więc Łożę, a po jego śmierci przejęło ją towarzystwo kredytowe. [146](https://www.digitale-sammlungen.de/de/view/bsb10014899?page=265)
+
 ## 1805–1873 · Co trzecią niedzielę z Czarnego
 
 W wieży wisiał dzwon, w kościele był też mały dzwonek. W ołtarzu stała rzeźbiona postać Ukrzyżowanego. Po bokach znajdowały się obrazy Matki Boskiej Bolesnej i świętego Jana. Tyle szczegółów dawnego wnętrza można odtworzyć z opisu przywołanego przez Łukasza Sikorrę. [6](https://poewangelicku.pl/przewodnik/dziedzictwo/de/loza-cmentarz.html)
@@ -722,6 +724,8 @@ Wybierz datę, żeby przejść do odpowiedniego miejsca w kronice.
 **24 V 1813** — W Hammersteinie zbiera się pięć kompanii Landwehry powiatu chojnickiego. [134](https://archive.org/details/kpbc.umk.pl.Gromadzenie_POPC_031_21_252542/page/n155/mode/1up)
 
 **1822** — Słownik Mützella i Kruga: wieś szlachecka, filia Czarnego, 46 osób. [101](https://archive.org/details/10000947bsb/page/n133/mode/1up)
+
+**16 V 1825** — Licytacja dzierżawy Łoży i Wyczech ze spadku po landracie Gerdesie. [146](https://www.digitale-sammlungen.de/de/view/bsb10014899?page=265)
 
 **5 IV 1827** — Termin sprzedaży Łoży i Wyczech przez towarzystwo kredytowe. [142](https://www.digitale-sammlungen.de/de/view/bsb10795738?page=62)
 
@@ -1561,6 +1565,9 @@ Daty publikacji odróżniamy od dat opisanych wydarzeń. Przy jednostkach oznacz
 
 145. [Metryka Koronna, Sigillata 19, lata 1716–1720](http://agadd.home.net.pl/metrykalia/4/3/sygn.%2019/pages/PL_1_4_3-19_0297.htm) · PL  
    Archiwum Główne Akt Dawnych w Warszawie. S. 297–298, 5 VII 1720, komisja w sprawie granicy między królewskim gruntem młyna Frankenmil a Łożą, wpis powtórzony dwa razy. — Odczyt ze skanu · XII 2026
+
+146. [Amts-Blatt der Königlichen Regierung zu Marienwerder, 1825, dodatek z ogłoszeniami](https://www.digitale-sammlungen.de/de/view/bsb10014899?page=265) · DE  
+   S. 115–116 (obrazy 265–266). Ogłoszenie z 1 kwietnia 1825 r., podpisał Konietzka, kurator dóbr Loosen i Geglenfelde. — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
