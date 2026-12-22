@@ -8,7 +8,7 @@ Pierwszy kłopot z odnalezieniem Łoży pojawia się już w pierwszym dokumencie
 
 ### Kurhany na wschód od Czarnego
 
-Ludzie bywali tu na długo przed przywilejem. Major Kasiski badał w XIX wieku stare groby wokół Szczecinka i w powiecie człuchowskim. Napisał, że w tym powiecie kurhany pojawiają się pasami. Zaczynają się milę na wschód od Hammersteinu, dzisiejszego Czarnego, „bei Losen und bei Gotzkau”. Losen to najpewniej Łoża, a Gotzkau to Gockowo. Ile grobów tu widział i gdzie dokładnie leżały, w tym miejscu nie podał. [108](https://archive.org/details/schriftendernatu312natu/page/n385/mode/1up)
+Ludzie bywali tu na długo przed przywilejem. Major Kasiski badał w XIX wieku stare groby wokół Szczecinka i w powiecie człuchowskim. Napisał, że w tym powiecie kurhany pojawiają się pasami. Zaczynają się milę na wschód od Hammersteinu, dzisiejszego Czarnego, „bei Losen und bei Gotzkau”. Losen to najpewniej Łoża, a Gotzkau to Gockowo. Liczby grobów pod Łożą jednak nie podał. W jego spisie z powiatu człuchowskiego jest jedenaście grup, a żadnej nie opisano przy Łoży. [108](https://archive.org/details/schriftendernatu312natu/page/n385/mode/1up)
 
 Gminny wykaz stanowisk archeologicznych z 2015 roku nie wymienia w Łoży żadnego kurhanu. Jest w nim pięć osad z wczesnego średniowiecza. Jedna z nich trwała także później. Nie wiemy, czy kurhany rozorano, czy leżały poza granicami dzisiejszej wsi. [70](https://bip.czarne.pl/dokumenty/2671)
 
@@ -59,13 +59,13 @@ Dwa wpisy z końca XVI wieku w omówieniu słupskich ordynacji. Krzemieniewo wys
 
 Zaledwie pokolenie później ślad miejscowej świątyni prowadzi do źródeł katolickich. W 1617 roku arcybiskup Gembicki uwzględnił ją wśród dziewiętnastu kościołów nowego dekanatu w Czarnem. Nie zachowała się w tych wzmiankach odpowiedź na pytanie, czy obie wspólnoty korzystały kolejno z tego samego budynku. [6](https://poewangelicku.pl/przewodnik/dziedzictwo/de/loza-cmentarz.html)
 
-## 1700–1804 · Pod czyim dachem mieszkał dziedzic?
-
-Franz von Manteuffel miał dwa majątki, w Łoży i Wyczechach. Kiedy w latach siedemdziesiątych XVIII wieku pruski urzędnik zapisywał, gdzie mieszka siedemdziesięcioletni właściciel, wskazał dom córki w Człuchowie. [9](https://digital.martin-opitz-bibliothek.de/detailseite/id/3321/page/33)
-
 ### Kiedy Łoża miała własną parafię
 
 Ernst Bahr, badacz dawnych granic Prus Królewskich, opisał w 1938 roku podział okolicy na parafie. Według niego i w 1570, i w **1653 roku** do Łoży należały Raciniewo i Wyczechy. W 1570 roku przypisano do niej także Richenwalde. Łoża była więc przez pewien czas ośrodkiem dla sąsiadów, a nie filią cudzego kościoła. Zgadza się to z polskim słownikiem, według którego Raciniewo i Wyczechy świadczyły na tutejszy kościół. [100](https://archive.org/details/dlibra.bibliotekaelblaska.pl.Heft74.25892327/page/n157/mode/1up) [7](https://dir.icm.edu.pl/pl/Slownik_geograficzny/Tom_V/762)
+
+## 1700–1804 · Pod czyim dachem mieszkał dziedzic?
+
+Franz von Manteuffel miał dwa majątki, w Łoży i Wyczechach. Kiedy w latach siedemdziesiątych XVIII wieku pruski urzędnik zapisywał, gdzie mieszka siedemdziesięcioletni właściciel, wskazał dom córki w Człuchowie. [9](https://digital.martin-opitz-bibliothek.de/detailseite/id/3321/page/33)
 
 ### Ślady sprzed rozbioru
 
@@ -104,7 +104,7 @@ W 1789 roku Johann Friedrich Goldbeck poświęcił Łoży jeden zwarty wiersz sw
 
 Punkty orientacyjne to Conitz, czyli Chojnice, oraz Hammerstein, dzisiejsze Czarne. W trzeciej kolumnie liczba palenisk. [10](https://archive.org/details/10000859bsb/page/n272/mode/1up)
 
-Przy informacji o kościele widnieje tu *Elsenau*. Hasło polskiego Słownika geograficznego określa świątynię św. Franciszka jako filię Czarnego. Hasło jest podpisane „Kś. F.” i odsyła do książki o utraconych kościołach diecezji chełmińskiej z 1880 roku. Tę samą książkę ks. Fankidejskiego streszcza Łukasz Sikorra. Mamy więc jeden przekaz, powtórzony w trzech miejscach. Bez księgi wizytacji z tego samego okresu trudno ustalić, czy Goldbeck opisał przejściową zależność, czy też pomylił parafie. [10](https://archive.org/details/10000859bsb/page/n272/mode/1up) [7](https://dir.icm.edu.pl/pl/Slownik_geograficzny/Tom_V/762) [6](https://poewangelicku.pl/przewodnik/dziedzictwo/de/loza-cmentarz.html)
+Kościół w Łoży Goldbeck nazywa katolicką filią *Elsenau*, czyli Olszanowa. Hasło polskiego Słownika geograficznego określa świątynię św. Franciszka jako filię Czarnego. Hasło jest podpisane „Kś. F.” i odsyła do książki o utraconych kościołach diecezji chełmińskiej z 1880 roku. Tę samą książkę ks. Fankidejskiego streszcza Łukasz Sikorra. Mamy więc jeden przekaz, powtórzony w trzech miejscach. Bez księgi wizytacji z tego samego okresu trudno ustalić, czy Goldbeck opisał przejściową zależność, czy też pomylił parafie. [10](https://archive.org/details/10000859bsb/page/n272/mode/1up) [7](https://dir.icm.edu.pl/pl/Slownik_geograficzny/Tom_V/762) [6](https://poewangelicku.pl/przewodnik/dziedzictwo/de/loza-cmentarz.html)
 
 Za Czarnem przemawia jeszcze jeden druk, niezależny od księdza Fankidejskiego. Słownik miejscowości Prus z 1822 roku nazywa Loosen filią Hammersteinu. Powstał, gdy kościół w Łoży jeszcze stał. [101](https://archive.org/details/10000947bsb/page/n133/mode/1up)
 
@@ -146,7 +146,7 @@ Pozycja 2986. W kolumnie zwierzchności Geglenfelde, czyli Wyczechy. Dalej fili
 
 ### Trzysta dwadzieścia osób pod trzydziestoma dachami
 
-Nazwisko Rieck pojawia się w druku dziesięć lat wcześniej. Podręcznik adresowy Prus Zachodnich z 1858 roku podaje dla wsi i dóbr razem 316 mieszkańców i właściciela Riecka. Ewangelików przypisuje do parafii w Raciniewie, katolików i pocztę do Czarnego. Stronę wcześniej stoją Wyczechy ze 161 mieszkańcami. Ich właścicielem jest „Rieck zu Lessen”. To zapewne błąd druku zamiast Loosen. Jedna rodzina miała wtedy oba sąsiednie majątki. [54](https://archive.org/details/WestPrussia-AddressBooks)
+Nazwisko Rieck pojawia się w druku już w 1858 roku. Podręcznik adresowy Prus Zachodnich podaje dla wsi i dóbr razem 316 mieszkańców i właściciela Riecka. Ewangelików przypisuje do parafii w Raciniewie, katolików i pocztę do Czarnego. Stronę wcześniej stoją Wyczechy ze 161 mieszkańcami. Ich właścicielem jest „Rieck zu Lessen”. To zapewne błąd druku zamiast Loosen. Jedna rodzina miała wtedy oba sąsiednie majątki. [54](https://archive.org/details/WestPrussia-AddressBooks)
 
 ![Rieck w Łoży i w Wyczechach, 1858](assets/rieck58.webp)
 
@@ -170,7 +170,7 @@ Na pierwszej karcie księgi zgonów z 1876 roku ktoś starannie wpisał nazwę m
 
 18 czerwca 1874 roku z czterech gmin wiejskich i ośmiu obszarów dworskich utworzono *Amtsbezirk Loosen*. Do okręgu należały między innymi Łoża, Olszanowo, Raciniewo, Wyczechy i dobra Bińcze. Początkowo sprawami okręgu zajmował się naczelnik w Wyczechach. [15](https://www.territorial.de/pommern/schlocha/loosen.htm)
 
-Okręgiem kierowali kolejno ludzie z różnych majątków. W grudniu 1890 roku zastępcą naczelnika został Metzing, prywatny leśniczy z Bińcza. Pół roku później był nim Fink, właściciel dóbr Rittersberg, dzisiejszego Grodziska. W maju 1897 roku ogłoszono Finka naczelnikiem. [104](https://archive.org/details/pbc.gda.pl.Nr_19_76402/page/n7/mode/1up)
+Okręgiem kierowali kolejno ludzie z różnych majątków. W 1874 roku był to Rieck z Wyczech, od października 1887 roku Wilkens z Bińcza. [15](https://www.territorial.de/pommern/schlocha/loosen.htm) W grudniu 1890 roku zastępcą naczelnika został Metzing, prywatny leśniczy z Bińcza. Pół roku później był nim Fink, właściciel dóbr Rittersberg, dzisiejszego Grodziska. W maju 1897 roku ogłoszono Finka naczelnikiem. Wykaz okręgu podaje go jeszcze przy kadencjach od 1903 i 1909 roku. [104](https://archive.org/details/pbc.gda.pl.Nr_19_76402/page/n7/mode/1up) [15](https://www.territorial.de/pommern/schlocha/loosen.htm)
 
 Równolegle w źródłach pojawia się *Standesamt Loosen*. To urząd stanu cywilnego. Pod jego nazwą przechowuje się księgi obejmujące rodziny z kilku miejscowości. Miejsca sporządzenia aktu, zamieszkania zgłaszającego i samego zdarzenia mogą się różnić. Dlatego w odpisie rodzinnym warto zanotować każde z nich. [17](https://westpreussen.de/pages/forschungshilfen/standesamtsregister/quellen.php?ID=354) [16](https://metryki.genealodzy.pl/id5347) [34](https://agoff.de/?p=94682)
 
@@ -325,9 +325,13 @@ U góry powierzchnia, zwierzęta i krochmalnia. U dołu właściciel, poczta, pa
 
 Z dawnego zespołu dworskiego internetowa baza dworów i pałaców opisuje park krajobrazowy i oficynę z końca XIX wieku. Jej elewację wykonano z cegły licowej i ozdobiono ceramiką. Na liście członków niemieckiego towarzystwa dendrologicznego z 1908 roku pojawia się dr Gause z Loosen w Prusach Zachodnich. To ślad zainteresowania drzewami. Nie wystarcza do przypisania mu projektu parku. [11](https://dipp.info.pl/baza-dipp/pomorskie/powiat-czluchowski/gmina-czarne/palac-loza) [29](https://www.zobodat.at/pdf/Mitt-Deutschen-dendrol-Ges_17_0234-0279.pdf#page=20)
 
+### Transformator w Łoży i drugi w Grünhofie
+
+Elektrownia nad Gwdą, należąca do spółdzielni założonej w 1902 roku, pracowała od 1 stycznia 1904 roku. Plan jej linii, opublikowany w 1907 roku, pokazuje przy Łoży transformator o mocy 20 kilowatów. Drugi, piętnastokilowatowy, stał osobno w folwarku Grünhof. W Wyczechach linia się rozgałęziała, ale transformatora tam nie zaznaczono. Do lipca 1906 roku prąd najpewniej więc do Łoży dotarł. Dokładnej daty nie znamy. Z planu nie wynika też, czy zasilał domy, dwór, czy tylko maszyny. [109](https://archive.org/details/elektrotechnische-zeitschrift-28.1907/page/n1054/mode/1up)
+
 ### We wsi ubywało ludzi, w majątku przybywało
 
-1 grudnia 1905 roku na terenie gminy wiejskiej spisano 192 osoby, a w dobrach 148. Spośród mieszkańców pierwszej części 166 było ewangelikami, 19 katolikami, siedmioro wyznawało judaizm. W drugiej zapisano 124 ewangelików i 24 katolików. W obu wierszach figuruje ten sam urząd stanu cywilnego. [28](https://kpbc.umk.pl/dlibra/publication/20642/edition/31688)
+1 grudnia 1905 roku na terenie gminy wiejskiej spisano 192 osoby, a w dobrach 148. Spośród mieszkańców pierwszej części 166 było ewangelikami, 19 katolikami, siedmioro wyznawało judaizm. W drugiej zapisano 124 ewangelików i 24 katolików. Wszyscy ewangelicy mieli język ojczysty niemiecki. Wśród katolików w dobrach dziewięcioro mówiło po polsku. Osiemnastu z 19 katolików we wsi wpisano do rubryki „inny język”, czyli ani niemiecki, ani polski. Jaki to był język, tabela nie podaje. W obu wierszach figuruje ten sam urząd stanu cywilnego. [28](https://kpbc.umk.pl/dlibra/publication/20642/edition/31688)
 
 ![Dwie części spisu z 1905 roku](assets/rok1905.webp)
 
@@ -335,7 +339,7 @@ Zestawienie czterech stron. W obu częściach pierwszy wiersz dotyczy gminy wiej
 
 Pięć lat później wieś miała 147 mieszkańców, a dobra 161. Zmiana w każdej części przebiegała w przeciwnym kierunku. W pierwszej ubyło 45 osób, w drugiej przybyło 13. W sumie na obu terenach mieszkało 308 osób, o 32 mniej niż w 1905 roku. Z samych liczb nie da się ustalić, kto się przeprowadził. [28](https://kpbc.umk.pl/dlibra/publication/20642/edition/31688) [30](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3)
 
-Ten sam spis zmienia obraz parafii. W 1910 roku ewangelików z obu części przypisano do parafii w Raciniewie, a nie w Olszanowie. Katolicy ze wsi należeli do Czarnego, katolicy z dóbr do Nadziejewa, po niemiecku Hansfelde. We wsi wszyscy mieszkańcy byli ewangelikami mówiącymi po niemiecku. W dobrach zapisano 148 ewangelików i 11 katolików niemieckojęzycznych, a dwie osoby poza tą grupą. [30](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3)
+Ten sam spis zmienia obraz parafii. W 1910 roku ewangelików z obu części przypisano do parafii w Raciniewie, a nie w Olszanowie. Katolicy ze wsi należeli do Czarnego, katolicy z dóbr do Nadziejewa, po niemiecku Hansfelde. We wsi wszyscy mieszkańcy byli ewangelikami mówiącymi po niemiecku. W dobrach zapisano 148 ewangelików i 11 katolików niemieckojęzycznych, a także jedną osobę mówiącą po polsku i jedną poza tymi grupami. [30](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3)
 
 ![Dwa wiersze Loosen z grudnia 1910 roku](assets/obie.webp)
 
@@ -383,7 +387,7 @@ Strona 74, czwarty wiersz od dołu. Nr 247, Loosen. W kolumnach 9 i 10 osobno ch
 
 W czasie pierwszej wojny światowej niemieckie władze wojskowe drukowały listy rannych, zaginionych i zabitych. Indeks internetowy przypisuje Łoży 75 wpisów. Dwa odrzuciliśmy, bo w druku jest inna miejscowość, „Lobowen, Posen”. Zostają 73: 47 o rannych, 11 o zaginionych i 15 o zmarłych. To liczba wpisów, a nie ludzi. Różnych nazwisk z imieniem jest około sześćdziesięciu. [107](https://des.genealogy.net/eingabe-verlustlisten/search)
 
-Trzeba je czytać ostrożnie. Miejscowość przy nazwisku to z reguły miejsce urodzenia, a nie zamieszkania. Data na liście to dzień jej wydania, a nie dzień rany czy śmierci. Od grudnia 1916 do końca 1918 roku pomijano oddział. Zdarzają się też błędne nazwy, na przykład „Zossen, Schlochau”. Takie wpisy przypisał Łoży dopiero indeks. [107](https://des.genealogy.net/eingabe-verlustlisten/search)
+Trzeba je czytać ostrożnie. Miejscowość przy nazwisku to z reguły miejsce urodzenia, a nie zamieszkania. Data na liście to dzień jej wydania, a nie dzień rany czy śmierci. Od grudnia 1916 do listopada 1918 roku pomijano oddział. Zdarzają się też błędne nazwy, na przykład „Zossen, Schlochau” albo „Lobsien, Schlochau”. Takie wpisy przypisał Łoży dopiero indeks. Przy Gustavie Patzwaldzie i przy drugim wpisie Wilhelma Knopa zamiast powiatu stoi Marienwerder, najpewniej nazwa rejencji. [107](https://des.genealogy.net/eingabe-verlustlisten/search)
 
 Polegli i zmarli urodzeni w Łoży. W nawiasie data wydania listy: [107](https://des.genealogy.net/eingabe-verlustlisten/search)
 
@@ -617,9 +621,9 @@ Wybierz datę, żeby przejść do odpowiedniego miejsca w kronice.
 
 **1876** — Pierwszy akt w zachowanej księdze zgonów sporządzono w Wyczechach. [16](https://metryki.genealodzy.pl/id5347)
 
-**1886–1887** — Nabór nauczyciela i wykaz szkoły z dwiema klasami. [20](https://pbc.gda.pl/Content/75749/Nr_022.pdf#page=8) [21](https://dlibra.bibliotekaelblaska.pl/Content/10211/PDF/34856_300.pdf#page=133)
-
 **1 XII 1885** — Dwie części Łoży. W 32 budynkach spisano 343 osoby. [19](https://pbc.gda.pl/dlibra/publication/11472/edition/7504)
+
+**1886–1887** — Nabór nauczyciela i wykaz szkoły z dwiema klasami. [20](https://pbc.gda.pl/Content/75749/Nr_022.pdf#page=8) [21](https://dlibra.bibliotekaelblaska.pl/Content/10211/PDF/34856_300.pdf#page=133)
 
 **13 IX 1889** — Termin licytacji dóbr na wniosek spadkobiercy. [56](https://archive.org/details/kpbc.umk.pl.KM_01427_1889_161_154375)
 
@@ -640,6 +644,8 @@ Wybierz datę, żeby przejść do odpowiedniego miejsca w kronice.
 **1903** — Spis majątku wymienia krochmalnię i 557 owiec. [27](https://archive.org/details/WestPrussia-AddressBooks)
 
 **1905–1910** — Liczba mieszkańców wsi i dóbr łącznie spada z 340 do 308. [28](https://kpbc.umk.pl/dlibra/publication/20642/edition/31688) [30](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3)
+
+**ok. 1906** — Plan linii elektrowni nad Gwdą pokazuje transformatory w Łoży i Grünhofie. [109](https://archive.org/details/elektrotechnische-zeitschrift-28.1907/page/n1054/mode/1up)
 
 **20 VIII 1908** — Ogłoszono szlachectwo dr. Maxa Gausego, pana fideikomisu Loosen. [94](https://archive.org/details/archiv-fur-stamm-und-wappenkunde-10-r-11-r/page/n31/mode/1up)
 
@@ -1273,7 +1279,10 @@ Daty publikacji odróżniamy od dat opisanych wydarzeń. Przy jednostkach oznacz
    Indeks i skany: Verein für Computergenealogie (CompGen), licencja CC0, doi 10.5281/zenodo.18330751. Indeks przypisuje Łoży 75 wpisów. Na skanach obejrzeliśmy wszystkie 15 o zmarłych i 11 innych. Dwa wpisy Brunona Schlinkego odrzuciliśmy, bo w druku jest „Lobowen, Posen”. Manfred von Gause: s. 25009 i 26598. Tassilo von Gause: s. 3261. — Zmarli i opisane osoby sprawdzeni na obrazie strony, reszta według indeksu · XII 2026
 
 108. [„Schriften der Naturforschenden Gesellschaft in Danzig”, nowa seria, t. III](https://archive.org/details/schriftendernatu312natu/page/n385/mode/1up) · DE  
-   Artykuł F. W. Kasiskiego, s. 34. Kurhany w powiecie człuchowskim zaczynają się milę na wschód od Hammersteinu, „bei Losen und bei Gotzkau”. — Sprawdzono na obrazie strony · XII 2026
+   Artykuł F. W. Kasiskiego, s. 33–34, spis grup nr 38–48. Kurhany w powiecie człuchowskim zaczynają się milę na wschód od Hammersteinu, „bei Losen und bei Gotzkau”. — Sprawdzono na obrazie strony · XII 2026
+
+109. [Elektrotechnische Zeitschrift, 1907, z. 43 · plan linii elektrowni nad Gwdą](https://archive.org/details/elektrotechnische-zeitschrift-28.1907/page/n1054/mode/1up) · DE  
+   24 X 1907, s. 1028. Transformatory: Loosen 20, Grünhof 15. Ten sam układ stacji pokazuje [A. Ludin, Die Wasserkräfte, t. 1](https://archive.org/details/diewasserkrftei00ludigoog/page/n396/mode/1up), Berlin 1913, s. 364. Na s. 368 stan z 1 VII 1906. Mapy nie zamieszczamy ze względu na prawa autorskie. — Sprawdzono na obrazie strony · XII 2026
 
 ## O opracowaniu
 
