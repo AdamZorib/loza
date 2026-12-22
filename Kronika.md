@@ -49,6 +49,16 @@ Freytag opisuje powołanie duchownego w Człuchowie i wymienia jednego ze świad
 
 W haśle o Luzińskich von Walde warto porównać pisownię Loiisen, Rautenberg i Gilgenfeld z nazwami z późniejszych map. Forma „a Loisen” w następnym zdaniu to przydomek dwóch braci z innej gałęzi rodu. [5](https://bc.radom.pl/Content/44457/53-2764.pdf#page=137)
 
+### Dwanaście łanów w rejestrze poborowym
+
+Herbarz tylko wymienia nazwy. Więcej mówi rejestr poboru, czyli podatku, z 1570 roku. Loiisen to według niego wieś, w której jest kościół. Szlachetny Maciej a Walde ma tu folwark i płaci od dwunastu osiadłych łanów po 20 groszy oraz od trzech zagrodników po 4 grosze. Dwa dalsze łany zasiedlono dopiero w tym samym roku. Suma to 8 florenów i 12 groszy. Rachunek się zgadza, jeśli liczyć floren po 30 groszy. Wynika z niego też, że od dwóch nowych łanów jeszcze nie zapłacono. [110](https://jbc.bj.uj.edu.pl/Content/798568/NDIGDRUK048573.pdf#page=258)
+
+![Wpis Loiisen w rejestrze z 1570 roku](assets/pobor70.webp)
+
+„Villa in qua templum” znaczy: wieś, w której jest kościół. Wydanie z 1911 roku, s. 238. W przypisie wydawca objaśnia nazwę: Loosen, Łoża. [110](https://jbc.bj.uj.edu.pl/Content/798568/NDIGDRUK048573.pdf#page=258)
+
+Łaciński *Matthias a Walde* i świadek *Mathäus de Sylva* to najpewniej ten sam człowiek. *Sylva* po łacinie i *Wald* po niemiecku znaczą las, a oba zapisy dzieli najwyżej kilka lat. Ten sam Maciej płacił także z Wyczech i z części Raciniewa. W 1360 roku Łoża dostała 44 włóki. Ile z nich w 1570 roku należało do folwarku, a ile leżało pustkami, rejestr nie podaje. [110](https://jbc.bj.uj.edu.pl/Content/798568/NDIGDRUK048573.pdf#page=258) [4](https://dlibra.bibliotekaelblaska.pl/Content/49813/PDF/Heft48.pdf#page=78) [1](https://kpbc.umk.pl/dlibra/publication/4307/edition/10318)
+
 ### Dwóch pastorów i dziewiętnaście kościołów
 
 W słupskim wykazie ordynacji Łoża dwukrotnie występuje razem z Krzemieniewem. 13 lutego 1586 roku do służby w obu kościołach ordynowano Jakoba Tulichiusa z Koszalina, a 3 kwietnia 1589 roku Johanna Bornego. Daty pozwalają odtworzyć obsadę duszpasterską. Nie wiemy, gdzie mieszkali ani jak często pokonywali drogę między wsiami. [4](https://dlibra.bibliotekaelblaska.pl/Content/49813/PDF/Heft48.pdf#page=78)
@@ -61,7 +71,7 @@ Zaledwie pokolenie później ślad miejscowej świątyni prowadzi do źródeł k
 
 ### Kiedy Łoża miała własną parafię
 
-Ernst Bahr, badacz dawnych granic Prus Królewskich, opisał w 1938 roku podział okolicy na parafie. Według niego i w 1570, i w **1653 roku** do Łoży należały Raciniewo i Wyczechy. W 1570 roku przypisano do niej także Richenwalde. Łoża była więc przez pewien czas ośrodkiem dla sąsiadów, a nie filią cudzego kościoła. Zgadza się to z polskim słownikiem, według którego Raciniewo i Wyczechy świadczyły na tutejszy kościół. [100](https://archive.org/details/dlibra.bibliotekaelblaska.pl.Heft74.25892327/page/n157/mode/1up) [7](https://dir.icm.edu.pl/pl/Slownik_geograficzny/Tom_V/762)
+Ernst Bahr, badacz dawnych granic Prus Królewskich, opisał w 1938 roku podział okolicy na parafie. Według niego i w 1570, i w **1653 roku** do Łoży należały Raciniewo i Wyczechy. W 1570 roku przypisano do niej także Richenwalde. Sam rejestr z 1570 roku potwierdza to tylko częściowo. Do parafii Loiisen zalicza Raciniewo i Richenwaldt, dzisiejszy Rychwałd. Przy Wyczechach zapisano natomiast własny kościół, a Gockowo przypisano do parafii w Wyczechach. Na czym Bahr oparł inny podział, nie wiemy. [110](https://jbc.bj.uj.edu.pl/Content/798568/NDIGDRUK048573.pdf#page=258) Łoża była w każdym razie przez pewien czas ośrodkiem dla sąsiadów, a nie filią cudzego kościoła. Zgadza się to z polskim słownikiem, według którego Raciniewo i Wyczechy świadczyły na tutejszy kościół. [100](https://archive.org/details/dlibra.bibliotekaelblaska.pl.Heft74.25892327/page/n157/mode/1up) [7](https://dir.icm.edu.pl/pl/Slownik_geograficzny/Tom_V/762)
 
 ## 1700–1804 · Pod czyim dachem mieszkał dziedzic?
 
@@ -71,7 +81,7 @@ Franz von Manteuffel miał dwa majątki, w Łoży i Wyczechach. Kiedy w latach s
 
 W zapisach z 1648 i 1682 roku wieś figuruje jako *Łoza*. Z pierwszych dziesięcioleci XVIII wieku mamy znacznie mniej wiadomości. W regionalnym opisie majątku zachowała się także niedatowana informacja o części wsi należącej do Wojciecha Lipińskiego. Nie znamy stąd granic jego udziału ani pełnej kolejności właścicieli. [2](https://rcin.org.pl/ijp/dlibra/publication/15432/edition/2844) [11](https://dipp.info.pl/baza-dipp/pomorskie/powiat-czluchowski/gmina-czarne/palac-loza)
 
-Dłuższy łańcuch właścicieli podaje maszynopis ewidencji parku z 1979 roku. Według niego do 1648 roku Łoża była połączona z Wyczechami, w drugiej połowie XVI wieku należała do M. Waldego, a w 1700 roku obie wsie miał Joachim Gottfried von Puttkammer. Autor nie wskazał źródeł. W części średniowiecznej myli się: odbiorcę nadania nazywa Tylikanem z Nakła i pisze o prawie rycerskim, gdy dokument mówi o prawie chełmińskim. Traktujemy więc te wiadomości jako tropy do sprawdzenia. [69](https://zabytek.pl/pl/obiekty/park-palacowy-862979) [1](https://kpbc.umk.pl/dlibra/publication/4307/edition/10318)
+Dłuższy łańcuch właścicieli podaje maszynopis ewidencji parku z 1979 roku. Według niego do 1648 roku Łoża była połączona z Wyczechami, w drugiej połowie XVI wieku należała do M. Waldego, a w 1700 roku obie wsie miał Joachim Gottfried von Puttkammer. Autor nie wskazał źródeł. W części średniowiecznej myli się: odbiorcę nadania nazywa Tylikanem z Nakła i pisze o prawie rycerskim, gdy dokument mówi o prawie chełmińskim. Jedną wiadomość da się już sprawdzić: rejestr z 1570 roku wymienia Macieja a Walde jako właściciela w Łoży i w Wyczechach. [110](https://jbc.bj.uj.edu.pl/Content/798568/NDIGDRUK048573.pdf#page=258) Pozostałe traktujemy jako tropy do sprawdzenia. [69](https://zabytek.pl/pl/obiekty/park-palacowy-862979) [1](https://kpbc.umk.pl/dlibra/publication/4307/edition/10318)
 
 O tym, jak mieszkańcy kilku wsi utrzymywali miejscowy kościół, opowiada późniejszy polski słownik. Proboszcz miał w Łoży dwie włóki ziemi. Osobno dwie morgi przeznaczono na samą świątynię. Do świadczeń dokładały się Raciniewo i Wyczechy. Według autora hasła mieszkańcy Wyczech przestali je wnosić, gdy wystawili u siebie zbór. Autor nie podał daty tej zmiany. [7](https://dir.icm.edu.pl/pl/Slownik_geograficzny/Tom_V/762)
 
@@ -153,6 +163,8 @@ Nazwisko Rieck pojawia się w druku już w 1858 roku. Podręcznik adresowy Pru
 Wiersz Loosen z podręcznika adresowego Prus Zachodnich. Trójkąt oznacza parafię ewangelicką, krzyż katolicką. Liczba 316 to mieszkańcy wsi i dóbr razem. [54](https://archive.org/details/WestPrussia-AddressBooks)
 
 W podręczniku statystycznym wydanym w 1868 roku gmina i dobra zajmują jeden wiersz. Z 75 budynków trzydzieści było mieszkalnych. Spośród 320 mieszkańców 317 zapisano jako ewangelików, troje jako katolików. Ewangelicy należeli do parafii w Olszanowie, katolicy do parafii w Czarnem. [14](https://upload.wikimedia.org/wikipedia/commons/f/f8/Topographisch-statistisches_Handbuch_f%C3%BCr_den_Regierungsbezirk_Marienwerder._Nach_amtlichen_Quellen_im_Auftrage_der_K%C3%B6niglichen_Regierung_%28IA_bub_gb_cQMrAQAAMAAJ%29.pdf#page=222)
+
+Osobny wiersz, z numerem 102, ma folwark Grünhof należący do dóbr. Było tam pięć budynków, w tym jeden dom, i sześcioro mieszkańców, sami ewangelicy. Ziemię folwarku policzono razem z dobrami. Czy tych sześć osób mieści się w liczbie 320, książka nie mówi. Pod następnym numerem stoi drugi Grünhof, należący do Raciniewa. [14](https://upload.wikimedia.org/wikipedia/commons/f/f8/Topographisch-statistisches_Handbuch_f%C3%BCr_den_Regierungsbezirk_Marienwerder._Nach_amtlichen_Quellen_im_Auftrage_der_K%C3%B6niglichen_Regierung_%28IA_bub_gb_cQMrAQAAMAAJ%29.pdf#page=222)
 
 ![Wiersz 186 czytany przez dwie strony](assets/podrecznik.webp)
 
@@ -239,7 +251,7 @@ Patronem szkoły był według wykazu właściciel dóbr Rieck z Loosen, a szkoln
 
 ### Kto jeszcze utrzymywał szkołę?
 
-W podręczniku z 1868 roku przy Raciniewie wpisano w rubryce związku szkolnego Loosen. Druga droga prowadzi do Wyczech. W latach 1873–1877 prowadzono sprawę zniesienia świadczeń w naturze, które miejscowi mieli oddawać katolickiej parafii w Czarnem i ewangelickiej szkole w Łoży. Osobne akta komisji z lat 1879–1882 dotyczą obciążeń właścicieli gruntów z Wyczech na rzecz tej szkoły. W inwentarzu w Pile to pozycje 12464 i 12466. [14](https://upload.wikimedia.org/wikipedia/commons/f/f8/Topographisch-statistisches_Handbuch_f%C3%BCr_den_Regierungsbezirk_Marienwerder._Nach_amtlichen_Quellen_im_Auftrage_der_K%C3%B6niglichen_Regierung_%28IA_bub_gb_cQMrAQAAMAAJ%29.pdf#page=222) [78](https://www.szukajwarchiwach.gov.pl/en/seria?_Seria_cur=6&_Seria_delta=100&_Seria_id_serii=486310&_Seria_nameofjsp=jednostki&_Seria_resetCur=false&p_p_id=Seria&p_p_lifecycle=0&p_p_mode=view&p_p_state=normal)
+W podręczniku z 1868 roku przy Raciniewie wpisano w rubryce związku szkolnego Loosen. Tak samo jest przy Wyczechach, Gockowie i obu folwarkach Grünhof. Druga droga prowadzi do Wyczech. W latach 1873–1877 prowadzono sprawę zniesienia świadczeń w naturze, które miejscowi mieli oddawać katolickiej parafii w Czarnem i ewangelickiej szkole w Łoży. Osobne akta komisji z lat 1879–1882 dotyczą obciążeń właścicieli gruntów z Wyczech na rzecz tej szkoły. W inwentarzu w Pile to pozycje 12464 i 12466. [14](https://upload.wikimedia.org/wikipedia/commons/f/f8/Topographisch-statistisches_Handbuch_f%C3%BCr_den_Regierungsbezirk_Marienwerder._Nach_amtlichen_Quellen_im_Auftrage_der_K%C3%B6niglichen_Regierung_%28IA_bub_gb_cQMrAQAAMAAJ%29.pdf#page=222) [78](https://www.szukajwarchiwach.gov.pl/en/seria?_Seria_cur=6&_Seria_delta=100&_Seria_id_serii=486310&_Seria_nameofjsp=jednostki&_Seria_resetCur=false&p_p_id=Seria&p_p_lifecycle=0&p_p_mode=view&p_p_state=normal)
 
 Jesienią 1904 roku prasa informowała już o nadzorze nad nową szkołą w Raciniewie, a w styczniu następnego roku o poszukiwaniu tam nauczyciela. W 1911 roku P. Gehrke nadal umieszczał Łożę wśród szkół z dwoma nauczycielami. W statystyce na 1 maja 1927 roku policzono w Łoży 18 chłopców i 39 dziewcząt. Różnica między 182 uczniami w 1887 roku a 57 po czterdziestu latach dotyczy całej szkoły. Ile dzieci pochodziło z samej Łoży, wciąż nie wiadomo. [21](https://dlibra.bibliotekaelblaska.pl/Content/10211/PDF/34856_300.pdf#page=133) [79](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77539808/page/n1/mode/1up) [80](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77549500/page/n2/mode/1up) [81](https://pbc.gda.pl/Content/79781/Od_17240_8_1911.pdf#page=89) [82](https://archive.org/details/dlibra.bibliotekaelblaska.pl.KD.2791.2_300.1137143112)
 
@@ -593,6 +605,8 @@ Wybierz datę, żeby przejść do odpowiedniego miejsca w kronice.
 
 **ok. 1569** — Dziedzic Łoży świadkuje przy powołaniu pastora w Człuchowie. [4](https://dlibra.bibliotekaelblaska.pl/Content/49813/PDF/Heft48.pdf#page=78)
 
+**1570** — Rejestr poborowy: kościół, folwark Macieja a Walde i dwanaście osiadłych łanów. [110](https://jbc.bj.uj.edu.pl/Content/798568/NDIGDRUK048573.pdf#page=258)
+
 **1570** — Raciniewo i Wyczechy w parafii Łoża, tak samo w 1653 roku. [100](https://archive.org/details/dlibra.bibliotekaelblaska.pl.Heft74.25892327/page/n157/mode/1up)
 
 **1586 i 1589** — Ordynacje duchownych dla Łoży i Krzemieniewa. [4](https://dlibra.bibliotekaelblaska.pl/Content/49813/PDF/Heft48.pdf#page=78)
@@ -738,7 +752,7 @@ Wybierz datę, żeby przejść do odpowiedniego miejsca w kronice.
 | 1360 | Bircholcze, w nagłówku odpisu także Lozen [1](https://kpbc.umk.pl/dlibra/publication/4307/edition/10318) [2](https://rcin.org.pl/ijp/dlibra/publication/15432/edition/2844) |
 | 1437 i 1453 | Losin, von Losen [2](https://rcin.org.pl/ijp/dlibra/publication/15432/edition/2844) |
 | 1511–1512 | Loszan [2](https://rcin.org.pl/ijp/dlibra/publication/15432/edition/2844) |
-| 1570 | Loisen w zapisie herbarza [5](https://bc.radom.pl/Content/44457/53-2764.pdf#page=137) |
+| 1570 | Loiisen w rejestrze poborowym i w herbarzu [110](https://jbc.bj.uj.edu.pl/Content/798568/NDIGDRUK048573.pdf#page=258) [5](https://bc.radom.pl/Content/44457/53-2764.pdf#page=137) |
 | 1648 i 1682 | Łoza [2](https://rcin.org.pl/ijp/dlibra/publication/15432/edition/2844) |
 | XVIII–XX w. | Loosen, najpierw pod Conitz, później Kreis Schlochau [10](https://archive.org/details/10000859bsb/page/n272/mode/1up) [14](https://upload.wikimedia.org/wikipedia/commons/f/f8/Topographisch-statistisches_Handbuch_f%C3%BCr_den_Regierungsbezirk_Marienwerder._Nach_amtlichen_Quellen_im_Auftrage_der_K%C3%B6niglichen_Regierung_%28IA_bub_gb_cQMrAQAAMAAJ%29.pdf#page=222) [33](https://www.wbc.poznan.pl/dlibra/publication/edition/126785) |
 | 1879 i 1884 | Łoża i Łoza w polskich opracowaniach [2](https://rcin.org.pl/ijp/dlibra/publication/15432/edition/2844) [7](https://dir.icm.edu.pl/pl/Slownik_geograficzny/Tom_V/762) |
@@ -760,6 +774,8 @@ Wybierz datę, żeby przejść do odpowiedniego miejsca w kronice.
 **Borne, Johann** — Ordynowany dla dwóch kościołów w 1589 roku.
 
 **de Sylva, Mathäus** — Dziedzic Loosen, znany też jako vom Walde.
+
+**Walde, Maciej a** — Właściciel folwarku w 1570 roku, najpewniej ta sama osoba co de Sylva.
 
 **Dieckmann** — Pastor z Olszanowa, inspektor szkolny.
 
@@ -945,6 +961,8 @@ Na południowy wschód od domów widać napis przy strzelnicy. Na szerszym wycin
 
 Łoża, früher Loosen im Kreis Schlochau, gehört heute zur Gemeinde Czarne in der polnischen Woiwodschaft Pommern. In der am 22. April 1360 in Schlochau ausgestellten Handfeste heißt der Ort Bircholcze. Die Überschrift der Abschrift im Handfestenbuch der Komturei, das nicht vor 1397 geschrieben wurde, überliefert auch die Form Lozen. Tylike von Anclam und seine Erben erhielten 44 Hufen zu kulmischem Recht. [1](https://kpbc.umk.pl/dlibra/publication/4307/edition/10318) [2](https://rcin.org.pl/ijp/dlibra/publication/15432/edition/2844) [3](https://dlibra.bibliotekaelblaska.pl/Content/49831/PDF/Heft66.pdf#page=56)
 
+Im Steuerregister von 1570 heißt das Dorf Loiisen. Es hatte eine Kirche. Matthias a Walde besaß hier ein Vorwerk und zahlte für zwölf besetzte Hufen und drei Gärtner 8 Gulden und 12 Groschen. [110](https://jbc.bj.uj.edu.pl/Content/798568/NDIGDRUK048573.pdf#page=258)
+
 Im Vasallenverzeichnis von 1774–1776 ist Franz von Manteuffel als Besitzer von Loosen und Geglenfelde verzeichnet. Der Siebzigjährige wohnte bei seiner Tochter in Schlochau. Goldbeck zählte 1789 in Loosen neunzehn Feuerstellen. [9](https://digital.martin-opitz-bibliothek.de/detailseite/id/3321/page/33) [10](https://archive.org/details/10000859bsb/page/n272/mode/1up)
 
 Bis 1830 kam der katholische Pfarrer aus Hammerstein gewöhnlich jeden dritten Sonntag zum Gottesdienst. 1837 stürzte eine Wand der Kirche ein. Für die evangelische Schule sind 1887 zwei Klassen und 182 Kinder verzeichnet. Neben dem Hauptlehrer Wilhelm Kramm war eine zweite Stelle vorgesehen. Sie war damals unbesetzt. [7](https://dir.icm.edu.pl/pl/Slownik_geograficzny/Tom_V/762) [21](https://dlibra.bibliotekaelblaska.pl/Content/10211/PDF/34856_300.pdf#page=133)
@@ -1001,7 +1019,7 @@ Daty publikacji odróżniamy od dat opisanych wydarzeń. Przy jednostkach oznacz
    55/907/0/2.2.2.5/9024–9026. Kościół w Loosen. Naprawy w latach 1821–1839, rachunki z lat 1846–1848 i dzierżawa gruntów parafialnych w latach 1869–1882. — Opis archiwalny, bez skanów · XII 2026
 
 14. [Jacobson, Topographisch-statistisches Handbuch für den Regierungsbezirk Marienwerder](https://upload.wikimedia.org/wikipedia/commons/f/f8/Topographisch-statistisches_Handbuch_f%C3%BCr_den_Regierungsbezirk_Marienwerder._Nach_amtlichen_Quellen_im_Auftrage_der_K%C3%B6niglichen_Regierung_%28IA_bub_gb_cQMrAQAAMAAJ%29.pdf#page=222) · DE  
-   Gdańsk 1868, powiat Schlochau, s. 138–139, nr 186, Łoża. Por. s. 142–143, nr 272, [Ruthenberg](https://upload.wikimedia.org/wikipedia/commons/f/f8/Topographisch-statistisches_Handbuch_f%C3%BCr_den_Regierungsbezirk_Marienwerder._Nach_amtlichen_Quellen_im_Auftrage_der_K%C3%B6niglichen_Regierung_%28IA_bub_gb_cQMrAQAAMAAJ%29.pdf#page=228), rubryka związku szkolnego. — Sprawdzono na obrazie strony · XII 2026
+   Gdańsk 1868, powiat Schlochau, s. 138–139, nr 186, Łoża. Folwarki Grünhof: s. 132–133, nr 102 i 103. Rubryka związku szkolnego także przy nr 89 (Wyczechy, s. 130–131), 95 (Gockowo, s. 132–133) i 272 ([Raciniewo](https://upload.wikimedia.org/wikipedia/commons/f/f8/Topographisch-statistisches_Handbuch_f%C3%BCr_den_Regierungsbezirk_Marienwerder._Nach_amtlichen_Quellen_im_Auftrage_der_K%C3%B6niglichen_Regierung_%28IA_bub_gb_cQMrAQAAMAAJ%29.pdf#page=228), s. 142–143). — Sprawdzono na obrazie strony · XII 2026
 
 15. [Rolf Jehke, Amtsbezirk Loosen](https://www.territorial.de/pommern/schlocha/loosen.htm) · DE  
    Territoriale Veränderungen in Deutschland. Wykaz gmin, obszarów dworskich i naczelników z lat 1874–1945. W przypisach powierzchnie gruntów. — Sprawdzono ze źródłem · XII 2026
@@ -1287,6 +1305,9 @@ Daty publikacji odróżniamy od dat opisanych wydarzeń. Przy jednostkach oznacz
 
 109. [Elektrotechnische Zeitschrift, 1907, z. 43 · plan linii elektrowni nad Gwdą](https://archive.org/details/elektrotechnische-zeitschrift-28.1907/page/n1054/mode/1up) · DE  
    24 X 1907, s. 1028. Transformatory: Loosen 20, Grünhof 15. Ten sam układ stacji pokazuje [A. Ludin, Die Wasserkräfte, t. 1](https://archive.org/details/diewasserkrftei00ludigoog/page/n396/mode/1up), Berlin 1913, s. 364. Na s. 368 stan z 1 VII 1906. Mapy nie zamieszczamy ze względu na prawa autorskie. — Sprawdzono na obrazie strony · XII 2026
+
+110. [Ignacy T. Baranowski (wyd.), Prusy Królewskie, cz. I](https://jbc.bj.uj.edu.pl/Content/798568/NDIGDRUK048573.pdf#page=258) · PL  
+   Źródła Dziejowe, t. XXIII, Warszawa 1911, s. 238, wpis Loiisen w rejestrze poborowym z 1570 r., z przypisem wydawcy „Loosen, Łoża”. Raciniewo i Rychwałd w parafii Loiisen: s. 239. Wyczechy (Geilenfelda) i Gockowo: s. 233–234. Tekst łaciński. Jagiellońska Biblioteka Cyfrowa. — Sprawdzono na obrazie strony · XII 2026
 
 ## O opracowaniu
 
