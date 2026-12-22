@@ -222,6 +222,8 @@ Dwór miał też własny sąd. W 1845 roku sędzią był Knoch, radca z Czarne
 
 Trzy lata później ten sam sąd obejmował już dwa majątki. Jesienią 1848 roku zapisano go jako sąd patrymonialny Łoży i Wyczech z siedzibą w Czarnem. Wpłacił 20 talarów w imieniu nieletniej Caroline Prodöhl, gdy zbierano dobrowolne wpłaty na potrzeby państwa. Wspólny sąd sugeruje, że oba majątki miały wtedy jednego właściciela. Nazwiska wykaz nie podaje. [135](https://archive.org/details/bub_gb_i8sDAAAAcAAJ/page/n917/mode/1up)
 
+Podczas rewolucji 1848 roku właściciel dóbr Rieck podpisał odezwę z powiatu człuchowskiego. Sygnatariusze żądali, żeby nowe prawo wyborcze powstało na wspólnych obradach króla i sejmu. Miejscowości przy nazwisku nie ma, ale najpewniej był to Rieck z Łoży. [168](https://www.digitale-sammlungen.de/de/view/bsb10505447?page=17)
+
 W październiku 1852 roku Rieck, właściciel dóbr rycerskich w Łoży, był na liście trzydziestu wyborców, którzy mieli wybrać posła do Pierwszej Izby, wyższej izby pruskiego parlamentu. O miejscu na liście decydowały podatki. Rieck płacił rocznie 129 talarów i 14 srebrnych groszy podatku gruntowego oraz 60 talarów dochodowego. To najstarsza znana nam drukowana wiadomość z epoki o Rieckach w Łoży. Czy to ten sam człowiek, którego „Kś. F.” obwinił o los kościoła, nie wiemy. [148](https://www.digitale-sammlungen.de/de/view/bsb10014924?page=327) [7](https://dir.icm.edu.pl/pl/Slownik_geograficzny/Tom_V/762)
 
 Od 1 stycznia 1857 roku dwór w Łoży miał własnego oskarżyciela policyjnego. Został nim Rieck. Wcześniej tę funkcję pełnił tu Heller z Czarnego. [149](https://www.digitale-sammlungen.de/de/view/bsb10014929?page=24) Latem tego roku dziennik urzędowy znów nazwał Riecka z Łoży właścicielem dóbr rycerskich i oskarżycielem policyjnym w tutejszym okręgu dworskim. Zastępcą wyznaczono mu Hellera, burmistrza Czarnego. [116](https://archive.org/details/bub_gb_UTgEAAAAcAAJ/page/n275/mode/1up)
@@ -1692,6 +1694,9 @@ Daty publikacji odróżniamy od dat opisanych wydarzeń. Przy jednostkach oznacz
 
 167. [Berliner Börsen-Courier, lipiec 1895](https://www.digitale-sammlungen.de/de/view/bsb11461147?page=739) · DE  
    Wiadomości rodzinne, „Verbindungen”: „Hr. Dr. Max Gause mit Frl. Marie Pintsch (Rittergut Loosen)”. — Odczyt ze skanu · XII 2026
+
+168. [Königlich privilegirte Berlinische Zeitung, 1 IV 1848](https://www.digitale-sammlungen.de/de/view/bsb10505447?page=17) · DE  
+   Odezwa z powiatu człuchowskiego z 26 III 1848 r., podpisy właścicieli dóbr i mieszczan. — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
