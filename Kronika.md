@@ -210,6 +210,8 @@ Rok wcześniej, latem 1857 roku, dziennik urzędowy nazwał Riecka z Łoży wł
 
 Dwór miał też własny sąd. W 1845 roku sędzią był Knoch, radca z Czarnego. Jesienią tego roku sąd wystawił na licytację gospodarstwo numer 12, należące do spadkobierców Joachima Christiana Pankowa. Liczyło 60 mórg i 121 prętów, czyli około 15 hektarów. Wyceniono je na 615 talarów i 15 srebrnych groszy. Sprzedaż miała się odbyć w Łoży 6 lutego 1846 roku. Wyniku nie znamy. [115](https://archive.org/details/bub_gb_i8oDAAAAcAAJ/page/n140/mode/1up) [114](https://archive.org/details/bub_gb_i8oDAAAAcAAJ/page/n717/mode/1up)
 
+Trzy lata później ten sam sąd obejmował już dwa majątki. Jesienią 1848 roku zapisano go jako sąd patrymonialny Łoży i Wyczech z siedzibą w Czarnem. Wpłacił 20 talarów w imieniu nieletniej Caroline Prodöhl, gdy zbierano dobrowolne wpłaty na potrzeby państwa. Wspólny sąd sugeruje, że oba majątki miały wtedy jednego właściciela. Nazwiska wykaz nie podaje. [135](https://archive.org/details/bub_gb_i8sDAAAAcAAJ/page/n917/mode/1up)
+
 W podręczniku statystycznym wydanym w 1868 roku gmina i dobra zajmują jeden wiersz. Z 75 budynków trzydzieści było mieszkalnych. Spośród 320 mieszkańców 317 zapisano jako ewangelików, troje jako katolików. Ewangelicy należeli do parafii w Olszanowie, katolicy do parafii w Czarnem. [14](https://upload.wikimedia.org/wikipedia/commons/f/f8/Topographisch-statistisches_Handbuch_f%C3%BCr_den_Regierungsbezirk_Marienwerder._Nach_amtlichen_Quellen_im_Auftrage_der_K%C3%B6niglichen_Regierung_%28IA_bub_gb_cQMrAQAAMAAJ%29.pdf#page=222)
 
 Osobny wiersz, z numerem 102, ma folwark Grünhof należący do dóbr. Było tam pięć budynków, w tym jeden dom, i sześcioro mieszkańców, sami ewangelicy. Ziemię folwarku policzono razem z dobrami. Czy tych sześć osób mieści się w liczbie 320, książka nie mówi. Pod następnym numerem stoi drugi Grünhof, należący do Raciniewa. [14](https://upload.wikimedia.org/wikipedia/commons/f/f8/Topographisch-statistisches_Handbuch_f%C3%BCr_den_Regierungsbezirk_Marienwerder._Nach_amtlichen_Quellen_im_Auftrage_der_K%C3%B6niglichen_Regierung_%28IA_bub_gb_cQMrAQAAMAAJ%29.pdf#page=222)
@@ -702,6 +704,8 @@ Wybierz datę, żeby przejść do odpowiedniego miejsca w kronice.
 **6 II 1846** — Termin licytacji gospodarstwa nr 12 spadkobierców Pankowa. [114](https://archive.org/details/bub_gb_i8oDAAAAcAAJ/page/n717/mode/1up)
 
 **1846** — Leksykon Huhna: 21 domów i 180 mieszkańców. [112](https://archive.org/details/11416182bsb/page/n181/mode/1up)
+
+**X 1848** — Wspólny sąd patrymonialny Łoży i Wyczech w Czarnem. [135](https://archive.org/details/bub_gb_i8sDAAAAcAAJ/page/n917/mode/1up)
 
 **1857** — Rieck z Łoży jest właścicielem dóbr i oskarżycielem policyjnym. [116](https://archive.org/details/bub_gb_UTgEAAAAcAAJ/page/n275/mode/1up)
 
@@ -1484,6 +1488,9 @@ Daty publikacji odróżniamy od dat opisanych wydarzeń. Przy jednostkach oznacz
 
 134. [Geschichte der Organisation der Landwehr in Pommern und Westpreußen im Jahre 1813](https://archive.org/details/kpbc.umk.pl.Gromadzenie_POPC_031_21_252542/page/n155/mode/1up) · DE  
    Beiheft zum Militair-Wochenblatt, Berlin 1858. S. 87, 92, 105, 143 i 162–163, powiat chojnicki. S. 113, Gerdes w Świeciu. — Odczyt ze skanu · XII 2026
+
+135. [Amts-Blatt der Königlichen Regierung zu Marienwerder, 1848, nr 44](https://archive.org/details/bub_gb_i8sDAAAAcAAJ/page/n917/mode/1up) · DE  
+   S. 264, poz. 937, wykaz wpłat z 22–28 października 1848 r.: „Patrimonialgericht Loosen und Geglerfelde zu Hammerstein für die minorenne Caroline Prodöhl”, 20 talarów. — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
