@@ -236,6 +236,8 @@ Wiersz Loosen z podręcznika adresowego Prus Zachodnich. Trójkąt oznacza paraf
 
 W podręczniku statystycznym wydanym w 1868 roku gmina i dobra zajmują jeden wiersz. Z 75 budynków trzydzieści było mieszkalnych. Spośród 320 mieszkańców 317 zapisano jako ewangelików, troje jako katolików. Ewangelicy należeli do parafii w Olszanowie, katolicy do parafii w Czarnem. [14](https://upload.wikimedia.org/wikipedia/commons/f/f8/Topographisch-statistisches_Handbuch_f%C3%BCr_den_Regierungsbezirk_Marienwerder._Nach_amtlichen_Quellen_im_Auftrage_der_K%C3%B6niglichen_Regierung_%28IA_bub_gb_cQMrAQAAMAAJ%29.pdf#page=222)
 
+Około 1870 roku Łoża i Wyczechy miały już dwóch różnych Riecków. Na liście udziałowców przyszłej kolei stoi D. Rieck z Łoży z kwotą tysiąca talarów i H. Rieck z Wyczech z kwotą 600. Czy zapłacili, nie wiemy, bo wielu podpisanych po cichu zwolniono z wpłaty. [165](https://www.digitale-sammlungen.de/de/view/bsb11177518?page=62)
+
 Osobny wiersz, z numerem 102, ma folwark Grünhof należący do dóbr. Było tam pięć budynków, w tym jeden dom, i sześcioro mieszkańców, sami ewangelicy. Ziemię folwarku policzono razem z dobrami. Czy tych sześć osób mieści się w liczbie 320, książka nie mówi. Pod następnym numerem stoi drugi Grünhof, należący do Raciniewa. [14](https://upload.wikimedia.org/wikipedia/commons/f/f8/Topographisch-statistisches_Handbuch_f%C3%BCr_den_Regierungsbezirk_Marienwerder._Nach_amtlichen_Quellen_im_Auftrage_der_K%C3%B6niglichen_Regierung_%28IA_bub_gb_cQMrAQAAMAAJ%29.pdf#page=222)
 
 ![Wiersz 186 czytany przez dwie strony](assets/podrecznik.webp)
@@ -569,6 +571,8 @@ Rok 1945 przyniósł zmianę granicy i niemal całkowitą zmianę życia na ziem
 W przypadku Łoży opowieść o konkretnym domu można zacząć od zachowanych w Słupsku akt gminy z lat 1946–1954. Urzędnicy ustalali, ile osób pomieszczą budynki, kto objął ziemię i co na niej zasiano. W zbiorze są księgi meldunkowe, wykazy osadników rolnych, protokoły zebrań i spisy osób przesiedlonych w ramach akcji „Wisła”, określonej w opisie skrótem „W”. [43](https://www.szukajwarchiwach.gov.pl/zespol/-/zespol/76970)
 
 14 września 1947 roku starostwo naliczyło w Łoży dziesięć rodzin polskich i jedną ukraińską. To liczba rodzin, nie osób. Rodzina ukraińska znalazła się tu w ramach akcji „Wisła”. Tak nazwano przymusowe wysiedlenie ludności ukraińskiej z południowo-wschodniej Polski, które wojsko rozpoczęło 28 kwietnia 1947 roku, i osiedlenie jej w rozproszeniu na ziemiach zachodnich i północnych. Zielonki tabela nie wymienia. Nie wiemy, czy ją pominięto, czy policzono razem z Łożą. [156](https://bazhum.muzhp.pl/media/texts/supskie-studia-historyczne/1997-tom-5/slupskie_studia_historyczne-r1997-t5-s227-238.pdf#page=12)
+
+W 1953 roku władze województwa planowały w Łoży lekcje ukraińskiego dla piętnaściorga dzieci. Do otwarcia nie doszło. Skąd miało być tylu uczniów, skoro sześć lat wcześniej naliczono jedną ukraińską rodzinę, nie wiemy. [166](https://osvita.org.pl/uploads/images/01/rm08.pdf)
 
 > **Gdzie szukać śladów jednej rodziny?**  
 > W katalogu wybierz zespół **27/804/0**. Zanim połączysz nazwisko z domem we wsi, sprawdź nazwę gromady w nagłówku wykazu. Akta obejmują całą ówczesną gminę. Sam fakt, że w zespole są listy przesiedleńców, nie mówi jeszcze, do której z jej wsi trafili. [43](https://www.szukajwarchiwach.gov.pl/zespol/-/zespol/76970) [45](https://jbc.bj.uj.edu.pl/Content/673456/0014_NDIGCZAS038538_106406120.pdf#page=18)
@@ -1677,6 +1681,12 @@ Daty publikacji odróżniamy od dat opisanych wydarzeń. Przy jednostkach oznacz
 
 164. [Szczeciński Dziennik Wojewódzki, nr 16 z 1948 r.](https://archive.org/details/jbc.bj.uj.edu.pl.0017_NDIGCZAS038538_106406124/page/n2/mode/1up) · PL  
    Poz. 123, s. 283–284. Pismo Wydziału Osiedleńczego z 10 VIII 1948 r.: rozdział 4000 koni między powiaty, ceny i warunki kredytu. — Odczyt ze skanu · XII 2026
+
+165. [Haus der Abgeordneten, sesja 1873/74, druk nr 11, lista udziałowców kolei Wangerin–Konitz](https://www.digitale-sammlungen.de/de/view/bsb11177518?page=62) · DE  
+   S. 37–57. Poz. 433: D. Rieck, właściciel dóbr rycerskich, Loosen, 1000 talarów. Poz. 373: H. Rieck, Geglenfelde, 600 talarów. Podpisy zbierano po odezwie z listopada 1869 r., listę oddano ministrowi w kwietniu 1870 r. Lista nie podaje powiatów. Na s. 28: wielu podpisanych dostało pisma zwalniające z wpłaty. — Odczyt ze skanu · XII 2026
+
+166. [Marko Syrnyk, Ukrajinśke szkilnyctwo na Koszalinszczyni 1952–2005, „Ridna mowa” nr 8, 2007](https://osvita.org.pl/uploads/images/01/rm08.pdf) · UK  
+   S. 67–68, tab. 4: punkty nauki ukraińskiego planowane na rok szkolny 1953/1954. Łoża: 15 dzieci, jedna grupa. Żadnego punktu nie otwarto. — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
