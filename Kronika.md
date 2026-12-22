@@ -6,6 +6,12 @@ Kronika lokalna wsi w gminie Czarne. Kopia tekstu strony, utworzona skryptem `na
 
 Pierwszy kłopot z odnalezieniem Łoży pojawia się już w pierwszym dokumencie. Nad tekstem przywileju wydawca umieścił słowo *Loosen*. Kilka wierszy niżej, tam gdzie mowa o nadawanej ziemi, czytamy *Bircholcze*. Skąd wiadomo, że chodzi o tę samą wieś? [1](https://kpbc.umk.pl/dlibra/publication/4307/edition/10318) [2](https://rcin.org.pl/ijp/dlibra/publication/15432/edition/2844)
 
+### Kurhany na wschód od Czarnego
+
+Ludzie bywali tu na długo przed przywilejem. Major Kasiski badał w XIX wieku stare groby wokół Szczecinka i w powiecie człuchowskim. Napisał, że w tym powiecie kurhany pojawiają się pasami. Zaczynają się milę na wschód od Hammersteinu, dzisiejszego Czarnego, „bei Losen und bei Gotzkau”. Losen to najpewniej Łoża, a Gotzkau to Gockowo. Ile grobów tu widział i gdzie dokładnie leżały, w tym miejscu nie podał. [108](https://archive.org/details/schriftendernatu312natu/page/n385/mode/1up)
+
+Gminny wykaz stanowisk archeologicznych z 2015 roku nie wymienia w Łoży żadnego kurhanu. Jest w nim pięć osad z wczesnego średniowiecza. Jedna z nich trwała także później. Nie wiemy, czy kurhany rozorano, czy leżały poza granicami dzisiejszej wsi. [70](https://bip.czarne.pl/dokumenty/2671)
+
 ### Nagłówek w księdze przywilejów
 
 Odpowiedź zachowała się w nagłówku odpisu. Przywilej znamy z księgi przywilejów komturii człuchowskiej. Według wstępu wydawcy spisano ją nie wcześniej niż 25 lipca 1397 roku. Nad odpisem zestawiono obie nazwy, a między nimi stoi krótkie *adir*, czyli „albo”. Tak czyta ten nagłówek hasło o Łoży w opracowaniu Instytutu Języka Polskiego PAN. Powołuje się przy tym na drugie wydanie dokumentu, w piątym tomie Preußisches Urkundenbuch. Tego tomu nie oglądaliśmy. Z Loosen łączył też nadanie historyk języka Friedrich Lorentz. Według niego odbiorcą był Tylike von Anclam. [2](https://rcin.org.pl/ijp/dlibra/publication/15432/edition/2844) [1](https://kpbc.umk.pl/dlibra/publication/4307/edition/10318) [3](https://dlibra.bibliotekaelblaska.pl/Content/49831/PDF/Heft66.pdf#page=56)
@@ -1265,6 +1271,9 @@ Daty publikacji odróżniamy od dat opisanych wydarzeń. Przy jednostkach oznacz
 
 107. [Deutsche Verlustlisten 1914–1919, wpisy z miejscowością Loosen](https://des.genealogy.net/eingabe-verlustlisten/search) · DE  
    Indeks i skany: Verein für Computergenealogie (CompGen), licencja CC0, doi 10.5281/zenodo.18330751. Indeks przypisuje Łoży 75 wpisów. Na skanach obejrzeliśmy wszystkie 15 o zmarłych i 11 innych. Dwa wpisy Brunona Schlinkego odrzuciliśmy, bo w druku jest „Lobowen, Posen”. Manfred von Gause: s. 25009 i 26598. Tassilo von Gause: s. 3261. — Zmarli i opisane osoby sprawdzeni na obrazie strony, reszta według indeksu · XII 2026
+
+108. [„Schriften der Naturforschenden Gesellschaft in Danzig”, nowa seria, t. III](https://archive.org/details/schriftendernatu312natu/page/n385/mode/1up) · DE  
+   Artykuł F. W. Kasiskiego, s. 34. Kurhany w powiecie człuchowskim zaczynają się milę na wschód od Hammersteinu, „bei Losen und bei Gotzkau”. — Sprawdzono na obrazie strony · XII 2026
 
 ## O opracowaniu
 
