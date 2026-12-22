@@ -583,6 +583,8 @@ Dziś w Łoży nie ma kościoła ani kaplicy. Wieś należy do parafii Świętej
 
 ### Listonosz z Wyczech
 
+Wcześniejszy spis pokazuje stan z końca 1966 roku. Łoża była wtedy węzłem dróg lokalnych. Prowadziły stąd do Gockowa, Zalesia, Wyczech i Biskupnicy, do Breńska przez Strzeszyn oraz do Raciniewa i Ostrowa. Do gospodarstwa w Łoży wiodła droga zakładowa, a utrzymywał ją PGR Wyczechy. Pięć lat później w spisie dróg lokalnych zostały dwie przez Łożę: z Wyczech do Biskupnicy i przez Raciniewo do Nadziejewa. [126](https://archive.org/details/jbc.bj.uj.edu.pl.0003_NDIGCZAS038477_107665341/page/n7/mode/1up) [127](https://archive.org/details/jbc.bj.uj.edu.pl.0003_NDIGCZAS038477_107665341/page/n44/mode/1up) [128](https://archive.org/details/jbc.bj.uj.edu.pl.0011_NDIGCZAS038527_106118426/page/n5/mode/1up)
+
 W wykazie dróg zakładowych, ogłoszonym w lipcu 1988 roku, Łoża występuje sześć razy. Cztery kolejne numery należały do PGR Wyczechy. Numer 39 06 123 Z zaczynał się przy drodze 39 476. Dalej zapisano drogi z Gockowa i Zalesia, wreszcie pod numerem 39 06 126 Z drogę z Łoży do Raciniewa. Dwiema dalszymi, z Łoży do drogi 201 i z Łoży do Biernatki, zarządzało Nadleśnictwo Człuchów. [87](https://bibliotekacyfrowa.eu/Content/434/465.pdf#page=11)
 
 W lipcu 1994 roku inną mapę okolicy nakreślił „Głos Czarnego”. Obsługiwane przez pocztę w Wyczechach wsie to także Domisław, Nadziejewo i Łoża. Ta ostatnia była najmniejsza, miała według gazety 108 mieszkańców. Doręczycielem był Dariusz Kownacki. Naczelniczka Teresa Słyk tłumaczyła, że na życzenie można było dostać do domu prasę i część artykułów pierwszej potrzeby. Taka usługa przydawała się szczególnie osobom starszym i samotnym. [88](https://bibliotekacyfrowa.eu/Content/27227/29238-0001.pdf#page=6)
@@ -748,6 +750,8 @@ Wybierz datę, żeby przejść do odpowiedniego miejsca w kronice.
 **5 X 1954** — Uchwała o utworzeniu gromady Wyczechy. [65](https://archive.org/details/jbc.bj.uj.edu.pl.0018_NDIGCZAS038477_106109773)
 
 **1954–1973** — Przez gromady Wyczechy i Czarne do gminy Czarne. [46](https://bazhum.muzhp.pl/media/texts/supskie-studia-historyczne/1993-tom-2/slupskie_studia_historyczne-r1993-t2-s155-162.pdf#page=6)
+
+**31 XII 1966** — Pięć dróg lokalnych w Łoży w urzędowym spisie. [126](https://archive.org/details/jbc.bj.uj.edu.pl.0003_NDIGCZAS038477_107665341/page/n7/mode/1up)
 
 **21 VIII 1974** — W gospodarstwie planowano przerobić obory na tuczarnie. [86](https://bibliotekacyfrowa.eu/Content/74785/mPDF/80296.pdf#page=5)
 
@@ -1418,6 +1422,15 @@ Daty publikacji odróżniamy od dat opisanych wydarzeń. Przy jednostkach oznacz
 
 125. [Karl Kasiske, Ordenskomturei Schlochau](https://archive.org/details/dlibra.bibliotekaelblaska.pl.35313.24054815/page/n51/mode/1up) · DE  
    Elbing 1937. S. 45–46, najazdy i pustki z 1437 roku. Dobra rycerskie tylko ogólnie, bez nazw wsi. — Odczyt ze skanu · XII 2026
+
+126. [Dziennik Urzędowy WRN w Koszalinie, nr 2 z 15 II 1968 r.](https://archive.org/details/jbc.bj.uj.edu.pl.0003_NDIGCZAS038477_107665341/page/n7/mode/1up) · PL  
+   Poz. 11, wykaz dróg lokalnych i zakładowych według stanu z 31 XII 1966 r. Drogi lokalne powiatu człuchowskiego, s. 7–8. — Odczyt ze skanu · XII 2026
+
+127. [Dziennik Urzędowy WRN w Koszalinie, nr 2 z 15 II 1968 r.](https://archive.org/details/jbc.bj.uj.edu.pl.0003_NDIGCZAS038477_107665341/page/n44/mode/1up) · PL  
+   Poz. 11, wykaz dróg lokalnych i zakładowych według stanu z 31 XII 1966 r. Drogi zakładowe powiatu człuchowskiego, nr 53–59. — Odczyt ze skanu · XII 2026
+
+128. [Dziennik Urzędowy WRN w Koszalinie, nr 10 z 15 IX 1972 r.](https://archive.org/details/jbc.bj.uj.edu.pl.0011_NDIGCZAS038527_106118426/page/n5/mode/1up) · PL  
+   Poz. 57, wykaz dróg lokalnych i zakładowych według stanu z 31 XII 1971 r. Drogi lokalne powiatu człuchowskiego, s. 6–7. — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
