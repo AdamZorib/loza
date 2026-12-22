@@ -609,6 +609,8 @@ Uchwałą z 5 października 1954 roku Wojewódzka Rada Narodowa w Koszalinie utw
 
 Punkt 3 wylicza pięć dotychczasowych gromad gminy Łoża. Trzy pozostałe z punktu 4 utworzyły gromadę Międzybórz. [65](https://archive.org/details/jbc.bj.uj.edu.pl.0018_NDIGCZAS038477_106109773)
 
+W spisie telefonów na rok 1954 sołectwo Łoża ma numer 14 w sieci Czarnego. Przed wojną wieś miała własną centralę. W tym spisie już jej nie ma. Gmina Łoża ma swoje telefony w Biskupnicy. Numer 1 należał do prezydium gminnej rady narodowej, 7 do sekretarza, 5 do delegatury Ministerstwa Skupu, a 4 do filii gminnej spółdzielni „Samopomoc Chłopska”. Spis mówi tylko o tym, kto miał telefon, a nie o wszystkim, co działało we wsi. [157](https://archive.org/details/cia-readingroom-document-cia-rdp82-00041r000100120001-4/page/n30/mode/1up) [41](https://archive.org/details/rtb-1-aach-berlichingen/RTB_4_Karbow-Quittainen/page/n585/mode/1up)
+
 Na przełomie 1959 i 1960 roku do Wyczech dołączono Biernatkę. Uchwała wojewódzkiej rady z 30 września 1959 roku weszła w życie 31 grudnia, opracowanie Żurawskiego podaje 1 stycznia 1960 roku. Uchwałą z 29 września 1971 roku zniesiono gromady Wyczechy i Sierpowo i utworzono z nich gromadę Czarne. Zalesie i Gockowo przeszły wtedy do gromady Rzeczenica. Nowy podział obowiązywał od początku 1972 roku. 9 grudnia 1972 roku rada utworzyła gminę Czarne z dziewięciu sołectw. Jest wśród nich sołectwo Wyczechy, osobnego sołectwa Łoża nie ma. Gminy zaczęły działać z początkiem 1973 roku. [66](https://archive.org/details/jbc.bj.uj.edu.pl.0011_NDIGCZAS038477_106109977) [46](https://bazhum.muzhp.pl/media/texts/supskie-studia-historyczne/1993-tom-2/slupskie_studia_historyczne-r1993-t2-s155-162.pdf#page=6) [67](https://archive.org/details/jbc.bj.uj.edu.pl.0010_NDIGCZAS038527_106118410) [68](https://archive.org/details/jbc.bj.uj.edu.pl.0014_NDIGCZAS038527_106118430)
 
 ### W jednej teczce z Grodziskiem
@@ -850,6 +852,8 @@ Wybierz datę, żeby przejść do odpowiedniego miejsca w kronice.
 **II 1949** — Szkoła przysposobienia rolniczego w wykazie wojewódzkim. [119](https://archive.org/details/jbc.bj.uj.edu.pl.0003_NDIGCZAS038538_106406145/page/n3/mode/1up)
 
 **I 1950** — Zielonka staje się Przyjezierzem. [120](https://archive.org/details/jbc.bj.uj.edu.pl.0012_NDIGCZAS038538_106406183/page/n2/mode/1up)
+
+**1954** — Sołectwo Łoża ma telefon numer 14 w sieci Czarnego. [157](https://archive.org/details/cia-readingroom-document-cia-rdp82-00041r000100120001-4/page/n30/mode/1up)
 
 **5 X 1954** — Uchwała o utworzeniu gromady Wyczechy. [65](https://archive.org/details/jbc.bj.uj.edu.pl.0018_NDIGCZAS038477_106109773)
 
@@ -1634,6 +1638,9 @@ Daty publikacji odróżniamy od dat opisanych wydarzeń. Przy jednostkach oznacz
 
 156. [Roman Drozd, Osadnictwo ludności ukraińskiej na ziemi człuchowskiej w ramach akcji „Wisła”](https://bazhum.muzhp.pl/media/texts/supskie-studia-historyczne/1997-tom-5/slupskie_studia_historyczne-r1997-t5-s227-238.pdf#page=12) · PL  
    Słupskie Studia Historyczne 5, 1997, s. 227–238. Tab. 1, s. 237: „Łoza”, 10 rodzin polskich i 1 ukraińska, stan z 14 IX 1947 r. Podstawa: sprawozdanie starostwa z 20 IX 1947 r. — Sprawdzono na obrazie strony · XII 2026
+
+157. [Spis telefonów szczecińskiego i koszalińskiego okręgu poczty i telekomunikacji na rok 1954](https://archive.org/details/cia-readingroom-document-cia-rdp82-00041r000100120001-4/page/n30/mode/1up) · PL  
+   Warszawa 1954. S. 52, sieć Czarne k. Szczecinka, dział „Sołectwa”: Łoża, nr 14. S. 48, sieć Biskupnica: siedem numerów, w tym prezydium gminnej rady narodowej. — Sprawdzono na obrazie strony · XII 2026
 
 ## O opracowaniu
 
