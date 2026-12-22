@@ -178,6 +178,8 @@ Według późniejszego opisu w 1837 roku runęła jedna strona kościoła. Wkró
 
 Z tego samego roku mamy jeszcze jedno nazwisko. 12 maja 1837 roku, o dziewiątej rano, w dworze w Łoży sprzedawano rzeczy po zmarłym Ludwigu Schwarzu: meble, sprzęty domowe, wozy i zapasy gospodarskie. Sąd dworski w ogłoszeniu nazwał go „byłym właścicielem majątku”. Jakiego, nie dopisał. Skoro rzeczy stały w tutejszym dworze, najpewniej chodziło o Łożę. Kiedy ją miał, od kogo kupił i czy sprzedał ją Rieckowi, nie wiemy. [113](https://archive.org/details/bub_gb_X68DAAAAcAAJ/page/n370/mode/1up)
 
+Dziesięć lat wcześniej Łoża była na sprzedaż. W grudniu 1826 roku należała razem z Wyczechami do Landschaftu, czyli ziemskiego towarzystwa kredytowego Prus Zachodnich. Dobra przysądzono mu najpewniej za niespłacony dług. Czyj, ogłoszenie nie mówi. Licytację wyznaczono na 5 kwietnia 1827 roku o dziesiątej rano w Czarnem. Oba majątki wyceniono w 1824 roku na 19 046 talarów. Miały razem 5636 mórg i trzy folwarki: w Łoży, w Wyczechach i w Grünhofie. W Łoży było ponad tysiąc mórg pola, w Grünhofie 76. Późniejsze opracowanie pisze, że Rieck miał Łożę po 1827 roku. Ta data dobrze pasuje do licytacji, ale nazwiska kupującego w druku nie znaleźliśmy. Nie wiemy też, czy Ludwig Schwarz stracił majątek przed sprzedażą, czy kupił go dopiero wtedy. [142](https://www.digitale-sammlungen.de/de/view/bsb10795738?page=62)
+
 Daty nie są pewne. Niemiecka kronika kościołów ewangelickich z 1890 roku pisze, że katolicki kościół w Loosen przestał istnieć „przed czterdziestu laty”, czyli około 1850 roku. Łukasz Sikorra zauważa jeszcze dwie różnice między książką z 1880 roku a hasłem słownika: dziesięcinę liczoną raz w korcach, raz w kopach żyta, oraz nazwisko patrona, Rick albo Rieck. [76](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34892_300.232454812/page/n270/mode/1up) [6](https://poewangelicku.pl/przewodnik/dziedzictwo/de/loza-cmentarz.html) [7](https://dir.icm.edu.pl/pl/Slownik_geograficzny/Tom_V/762)
 
 ![Łoza bez kropki nad „z”](assets/slownik.webp)
@@ -712,6 +714,8 @@ Wybierz datę, żeby przejść do odpowiedniego miejsca w kronice.
 **24 V 1813** — W Hammersteinie zbiera się pięć kompanii Landwehry powiatu chojnickiego. [134](https://archive.org/details/kpbc.umk.pl.Gromadzenie_POPC_031_21_252542/page/n155/mode/1up)
 
 **1822** — Słownik Mützella i Kruga: wieś szlachecka, filia Czarnego, 46 osób. [101](https://archive.org/details/10000947bsb/page/n133/mode/1up)
+
+**5 IV 1827** — Termin sprzedaży Łoży i Wyczech przez towarzystwo kredytowe. [142](https://www.digitale-sammlungen.de/de/view/bsb10795738?page=62)
 
 **1830–1837** — Około 1830 roku ustają regularne nabożeństwa. Około 1837 roku wali się ściana kościoła. Daty nie są pewne. [7](https://dir.icm.edu.pl/pl/Slownik_geograficzny/Tom_V/762)
 
@@ -1533,6 +1537,9 @@ Daty publikacji odróżniamy od dat opisanych wydarzeń. Przy jednostkach oznacz
 
 141. [Raport o stanie Gminy Czarne za 2022 rok](https://bip.czarne.pl/pobierz/10945) · PL  
    S. 131–132, obrazy 135–136. Zamknięcie oczyszczalni w Wyczechach. — Odczyt ze skanu · XII 2026
+
+142. [Amts-Blatt der Königlichen Regierung zu Cöslin, 1827, dodatek z ogłoszeniami](https://www.digitale-sammlungen.de/de/view/bsb10795738?page=62) · DE  
+   Ogłoszenie dyrekcji prowincjonalnej Landschaftu z Bydgoszczy, 25 grudnia 1826 r. S. 2–3 dodatku, obrazy 62–63. Powtórzone na obrazach 132–133. Folwark Loosen: 263 i 792 morgi pola, Grünhof: 76 mórg, w mierze reńskiej. — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
