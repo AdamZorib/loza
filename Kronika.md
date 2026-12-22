@@ -825,6 +825,8 @@ Wybierz datę, żeby przejść do odpowiedniego miejsca w kronice.
 
 **Manteuffel, Franz von** — Ojciec i syn w wykazie wasali.
 
+**Manteuffel, Karl von** — Kapitan w stanie spoczynku, najstarszy syn Franza.
+
 **Metzing** — Leśniczy z Bińcza, od 1890 roku zastępca naczelnika okręgu.
 
 **Neumann, George** — W innym zapisie Neuman.
