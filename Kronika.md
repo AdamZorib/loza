@@ -49,9 +49,9 @@ To najstarszy znany nam dokument, który wymienia właściciela Łoży po odejś
 
 Pierwszy wiersz zaczyna się od słów „Losen integram”, czyli „całą Łożę”. Dalej jest „Gegenwoelde”, Wyczechy, z wyjątkiem ośmiu łanów Thomasa Beckera. Metryka Koronna, księga 40, s. 96. [129](http://agadd2.home.net.pl/metrykalia/MK/0040/PL_1_4_1-040_0104.html)
 
-31 października 1557 roku w Wilnie przywilej potwierdził Zygmunt August. Pokazał mu go Henning a Walde z Łoży, poseł księcia pomorskiego Filipa. Prosił także w imieniu czterech braci. Byli to Baltazar, doktor praw i starosta w Ueckermünde, Mateusz, Jerzy i Ewald. Czy ten Henning to właściciel z 1526 roku, czy jego syn, z wpisu nie wynika. [130](http://agadd2.home.net.pl/metrykalia/MK/0091/PL_1_4_1-091_0026.html)
+31 października 1557 roku w Wilnie przywilej potwierdził Zygmunt August. Pokazał mu go Henning a Walde z Łoży, poseł księcia pomorskiego Filipa. Prosił także w imieniu czterech braci. Byli to Baltazar, doktor praw i starosta w Ueckermünde, Mateusz, Jerzy i Ewald. Czy ten Henning to właściciel z 1526 roku, czy jego syn, z wpisu nie wynika. Koniec wpisu w księdze się nie zachował. Datę i miejsce znamy tylko z drukowanego streszczenia. [130](http://agadd2.home.net.pl/metrykalia/MK/0091/PL_1_4_1-091_0026.html)
 
-24 lipca 1569 roku w Lublinie król wyznaczył 200 florenów rocznej pensji posłowi księcia pomorskiego. Zapisano go jako *Emigius a Walden*. Może to Henning z Łoży, ale pewności nie mamy. [131](http://agadd2.home.net.pl/metrykalia/MK/0105/PL_1_4_1-105_0584.html)
+24 lipca 1569 roku król wyznaczył 200 florenów rocznej pensji posłowi księcia pomorskiego. Zapisano go jako *Emigius a Walden*. Może to Henning z Łoży, ale pewności nie mamy. [131](http://agadd2.home.net.pl/metrykalia/MK/0105/PL_1_4_1-105_0584.html)
 
 ### Dziedzic jako świadek
 
@@ -1471,10 +1471,10 @@ Daty publikacji odróżniamy od dat opisanych wydarzeń. Przy jednostkach oznacz
    Archiwum Główne Akt Dawnych w Warszawie. Przywilej Zygmunta Starego dla Henninga de Wolde, Gdańsk, 21 czerwca 1526 r. Tekst łaciński. Streszczenie: „Matricularum Regni Poloniae summaria”, cz. 4, poz. 14634. — Odczyt ze skanu · XII 2026
 
 130. [Metryka Koronna, księga MK 91, k. 20–21v](http://agadd2.home.net.pl/metrykalia/MK/0091/PL_1_4_1-091_0026.html) · PL  
-   Archiwum Główne Akt Dawnych w Warszawie. Zygmunt August potwierdza przywilej braciom a Walde, Wilno, 31 października 1557 r. (data za streszczeniem). Tekst łaciński. Drukowane streszczenie, „Matricularum Regni Poloniae summaria”, cz. 5, poz. 8126, datuje starszy przywilej na 1506 rok. W księdze stoi 1526. — Odczyt ze skanu · XII 2026
+   Archiwum Główne Akt Dawnych w Warszawie. Zygmunt August potwierdza przywilej braciom a Walde, Wilno, 31 października 1557 r. (data i miejsce za streszczeniem, koniec wpisu w księdze się nie zachował). Tekst łaciński. Drukowane streszczenie, „Matricularum Regni Poloniae summaria”, cz. 5, poz. 8126, datuje starszy przywilej na 1506 rok. W księdze stoi 1526. — Odczyt ze skanu · XII 2026
 
 131. [Metryka Koronna, księga MK 105, k. 293](http://agadd2.home.net.pl/metrykalia/MK/0105/PL_1_4_1-105_0584.html) · PL  
-   Archiwum Główne Akt Dawnych w Warszawie. Roczna pensja dla Emigiusa a Walden, posła księcia pomorskiego, Lublin, 24 lipca 1569 r. Tekst łaciński. — Odczyt ze skanu · XII 2026
+   Archiwum Główne Akt Dawnych w Warszawie. Roczna pensja dla Emigiusa a Walden, posła księcia pomorskiego, 24 lipca 1569 r. Miejsce, Lublin, za streszczeniem. W samym wpisie jest tylko odesłanie do poprzedniego. Tekst łaciński. — Odczyt ze skanu · XII 2026
 
 132. [Ernst Bahr, Die Verwaltungsgebiete Königlich-Preußens, s. 101](https://archive.org/details/dlibra.bibliotekaelblaska.pl.Heft74.25892327/page/n100/mode/1up) · DE  
    „Zeitschrift des Westpreußischen Geschichtsvereins”, z. 74, 1938. Loosen wśród wsi szlacheckich w rejestrze podatkowym z 1682 roku. Samego rejestru nie oglądaliśmy. — Odczyt ze skanu · XII 2026
