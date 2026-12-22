@@ -208,6 +208,8 @@ Wiersz Loosen z podręcznika adresowego Prus Zachodnich. Trójkąt oznacza paraf
 
 Rok wcześniej, latem 1857 roku, dziennik urzędowy nazwał Riecka z Łoży właścicielem dóbr rycerskich i oskarżycielem policyjnym w tutejszym okręgu dworskim. Zastępcą wyznaczono mu Hellera, burmistrza Czarnego. [116](https://archive.org/details/bub_gb_UTgEAAAAcAAJ/page/n275/mode/1up)
 
+Z tego samego roku pochodzi wykaz dóbr rycerskich całych Prus. Riecka podaje przy sąsiednim Geglenfelde, czyli w Wyczechach. Łoży wśród dóbr powiatu człuchowskiego nie wymienia w ogóle. Powodu nie znamy. Mogła być wtedy liczona razem z Wyczechami, ale to tylko przypuszczenie. [139](https://iiif.onb.ac.at/images/ABO/Z22511040X/00000067/full/full/0/native.jpg)
+
 Dwór miał też własny sąd. W 1845 roku sędzią był Knoch, radca z Czarnego. Jesienią tego roku sąd wystawił na licytację gospodarstwo numer 12, należące do spadkobierców Joachima Christiana Pankowa. Liczyło 60 mórg i 121 prętów, czyli około 15 hektarów. Wyceniono je na 615 talarów i 15 srebrnych groszy. Sprzedaż miała się odbyć w Łoży 6 lutego 1846 roku. Wyniku nie znamy. [115](https://archive.org/details/bub_gb_i8oDAAAAcAAJ/page/n140/mode/1up) [114](https://archive.org/details/bub_gb_i8oDAAAAcAAJ/page/n717/mode/1up)
 
 Trzy lata później ten sam sąd obejmował już dwa majątki. Jesienią 1848 roku zapisano go jako sąd patrymonialny Łoży i Wyczech z siedzibą w Czarnem. Wpłacił 20 talarów w imieniu nieletniej Caroline Prodöhl, gdy zbierano dobrowolne wpłaty na potrzeby państwa. Wspólny sąd sugeruje, że oba majątki miały wtedy jednego właściciela. Nazwiska wykaz nie podaje. [135](https://archive.org/details/bub_gb_i8sDAAAAcAAJ/page/n917/mode/1up)
@@ -720,6 +722,8 @@ Wybierz datę, żeby przejść do odpowiedniego miejsca w kronice.
 **X 1848** — Wspólny sąd patrymonialny Łoży i Wyczech w Czarnem. [135](https://archive.org/details/bub_gb_i8sDAAAAcAAJ/page/n917/mode/1up)
 
 **1857** — Rieck z Łoży jest właścicielem dóbr i oskarżycielem policyjnym. [116](https://archive.org/details/bub_gb_UTgEAAAAcAAJ/page/n275/mode/1up)
+
+**1857** — Wykaz dóbr rycerskich podaje Riecka przy Wyczechach, a Łożę pomija. [139](https://iiif.onb.ac.at/images/ABO/Z22511040X/00000067/full/full/0/native.jpg)
 
 **1858** — Podręcznik adresowy: 316 mieszkańców, właściciel Rieck. [54](https://archive.org/details/WestPrussia-AddressBooks/Statistisch%20Topographisches%20Adress-Handbuch%20von%20Westpreussen%201858/page/n346/mode/1up)
 
@@ -1516,6 +1520,9 @@ Daty publikacji odróżniamy od dat opisanych wydarzeń. Przy jednostkach oznacz
 
 138. [Raport o stanie Gminy Czarne za 2025 rok](https://bip.czarne.pl/pobierz/13669) · PL  
    S. 163 i 166, obrazy 165 i 168. Sieć wodociągowa Wyczechy–Łoża. S. 44, obraz 46, plac zabaw w Łoży. — Odczyt ze skanu · XII 2026
+
+139. [Karl Friedrich Rauer, Hand-Matrikel der in sämmtlichen Kreisen des Preussischen Staats auf Kreis- und Landtagen vertretenen Rittergüter](https://iiif.onb.ac.at/images/ABO/Z22511040X/00000067/full/full/0/native.jpg) · DE  
+   Berlin 1857, s. 53–54, powiat Schlochau, nr 16: „Geglenfelde. Hr. Rieck.” Loosen w wykazie nie ma. Stan z początku 1856 roku, częściowo uzupełniony później (przedmowa, s. V). — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
