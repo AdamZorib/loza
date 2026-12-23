@@ -574,6 +574,8 @@ W sierpniu 1948 roku mieszkańcy mogli przeczytać w dzienniku wojewódzkim, że
 
 Rok 1945 przyniósł zmianę granicy i niemal całkowitą zmianę życia na ziemi człuchowskiej. Część niemieckich mieszkańców uciekła w czasie wojny, kolejnych wysiedlono po jej zakończeniu. Do wsi w powiecie przyjeżdżały polskie rodziny. W dokumentach urzędu w Człuchowie obok siebie występują informacje o wyjazdach ludności niemieckiej, wykazy przybyłych i zestawienia dostępnych gospodarstw. [42](https://www.szukajwarchiwach.gov.pl/de/zespol/-/zespol/68299)
 
+Dla samej wsi nie znamy liczb, ale znamy je dla powiatu. We wrześniu 1945 roku były w nim 5732 gospodarstwa do 100 hektarów, a osadnicy zajęli 2325. 15 stycznia 1946 roku do wysiedlenia przeznaczono 23 639 Niemców, z tego 18 208 na wsi. [170](https://www.digitale-sammlungen.de/de/view/bsb00139627?page=199) W marcu 1947 roku zostało ich w powiecie około 14 tysięcy. [171](https://www.digitale-sammlungen.de/de/view/bsb00139625?page=520)
+
 W przypadku Łoży opowieść o konkretnym domu można zacząć od zachowanych w Słupsku akt gminy z lat 1946–1954. Urzędnicy ustalali, ile osób pomieszczą budynki, kto objął ziemię i co na niej zasiano. W zbiorze są księgi meldunkowe, wykazy osadników rolnych, protokoły zebrań i spisy osób przesiedlonych w ramach akcji „Wisła”, określonej w opisie skrótem „W”. [43](https://www.szukajwarchiwach.gov.pl/zespol/-/zespol/76970)
 
 14 września 1947 roku starostwo naliczyło w Łoży dziesięć rodzin polskich i jedną ukraińską. To liczba rodzin, nie osób. Rodzina ukraińska znalazła się tu w ramach akcji „Wisła”. Tak nazwano przymusowe wysiedlenie ludności ukraińskiej z południowo-wschodniej Polski, które wojsko rozpoczęło 28 kwietnia 1947 roku, i osiedlenie jej w rozproszeniu na ziemiach zachodnich i północnych. Zielonki tabela nie wymienia. Nie wiemy, czy ją pominięto, czy policzono razem z Łożą. [156](https://bazhum.muzhp.pl/media/texts/supskie-studia-historyczne/1997-tom-5/slupskie_studia_historyczne-r1997-t5-s227-238.pdf#page=12)
@@ -1703,6 +1705,12 @@ Daty publikacji odróżniamy od dat opisanych wydarzeń. Przy jednostkach oznacz
 
 169. [Georg Dabinnus, Die ländliche Bevölkerung Pommerellens im Jahre 1772, 1953](https://www.digitale-sammlungen.de/de/view/bsb00096791?page=138) · DE  
    S. 128, poz. 463: „Loosen”, właściciel „F. v. Manteuffel”, 24 włóki, 127 mieszkańców. S. 25: rodzina właściciela. Praca na podstawie odpisów katastru z lat 1772–1773, bo oryginałów autor nie miał. — Odczyt ze skanu · XII 2026
+
+170. [Die Deutschen östlich von Oder und Neiße 1945–1950, t. 4, 2004](https://www.digitale-sammlungen.de/de/view/bsb00139627?page=199) · DE  
+   S. 189, dokument 61b: Niemcy przeznaczeni do wysiedlenia w powiecie, 15 I 1946 r. S. 138, przypis 3: raport Jana Krupińskiego z września 1945 r. Odczyt ze skanu. — Odczyt ze skanu · XII 2026
+
+171. [Die Deutschen östlich von Oder und Neiße 1945–1950, t. 3, 2004](https://www.digitale-sammlungen.de/de/view/bsb00139625?page=520) · DE  
+   S. 512, dokument 232: plan wysiedleń z 12 marca 1947 r. Odczyt ze skanu. — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
