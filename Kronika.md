@@ -152,7 +152,7 @@ Imienia kapitana Goldbeck nie podaje. Być może był to Karl, najstarszy syn Fr
 
 Punkty orientacyjne to Conitz, czyli Chojnice, oraz Hammerstein, dzisiejsze Czarne. W trzeciej kolumnie liczba palenisk. [10](https://archive.org/details/10000859bsb/page/n272/mode/1up)
 
-Kościół w Łoży Goldbeck nazywa katolicką filią *Elsenau*, czyli Olszanowa. Hasło polskiego Słownika geograficznego określa świątynię św. Franciszka jako filię Czarnego. Hasło jest podpisane „Kś. F.” i odsyła do książki o utraconych kościołach diecezji chełmińskiej z 1880 roku. Tę samą książkę ks. Fankidejskiego streszcza Łukasz Sikorra. Mamy więc jeden przekaz, powtórzony w trzech miejscach. [10](https://archive.org/details/10000859bsb/page/n272/mode/1up) [7](https://dir.icm.edu.pl/pl/Slownik_geograficzny/Tom_V/762) [6](https://poewangelicku.pl/przewodnik/dziedzictwo/de/loza-cmentarz.html)
+Kościół w Łoży Goldbeck nazywa katolicką filią *Elsenau*, czyli Olszanowa. Hasło polskiego Słownika geograficznego określa świątynię św. Franciszka jako filię Czarnego. Hasło jest podpisane „Kś. F.” i odsyła do książki o utraconych kościołach diecezji chełmińskiej z 1880 roku. Tę samą książkę ks. Fankidejskiego streszcza Łukasz Sikorra. Mamy więc jeden przekaz, powtórzony w trzech miejscach. Samą książkę też już przeczytaliśmy. Ksiądz opierał się na wizytacji z 1653 roku i na aktach parafii w Czarnem. [184](https://polona.pl/preview/9d91be6d-bc8e-441a-a428-af594d191155) [10](https://archive.org/details/10000859bsb/page/n272/mode/1up) [7](https://dir.icm.edu.pl/pl/Slownik_geograficzny/Tom_V/762) [6](https://poewangelicku.pl/przewodnik/dziedzictwo/de/loza-cmentarz.html)
 
 Za Czarnem przemawia jeszcze jeden druk, niezależny od księdza Fankidejskiego. Słownik miejscowości Prus z 1822 roku nazywa Loosen filią Hammersteinu. Powstał, gdy kościół w Łoży jeszcze stał. [101](https://archive.org/details/10000947bsb/page/n133/mode/1up)
 
@@ -200,7 +200,7 @@ Kościół św. Franciszka miał ściany o drewnianym szkielecie z wypełnieniem
 
 ### Kto miał naprawić ścianę?
 
-Według późniejszego opisu w 1837 roku runęła jedna strona kościoła. Wkrótce rozebrano resztę. Autor hasła w *Słowniku geograficznym*, podpisany „Kś. F.”, obarczył odpowiedzialnością patrona o nazwisku Rieck, któremu zarzucał upór w sprawie remontu. Tekst opublikowano blisko pół wieku po katastrofie. Nie znamy z niego stanowiska drugiej strony. [7](https://dir.icm.edu.pl/pl/Slownik_geograficzny/Tom_V/762)
+Według późniejszego opisu w 1837 roku runęła jedna strona kościoła. Wkrótce rozebrano resztę. Autor hasła w *Słowniku geograficznym*, podpisany „Kś. F.”, obarczył odpowiedzialnością patrona o nazwisku Rieck, któremu zarzucał upór w sprawie remontu. Tekst opublikowano blisko pół wieku po katastrofie. Nie znamy z niego stanowiska drugiej strony. Zarzut pochodzi z książki księdza Fankidejskiego. Patron, którego nazwał Rick, „z uporu nie chciał się w niczem przyczynić do naprawy kościoła”. Jako źródło ksiądz podał akta parafii w Czarnem. [184](https://polona.pl/preview/9d91be6d-bc8e-441a-a428-af594d191155) [7](https://dir.icm.edu.pl/pl/Slownik_geograficzny/Tom_V/762)
 
 Z tego samego roku mamy jeszcze jedno nazwisko. 12 maja 1837 roku, o dziewiątej rano, w dworze w Łoży sprzedawano rzeczy po zmarłym Ludwigu Schwarzu: meble, sprzęty domowe, wozy i zapasy gospodarskie. Sąd dworski w ogłoszeniu nazwał go „byłym właścicielem majątku”. Jakiego, nie dopisał. Skoro rzeczy stały w tutejszym dworze, najpewniej chodziło o Łożę. Kiedy ją miał, od kogo kupił i czy sprzedał ją Rieckowi, nie wiemy. [113](https://archive.org/details/bub_gb_X68DAAAAcAAJ/page/n370/mode/1up) Nie wiemy też, czy stracił majątek przed licytacją z 1827 roku, czy kupił go dopiero wtedy. [142](https://www.digitale-sammlungen.de/de/view/bsb10795738?page=62)
 
@@ -1151,7 +1151,7 @@ Tych rzeczy nie udało się ustalić albo znamy je tylko z drugiej ręki. Każda
 
 2. Źródła, z których „Nazwy miejscowe Polski” biorą formy Losin (1437), von Losen (1453) i Loszan (1511–1512). Ostatnia pochodzi z wizytacji gnieźnieńskiej i może zawierać najstarszy opis kościoła. [2](https://rcin.org.pl/ijp/dlibra/publication/15432/edition/2844)
 
-3. Ks. Jakub Fankidejski, „Utracone kościoły i kaplice w dzisiejszej dyecezyi chełmińskiej”, Pelplin 1880, s. 334–336. Książki nie oglądaliśmy, znamy ją ze słownika i z omówienia Łukasza Sikorry. [7](https://dir.icm.edu.pl/pl/Slownik_geograficzny/Tom_V/762) [6](https://poewangelicku.pl/przewodnik/dziedzictwo/de/loza-cmentarz.html)
+3. Ks. Jakub Fankidejski, „Utracone kościoły i kaplice w dzisiejszej dyecezyi chełmińskiej”, Pelplin 1880, s. 334–336. Tę książkę już przeczytaliśmy. Zostają akta, z których korzystał autor: wizytacja z 1653 roku i papiery parafii w Czarnem. [184](https://polona.pl/preview/9d91be6d-bc8e-441a-a428-af594d191155) [7](https://dir.icm.edu.pl/pl/Slownik_geograficzny/Tom_V/762) [6](https://poewangelicku.pl/przewodnik/dziedzictwo/de/loza-cmentarz.html)
 
 4. Rękopis katastru z lat 1772–1773: liczba gospodarzy i 19 wierszy „Loosen/Gotzkau”. [8](https://www.odessa3.org/collections/land/wprussia/)
 
@@ -1797,6 +1797,9 @@ Daty publikacji odróżniamy od dat opisanych wydarzeń. Przy jednostkach oznacz
 
 183. [Lista szlachty składającej hołd w 1772 roku](https://www.digitale-sammlungen.de/de/view/bsb11825837?page=60) · DE  
    Vierteljahrsschrift für Wappen-, Siegel- und Familienkunde, t. 20, 1892, s. 52, nr 119. Mocodawca: „von Manteuffel-Kielpinski, Franz, Landgerichts-Assessor von Schlochau (W.: Rogala)”. Pełnomocnik: Franz Ewald auf Elsenau. — Odczyt ze skanu · XII 2026
+
+184. [Ks. Jakub Fankidejski, Utracone kościoły i kaplice w dzisiejszej dyecezyi chełmińskiej](https://polona.pl/preview/9d91be6d-bc8e-441a-a428-af594d191155) · PL  
+   Pelplin 1880, s. 335–336, „Kościół w Łozie”. Autor powołuje się na wizytację Trebnica z 1653 roku i na akta parafii w Czarnem. — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
