@@ -236,7 +236,7 @@ Od 1 stycznia 1857 roku dwór w Łoży miał własnego oskarżyciela policyjnego
 
 ### Trzysta dwadzieścia osób pod trzydziestoma dachami
 
-Z tego samego roku pochodzi wykaz dóbr rycerskich całych Prus. Riecka podaje przy sąsiednim Geglenfelde, czyli w Wyczechach. Łoży wśród dóbr powiatu człuchowskiego nie wymienia w ogóle. Powodu nie znamy. Mogła być wtedy liczona razem z Wyczechami, ale to tylko przypuszczenie. [139](https://iiif.onb.ac.at/images/ABO/Z22511040X/00000067/full/full/0/native.jpg)
+Z 1857 roku pochodzi wykaz dóbr rycerskich całych Prus. Riecka podaje przy sąsiednim Geglenfelde, czyli w Wyczechach. Łoży wśród dóbr powiatu człuchowskiego nie wymienia w ogóle. Powodu nie znamy. Mogła być wtedy liczona razem z Wyczechami, ale to tylko przypuszczenie. [139](https://iiif.onb.ac.at/images/ABO/Z22511040X/00000067/full/full/0/native.jpg)
 
 W 1858 roku podręcznik adresowy Prus Zachodnich podaje dla wsi i dóbr razem 316 mieszkańców i właściciela Riecka. Ewangelików przypisuje do parafii w Raciniewie, katolików i pocztę do Czarnego. Stronę wcześniej stoją Wyczechy ze 161 mieszkańcami. Ich właścicielem jest „Rieck zu Lessen”. To zapewne błąd druku zamiast Loosen. Jedna rodzina miała wtedy oba sąsiednie majątki. [54](https://archive.org/details/WestPrussia-AddressBooks/Statistisch%20Topographisches%20Adress-Handbuch%20von%20Westpreussen%201858/page/n346/mode/1up)
 
@@ -405,7 +405,7 @@ Rok później zapowiedź się powtórzyła. 15 sierpnia 1898 roku miał strzela�
 
 ## 1900–1944 · Krochmalnia, młyn i telefon 134
 
-Jak dotrzeć do człowieka, który na początku XX wieku prowadził majątek w Łoży? W styczniu 1900 roku można było przeczytać o nim w gazecie z Torunia. W 1942 roku książka telefoniczna podawała przy jego nazwisku numer 134. [25](https://kpbc.umk.pl/Content/163280/PDF/KM_01427_1900_015.pdf#page=2) [41](https://archive.org/details/rtb-1-aach-berlichingen/RTB_4_Karbow-Quittainen/page/n585/mode/1up)
+Jak dotrzeć do człowieka, który na początku XX wieku prowadził majątek w Łoży? W styczniu 1900 roku można było przeczytać o nim w gazecie z Torunia. W 1942 roku książka telefoniczna podawała przy tym samym nazwisku numer 134. [25](https://kpbc.umk.pl/Content/163280/PDF/KM_01427_1900_015.pdf#page=2) [41](https://archive.org/details/rtb-1-aach-berlichingen/RTB_4_Karbow-Quittainen/page/n585/mode/1up)
 
 ### Miejsce w sejmiku po sąsiedzie z Bińcza
 
@@ -749,7 +749,7 @@ Wybierz datę, żeby przejść do odpowiedniego miejsca w kronice.
 
 **1570** — Rejestr poborowy: kościół, folwark Macieja a Walde i dwanaście osiadłych łanów. [110](https://jbc.bj.uj.edu.pl/Content/798568/NDIGDRUK048573.pdf#page=258)
 
-**1570** — Raciniewo i Wyczechy w parafii Łoża, tak samo w 1653 roku. [100](https://archive.org/details/dlibra.bibliotekaelblaska.pl.Heft74.25892327/page/n157/mode/1up)
+**1570** — Według Ernsta Bahra Raciniewo i Wyczechy należą do parafii w Łoży, tak samo w 1653 roku. [100](https://archive.org/details/dlibra.bibliotekaelblaska.pl.Heft74.25892327/page/n157/mode/1up)
 
 **13 II 1586** — Ordynacja Jakoba Tulichiusa dla Krzemieniewa i Łoży. [111](https://archive.org/details/archiv-fur-reformationsgeschichte-10/page/n382/mode/1up)
 
@@ -813,9 +813,9 @@ Wybierz datę, żeby przejść do odpowiedniego miejsca w kronice.
 
 **1876** — Pierwszy akt w zachowanej księdze zgonów sporządzono w Wyczechach. [16](https://metryki.genealodzy.pl/id5347)
 
-**1 XII 1885** — Dwie części Łoży. W 32 budynkach spisano 343 osoby. [19](https://pbc.gda.pl/dlibra/publication/11472/edition/7504)
-
 **3 III 1885** — Sąd w Czarnem wyznaczył przymusową sprzedaż gospodarstwa Augusta Scheunemanna. [173](https://www.digitale-sammlungen.de/de/view/bsb11575911?page=57)
+
+**1 XII 1885** — Dwie części Łoży. W 32 budynkach spisano 343 osoby. [19](https://pbc.gda.pl/dlibra/publication/11472/edition/7504)
 
 **1886–1887** — Nabór nauczyciela i wykaz szkoły z dwiema klasami. [20](https://pbc.gda.pl/Content/75749/Nr_022.pdf#page=8) [21](https://dlibra.bibliotekaelblaska.pl/Content/10211/PDF/34856_300.pdf#page=133)
 
@@ -851,9 +851,9 @@ Wybierz datę, żeby przejść do odpowiedniego miejsca w kronice.
 
 **1911** — Almanach umieszcza Łożę w grupie szkół z dwoma nauczycielami. [81](https://pbc.gda.pl/Content/79781/Od_17240_8_1911.pdf#page=89)
 
-**1916** — Dr von Gause w komisji odwoławczej podatku dochodowego. [63](https://archive.org/details/kpbc.umk.pl.KM_01427_1916_I_054_169620)
-
 **1914–1919** — Listy strat: 73 wpisy z Łożą, w tym 15 o zmarłych. [107](https://des.genealogy.net/eingabe-verlustlisten/search)
+
+**1916** — Dr von Gause w komisji odwoławczej podatku dochodowego. [63](https://archive.org/details/kpbc.umk.pl.KM_01427_1916_I_054_169620)
 
 **1922** — Tassilo von Gause z Zawaddy w towarzystwie dendrologicznym. [106](https://archive.org/details/mitteilungenderd3133deut/page/n839/mode/1up)
 
@@ -861,9 +861,9 @@ Wybierz datę, żeby przejść do odpowiedniego miejsca w kronice.
 
 **1 V 1927** — W szkole było 18 chłopców i 39 dziewcząt. [82](https://archive.org/details/dlibra.bibliotekaelblaska.pl.KD.2791.2_300.1137143112)
 
-**30 IX 1928** — Administracyjne połączenie wsi i obszaru dworskiego. [15](https://www.territorial.de/pommern/schlocha/loosen.htm)
-
 **1 III 1928** — Do Łoży można zadzwonić z Krakowa. [174](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS001737_1928_058/page/n12/mode/1up)
+
+**30 IX 1928** — Administracyjne połączenie wsi i obszaru dworskiego. [15](https://www.territorial.de/pommern/schlocha/loosen.htm)
 
 **1935** — Uzupełnienia arkusza Ruthenberg z Łożą na północy. [37](https://www.deutschefotothek.de/documents/obj/71052489/df_dk_0010001_2368)
 
@@ -1205,7 +1205,7 @@ Bis 1830 kam der katholische Pfarrer aus Hammerstein gewöhnlich jeden dritten S
 
 1910 lebten 147 Menschen in der Landgemeinde und 161 im Gutsbezirk. Am 30. September 1928 wurde der Gutsbezirk in die Landgemeinde eingegliedert. Für die Familienforschung sind die evangelischen Kirchspiele Elsenau und Ruthenberg, die katholische Pfarrei Hammerstein und das Standesamt Loosen wichtige Anlaufstellen. Im Juni 1890 brannte das Herrenhaus des Ritterguts ab. Besitzer war damals der Berliner Ratsmaurermeister Gause. [57](https://archive.org/details/dlibra.bibliotekaelblaska.pl.136.9427811) [54](https://archive.org/details/WestPrussia-AddressBooks/Statistisch%20Topographisches%20Adress-Handbuch%20von%20Westpreussen%201858/page/n346/mode/1up) [30](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3) [15](https://www.territorial.de/pommern/schlocha/loosen.htm) [33](https://www.wbc.poznan.pl/dlibra/publication/edition/126785) [17](https://westpreussen.de/pages/forschungshilfen/standesamtsregister/quellen.php?ID=354)
 
-1570 und 1653 gehörten auch Ruthenberg und Geglenfelde zur Pfarrei Loosen. Am 20. August 1908 wurde die Erhebung des Gutsherrn Max Gause in den preußischen Adelsstand bekannt gegeben. In den deutschen Verlustlisten von 1914 bis 1919 gibt es 73 Einträge zu Loosen, fünfzehn davon betreffen Gefallene und Verstorbene. [100](https://archive.org/details/dlibra.bibliotekaelblaska.pl.Heft74.25892327/page/n157/mode/1up) [94](https://archive.org/details/archiv-fur-stamm-und-wappenkunde-10-r-11-r/page/n31/mode/1up) [107](https://des.genealogy.net/eingabe-verlustlisten/search)
+Nach Ernst Bahr gehörten 1570 und 1653 auch Ruthenberg und Geglenfelde zur Pfarrei Loosen. Am 20. August 1908 wurde die Erhebung des Gutsherrn Max Gause in den preußischen Adelsstand bekannt gegeben. In den deutschen Verlustlisten von 1914 bis 1919 gibt es 73 Einträge zu Loosen, fünfzehn davon betreffen Gefallene und Verstorbene. [100](https://archive.org/details/dlibra.bibliotekaelblaska.pl.Heft74.25892327/page/n157/mode/1up) [94](https://archive.org/details/archiv-fur-stamm-und-wappenkunde-10-r-11-r/page/n31/mode/1up) [107](https://des.genealogy.net/eingabe-verlustlisten/search)
 
 Nach dem Zweiten Weltkrieg kam Loosen zu Polen. Flucht, Vertreibung und Neuansiedlung veränderten die Bevölkerung der Region. 1948 war Łoża der Name einer Landgemeinde mit Sitz in Biskupnica. Heute bilden Łoża und Wyczechy ein gemeinsames Sołectwo. [42](https://www.szukajwarchiwach.gov.pl/de/zespol/-/zespol/68299) [43](https://www.szukajwarchiwach.gov.pl/zespol/-/zespol/76970) [45](https://jbc.bj.uj.edu.pl/Content/673456/0014_NDIGCZAS038538_106406120.pdf#page=18) [49](https://rada.czarne.pl/pliki/czarne/zalaczniki/340/protokol-z-obrad-xvii-sesji-rm-w-czarnem.pdf#page=5)
 
