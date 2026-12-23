@@ -574,6 +574,8 @@ W tym samym wykazie znalazły się odprawa towarowa stacji w Domisławiu pod num
 
 Pod numerem 127 figuruje burmistrz Kollin, pod 128 Herbert Grothe z Mackensenmühle. Nazwisko młynarza łączy tę książkę z wykazem z 1906 roku, w którym młyn prowadził Gustav Groth. Własną centralę Loosen miało już około 1914 roku. W ówczesnym spisie numer 1 miał dr von Gause, a numer 2 von Münchow, właściciel dóbr Gotzkau, czyli Gockowa. Dalej byli bracia Meyer z Richenwalde, zarząd dóbr von Kocha i mleczarnia w Raciniewie oraz ekspedycja towarowa w Domisławiu. [41](https://archive.org/details/rtb-1-aach-berlichingen/RTB_4_Karbow-Quittainen/page/n585/mode/1up) [61](https://archive.org/details/Posen/1906%20Deutsches%20Reichs%20Adre%C3%9Fbuch%20Pommern%2C%20Posen%2C%20Ostpreu%C3%9Fen%2C%20Westpreu%C3%9Fen) [62](https://archive.org/details/dlibra.bibliotekaelblaska.pl.35204_cz-b_300.46641610)
 
+W 1928 roku Łoża trafiła do krakowskiej gazety. Od 1 marca można było z Krakowa zadzwonić do ponad trzydziestu nowych miejscowości w Niemczech. Na liście jest „Loosen Kr. Schlochau”, a także Bińcze i Domisław. [174](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS001737_1928_058/page/n12/mode/1up)
+
 ## 1945–2026 · Gmina Łoża z siedzibą w Biskupnicy
 
 W sierpniu 1948 roku mieszkańcy mogli przeczytać w dzienniku wojewódzkim, że Łoża jest zarazem wsią, gromadą i gminą. Kto jednak chciał załatwić sprawę w siedzibie gminy, musiał pojechać do Biskupnicy. Obwieszczenie nosi datę 1 lipca, numer dziennika wyszedł 5 sierpnia. [45](https://jbc.bj.uj.edu.pl/Content/673456/0014_NDIGCZAS038538_106406120.pdf#page=18)
@@ -860,6 +862,8 @@ Wybierz datę, żeby przejść do odpowiedniego miejsca w kronice.
 **1 V 1927** — W szkole było 18 chłopców i 39 dziewcząt. [82](https://archive.org/details/dlibra.bibliotekaelblaska.pl.KD.2791.2_300.1137143112)
 
 **30 IX 1928** — Administracyjne połączenie wsi i obszaru dworskiego. [15](https://www.territorial.de/pommern/schlocha/loosen.htm)
+
+**1 III 1928** — Do Łoży można zadzwonić z Krakowa. [174](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS001737_1928_058/page/n12/mode/1up)
 
 **1935** — Uzupełnienia arkusza Ruthenberg z Łożą na północy. [37](https://www.deutschefotothek.de/documents/obj/71052489/df_dk_0010001_2368)
 
@@ -1729,6 +1733,9 @@ Daty publikacji odróżniamy od dat opisanych wydarzeń. Przy jednostkach oznacz
 
 173. [Amtsblatt Marienwerder, 1885, s. 13](https://www.digitale-sammlungen.de/de/view/bsb11575911?page=57) · DE  
    Poz. 102: przymusowa sprzedaż gospodarstwa handlarza bydła Augusta Scheunemanna w Łoży. — Odczyt ze skanu · XII 2026
+
+174. [„Ruch telefoniczny z Niemcami”, „Nowy Dziennik” (Kraków) z 27 II 1928 r.](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS001737_1928_058/page/n12/mode/1up) · PL  
+   S. 13. Lista miejscowości, z którymi Kraków dostaje połączenie od 1 marca, między innymi Bärenwalde, Domslaff i Loosen. — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 

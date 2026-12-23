@@ -10,7 +10,7 @@ Rozpakuj ZIP obok lokalnego repozytorium. Otwórz Claude Code w repozytorium Ło
 
 ## Zawartość wydania
 
-- Sześć części kroniki, 48 pozycji w czytelni, 173 wpisów bibliografii (stan z 22 grudnia 2026 roku, po uzupełnieniu wiadomości o parafii, okręgu i rodzinie Gause). Źródła 1–77 zachowały numery. Zachowano wszystkie dotychczasowe adresy sekcji oraz oryginalne grafiki. Sześć nowych plików JPG to pełne strony wydawnictw. W tekście wyświetlane są też fragmenty tych stron.
+- Sześć części kroniki, 48 pozycji w czytelni, 174 wpisów bibliografii (stan z 22 grudnia 2026 roku, po uzupełnieniu wiadomości o parafii, okręgu i rodzinie Gause). Źródła 1–77 zachowały numery. Zachowano wszystkie dotychczasowe adresy sekcji oraz oryginalne grafiki. Sześć nowych plików JPG to pełne strony wydawnictw. W tekście wyświetlane są też fragmenty tych stron.
 - Opowieść liczy 16 rozdziałów, prolog i epilog, około 5600 słów. Przy tempie 190–215 słów na minutę daje to około 25–30 minut cichej lektury. Opowieści można też posłuchać: odtwarzacz na stronie czyta nagrania z katalogu `audio/` (18 plików); po zmianie tekstu rozdziału jego nagranie trzeba wykonać ponownie.
 - Dwie mapy. Przy schemacie okolicy jest fragment dawnego arkusza z czterema punktami. W czytelni można powiększyć go bez oznaczeń. Działa wyszukiwanie w kronice pod Ctrl+K lub Cmd+K, osobno w źródłach po numerze, fragmencie opisu albo roku.
 
