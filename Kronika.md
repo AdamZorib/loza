@@ -95,7 +95,7 @@ Dwa wpisy z końca XVI wieku w omówieniu słupskich ordynacji. Krzemieniewo wys
 
 Zaledwie pokolenie później ślad miejscowej świątyni prowadzi do źródeł katolickich. W 1617 roku arcybiskup Gembicki uwzględnił ją wśród dziewiętnastu kościołów nowego dekanatu w Czarnem. Nie zachowała się w tych wzmiankach odpowiedź na pytanie, czy obie wspólnoty korzystały kolejno z tego samego budynku. [6](https://poewangelicku.pl/przewodnik/dziedzictwo/de/loza-cmentarz.html)
 
-Historyk Lech Łbik uważa, że kościół w Łoży zbudowali luteranie. Zalicza go do osiemnastu nowych kościołów ewangelickich, które powstały w powiecie w drugiej połowie XVI wieku. Cztery z nich, w tym łoski, przejęli w XVII wieku katolicy. [159](https://archive.org/details/kpbc.umk.pl.EOD_OPEN_010_13_242955/page/n68/mode/1up)
+Historyk Lech Łbik uważa, że kościół w Łoży zbudowali luteranie. Zalicza go do osiemnastu nowych kościołów ewangelickich, które powstały w powiecie w drugiej połowie XVI wieku. Cztery z nich, w tym łoski, przejęli w XVII wieku katolicy. Tak samo sądził w 1925 roku ksiądz Paweł Panske, który badał reformację w okolicy. Dowodu dla samej Łoży Panske nie podał. [186](https://polona.pl/preview/1ea2c11f-f62a-484f-9037-7c07e0f70cb3) [159](https://archive.org/details/kpbc.umk.pl.EOD_OPEN_010_13_242955/page/n68/mode/1up)
 
 ### Kiedy Łoża miała własną parafię
 
@@ -303,6 +303,8 @@ Jeden z ośmiu domów w dobrach znajdował się w folwarku Grünhof. Mieszkało 
 ### Dlaczego trzydzieści dwa domy to sześćdziesiąt gospodarstw?
 
 W 1885 roku we wsi stały 24 domy, a gospodarstw domowych było 39. W dobrach było ich 21 w ośmiu domach. W jednym domu mieszkało więc zwykle kilka rodzin. We wsi wypadało średnio ponad dziewięć osób na dom, w dobrach ponad piętnaście. Jak wyglądały te mieszkania, spis nie podaje. [19](https://pbc.gda.pl/dlibra/publication/11472/edition/7504)
+
+Pięć lat później we wsi było już tylko 180 osób, o czterdzieści mniej. W dobrach ubyły cztery, zostało 119. Gdzie wyjechali, spis nie mówi. Ani we wsi, ani przy dworze nie zapisano żadnego katolika. We wsi mieszkało czworo Żydów. [185](https://polona.pl/preview/84e3a6fc-bc58-47f0-b424-81021bd988c4)
 
 ![Wieś pod numerem 52](assets/spis160.jpg)
 
@@ -854,6 +856,8 @@ Wybierz datę, żeby przejść do odpowiedniego miejsca w kronice.
 **11 VI 1890** — Nocny pożar dworu. Właścicielem jest berliński mistrz murarski Gause. [57](https://archive.org/details/dlibra.bibliotekaelblaska.pl.136.9427811)
 
 **1890** — Książka o robotnikach sezonowych: z Łoży trzy osoby wyjeżdżają „na saksy”. [182](https://www.digitale-sammlungen.de/de/view/bsb11481299?page=275)
+
+**1 XII 1890** — Spis: 180 osób we wsi i 119 w dobrach. Przez pięć lat wieś straciła czterdziestu mieszkańców. [185](https://polona.pl/preview/84e3a6fc-bc58-47f0-b424-81021bd988c4)
 
 **1892** — Ogłoszenie w sprawie miejsca pobytu Louisa Sommera. [23](https://pbc.gda.pl/Content/73369/Nr_041.pdf#page=1)
 
@@ -1800,6 +1804,12 @@ Daty publikacji odróżniamy od dat opisanych wydarzeń. Przy jednostkach oznacz
 
 184. [Ks. Jakub Fankidejski, Utracone kościoły i kaplice w dzisiejszej dyecezyi chełmińskiej](https://polona.pl/preview/9d91be6d-bc8e-441a-a428-af594d191155) · PL  
    Pelplin 1880, s. 335–336, „Kościół w Łozie”. Autor powołuje się na wizytację Trebnica z 1653 roku i na akta parafii w Czarnem. — Odczyt ze skanu · XII 2026
+
+185. [Stefan Ramułt, Statystyka ludności kaszubskiej](https://polona.pl/preview/84e3a6fc-bc58-47f0-b424-81021bd988c4) · PL  
+   Kraków 1899, s. 173 i 182. Łoza (Loosen), wieś i obwód dworski. Liczby ze spisu z 1 grudnia 1890 roku. — Odczyt ze skanu · XII 2026
+
+186. [Ks. Paweł Panske, Chojnice i Człuchowo w czasach tak zwanej reformacji](https://polona.pl/preview/1ea2c11f-f62a-484f-9037-7c07e0f70cb3) · PL  
+   1925, s. 22–23. Autor nie podaje dowodów dla poszczególnych wsi. — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
