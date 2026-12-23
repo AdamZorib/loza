@@ -95,7 +95,7 @@ Dwa wpisy z końca XVI wieku w omówieniu słupskich ordynacji. Krzemieniewo wys
 
 Zaledwie pokolenie później ślad miejscowej świątyni prowadzi do źródeł katolickich. W 1617 roku arcybiskup Gembicki uwzględnił ją wśród dziewiętnastu kościołów nowego dekanatu w Czarnem. Nie zachowała się w tych wzmiankach odpowiedź na pytanie, czy obie wspólnoty korzystały kolejno z tego samego budynku. [6](https://poewangelicku.pl/przewodnik/dziedzictwo/de/loza-cmentarz.html)
 
-Historyk Lech Łbik uważa, że kościół w Łoży zbudowali luteranie. Zalicza go do osiemnastu nowych kościołów ewangelickich, które powstały w powiecie w drugiej połowie XVI wieku. Cztery z nich, w tym łoski, przejęli w XVII wieku katolicy. Tak samo sądził w 1925 roku ksiądz Paweł Panske, który badał reformację w okolicy. Dowodu dla samej Łoży Panske nie podał. [186](https://polona.pl/preview/1ea2c11f-f62a-484f-9037-7c07e0f70cb3) [159](https://archive.org/details/kpbc.umk.pl.EOD_OPEN_010_13_242955/page/n68/mode/1up)
+Historyk Lech Łbik uważa, że kościół w Łoży zbudowali luteranie. Zalicza go do osiemnastu nowych kościołów ewangelickich, które powstały w powiecie w drugiej połowie XVI wieku. Cztery z nich, w tym łoski, przejęli w XVII wieku katolicy. Tak samo sądził w 1925 roku ksiądz Paweł Panske, który badał reformację w okolicy. Dowodu dla samej Łoży Panske nie podał. [186](https://polona.pl/preview/1ea2c11f-f62a-484f-9037-7c07e0f70cb3) Pasuje do tego jednak milczenie przywileju z 1360 roku. Ksiądz Stanisław Kujot zauważył w 1903 roku, że nie ma w nim ani słowa o kościele. [187](https://polona.pl/preview/0a632ebf-f34e-430a-9ec3-66e1595dda70) [159](https://archive.org/details/kpbc.umk.pl.EOD_OPEN_010_13_242955/page/n68/mode/1up)
 
 ### Kiedy Łoża miała własną parafię
 
@@ -648,6 +648,8 @@ Latem 1947 roku wojewoda podzielił powiat na cztery okręgi kominiarskie. Łoż
 W sierpniu 1948 roku powiatowi człuchowskiemu przydzielono 200 koni z Danii. Miały trafić na kredyt do najbiedniejszych rolników, którzy nie mieli konia i objęli gospodarstwo w tym samym roku. Koń kosztował od 78 650 do 133 650 złotych. Przy odbiorze rolnik wpłacał 25 000, a resztę spłacał przez trzy lata. Czy któryś z tych koni trafił do Łoży, nie wiemy. [164](https://archive.org/details/jbc.bj.uj.edu.pl.0017_NDIGCZAS038538_106406124/page/n2/mode/1up)
 
 Na początku 1949 roku Łoża figuruje w wykazie trzyletnich szkół przysposobienia rolniczego. Z tej samej gminy wymieniono też Biskupnicę i Olszanowo. Liczby uczniów wykaz nie podaje. [119](https://archive.org/details/jbc.bj.uj.edu.pl.0003_NDIGCZAS038538_106406145/page/n3/mode/1up)
+
+Poczty we wsi już nie było. W spisie placówek z 1 stycznia 1948 roku Łoży brakuje. Najbliższe agencje działały w Biskupnicy, Bińczu i Domisławiu. [188](https://polona.pl/preview/0cff07c3-a387-443b-a4b5-32fe16f303d0)
 
 Majątek Zielonka, dawny Grünhof, wkrótce zmienił nazwę. Od stycznia 1950 roku urzędowo nazywał się Przyjezierze. [120](https://archive.org/details/jbc.bj.uj.edu.pl.0012_NDIGCZAS038538_106406183/page/n2/mode/1up)
 
@@ -1810,6 +1812,12 @@ Daty publikacji odróżniamy od dat opisanych wydarzeń. Przy jednostkach oznacz
 
 186. [Ks. Paweł Panske, Chojnice i Człuchowo w czasach tak zwanej reformacji](https://polona.pl/preview/1ea2c11f-f62a-484f-9037-7c07e0f70cb3) · PL  
    1925, s. 22–23. Autor nie podaje dowodów dla poszczególnych wsi. — Odczyt ze skanu · XII 2026
+
+187. [Ks. Stanisław Kujot, Kto założył parafie w dzisiejszej dyecezyi chełmińskiej?, cz. 1](https://polona.pl/preview/0a632ebf-f34e-430a-9ec3-66e1595dda70) · PL  
+   1903, s. 313–314. Łoza, przywilej z 1360 roku i wizytacja z 1653 roku. — Odczyt ze skanu · XII 2026
+
+188. [Spis placówek pocztowo-telekomunikacyjnych, Dyrekcja Okręgu Poczt i Telegrafów w Szczecinie, stan z 1 stycznia 1948 roku](https://polona.pl/preview/0cff07c3-a387-443b-a4b5-32fe16f303d0) · PL  
+   S. 32–33, obwód Człuchów. Łoży wśród agencji nie ma. — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
