@@ -218,7 +218,9 @@ Pozycja 2986. W kolumnie zwierzchności Geglenfelde, czyli Wyczechy. Dalej fili
 
 ### Trzysta dwadzieścia osób pod trzydziestoma dachami
 
-Szkoła w Łoży działała już w 1843 roku. 8 stycznia władze w Kwidzynie publicznie pochwaliły nauczyciela Ulricha z Łoży. Założył szkółkę drzew i sadził szlachetne gatunki drzew. Razem z nim wyróżniono Haßa z Czarnego. Ulrich jest najstarszym nauczycielem z Łoży, którego nazwisko znamy. [150](https://www.digitale-sammlungen.de/de/view/bsb10014915?page=58)
+W 1823 roku w Królewcu po raz pierwszy wydrukowano kronikę Prus z czasów krzyżackich, którą przypisywano Janowi z Pusilii. Na początku książki jest lista tych, którzy ją zamówili. Obok uczonych i urzędników stoi na niej kilkadziesiąt wiejskich szkół, a wśród nich „Die Dorfschule zu Loosen”. To najstarszy znany nam ślad szkoły w Łoży. Kto zdecydował o zakupie i kto za niego zapłacił, lista nie podaje. [172](https://www.digitale-sammlungen.de/de/view/bsb10013540?page=36)
+
+8 stycznia 1843 roku władze w Kwidzynie publicznie pochwaliły nauczyciela Ulricha z Łoży. Założył szkółkę drzew i sadził szlachetne gatunki drzew. Razem z nim wyróżniono Haßa z Czarnego. Ulrich jest najstarszym nauczycielem z Łoży, którego nazwisko znamy. [150](https://www.digitale-sammlungen.de/de/view/bsb10014915?page=58)
 
 Dwór miał też własny sąd. W 1845 roku sędzią był Knoch, radca z Czarnego. Jesienią tego roku sąd wystawił na licytację gospodarstwo numer 12, należące do spadkobierców Joachima Christiana Pankowa. Liczyło 60 mórg i 121 prętów, czyli około 15 hektarów. Wyceniono je na 615 talarów i 15 srebrnych groszy. Sprzedaż miała się odbyć w Łoży 6 lutego 1846 roku. Wyniku nie znamy. [115](https://archive.org/details/bub_gb_i8oDAAAAcAAJ/page/n140/mode/1up) [114](https://archive.org/details/bub_gb_i8oDAAAAcAAJ/page/n717/mode/1up)
 
@@ -766,6 +768,8 @@ Wybierz datę, żeby przejść do odpowiedniego miejsca w kronice.
 **1822** — Słownik Mützella i Kruga: wieś szlachecka, filia Czarnego, 46 osób. [101](https://archive.org/details/10000947bsb/page/n133/mode/1up)
 
 **7 X 1823** — W Niewiesczynie wyprzedaż rzeczy po landracie Gerdesie, właścicielu Łoży. [147](https://www.digitale-sammlungen.de/de/view/bsb10014897?page=341)
+
+**1823** — Wiejska szkoła zamawia drukowaną kronikę Prus. [172](https://www.digitale-sammlungen.de/de/view/bsb10013540?page=36)
 
 **16 V 1825** — Licytacja dzierżawy Łoży i Wyczech ze spadku po landracie Gerdesie. [146](https://www.digitale-sammlungen.de/de/view/bsb10014899?page=265)
 
@@ -1711,6 +1715,9 @@ Daty publikacji odróżniamy od dat opisanych wydarzeń. Przy jednostkach oznacz
 
 171. [Die Deutschen östlich von Oder und Neiße 1945–1950, t. 3, 2004](https://www.digitale-sammlungen.de/de/view/bsb00139625?page=520) · DE  
    S. 512, dokument 232: plan wysiedleń z 12 marca 1947 r. Odczyt ze skanu. — Odczyt ze skanu · XII 2026
+
+172. [Jahrbücher Johannes Lindenblatts oder Chronik Johannes von der Pusilie, Königsberg 1823](https://www.digitale-sammlungen.de/de/view/bsb10013540?page=36) · DE  
+   S. XXX, lista zamawiających: „Die Dorfschule zu Loosen”. Odczyt ze skanu. — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
