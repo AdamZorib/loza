@@ -582,6 +582,12 @@ W 1928 roku Łoża trafiła do krakowskiej gazety. Od 1 marca można było z Kra
 
 W sierpniu 1948 roku mieszkańcy mogli przeczytać w dzienniku wojewódzkim, że Łoża jest zarazem wsią, gromadą i gminą. Kto jednak chciał załatwić sprawę w siedzibie gminy, musiał pojechać do Biskupnicy. Obwieszczenie nosi datę 1 lipca, numer dziennika wyszedł 5 sierpnia. [45](https://jbc.bj.uj.edu.pl/Content/673456/0014_NDIGCZAS038538_106406120.pdf#page=18)
 
+### 25 lutego 1945 roku
+
+24 lutego 1945 roku radziecka 19. Armia uderzyła od południa. Następnego dnia o jedenastej do walki weszły czołgi 3. Gwardyjskiego Korpusu Pancernego. [178](http://militera.lib.ru/h/zavialov_kalyadin/04.html) Historyk Tomasz Gliniecki pisze, że tego dnia korpus zdobył Olszanowo i Łożę. [177](https://www.onet.pl/kultura/bellona/gdansk-gdynia-1945-fragment-ksiazki-z-serii-historyczne-bitwy/g2elp1d,30bc1058)
+
+Studium radzieckich wojskowych z 1960 roku o Łoży nie wspomina. Podaje, że o czternastej czołówki stały na linii od Olszanowa do majątku w Biernatce. Z Olszanowa do Łoży są cztery kilometry. Czy we wsi strzelano, ile domów ucierpiało i kto z mieszkańców został, nie wiemy. [178](http://militera.lib.ru/h/zavialov_kalyadin/04.html)
+
 ### Rodziny po obu stronach granicy
 
 Rok 1945 przyniósł zmianę granicy i niemal całkowitą zmianę życia na ziemi człuchowskiej. Część niemieckich mieszkańców uciekła w czasie wojny, kolejnych wysiedlono po jej zakończeniu. Do wsi w powiecie przyjeżdżały polskie rodziny. W dokumentach urzędu w Człuchowie obok siebie występują informacje o wyjazdach ludności niemieckiej, wykazy przybyłych i zestawienia dostępnych gospodarstw. [42](https://www.szukajwarchiwach.gov.pl/de/zespol/-/zespol/68299)
@@ -877,6 +883,8 @@ Wybierz datę, żeby przejść do odpowiedniego miejsca w kronice.
 
 **1942** — Książka telefoniczna podaje 19 pozycji dla Łoży i okolicy. [41](https://archive.org/details/rtb-1-aach-berlichingen/RTB_4_Karbow-Quittainen/page/n585/mode/1up)
 
+**25 II 1945** — Radziecki korpus pancerny zajmuje Olszanowo i Łożę. [177](https://www.onet.pl/kultura/bellona/gdansk-gdynia-1945-fragment-ksiazki-z-serii-historyczne-bitwy/g2elp1d,30bc1058)
+
 **1946–1954** — Z tego okresu pochodzą zachowane akta gminy wiejskiej Łoża. [43](https://www.szukajwarchiwach.gov.pl/zespol/-/zespol/76970)
 
 **6 III 1947** — Urząd wojewódzki ogłasza nazwę Łojża. [64](https://archive.org/details/jbc.bj.uj.edu.pl.0007_NDIGCZAS038538_106406087)
@@ -1135,7 +1143,7 @@ Tych rzeczy nie udało się ustalić albo znamy je tylko z drugiej ręki. Każda
 
 8. Teczki kościoła z lat 1821–1839 w Pile: kiedy naprawdę zawaliła się ściana i kto odmówił naprawy. [13](https://www.szukajwarchiwach.gov.pl/seria?_Seria_cur=4&_Seria_delta=200&_Seria_id_serii=486237&_Seria_nameofjsp=jednostki&_Seria_resetCur=false&p_p_id=Seria&p_p_lifecycle=0&p_p_mode=view&p_p_state=normal) [76](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34892_300.232454812/page/n270/mode/1up)
 
-9. Luty 1945 roku. Dwie publikacje znane nam tylko z tekstu rozpoznanego maszynowo podają zajęcie Olszanowa i Łoży 25 lutego. O walkach w samej wsi nic nie znaleźliśmy. Walki w sąsiedztwie opisuje Kronika Bińcza. [77](https://adamzorib.github.io/bincze/)
+9. Luty 1945 roku. Tomasz Gliniecki podaje zdobycie Olszanowa i Łoży 25 lutego. O walkach w samej wsi nic nie znaleźliśmy. Walki w sąsiedztwie opisuje Kronika Bińcza. [77](https://adamzorib.github.io/bincze/)
 
 10. Akta gminy Łoża z lat 1946–1954 w Słupsku: nazwa wsi sprzed marca 1947 roku, urzędy w pałacu, osadnicy. [43](https://www.szukajwarchiwach.gov.pl/zespol/-/zespol/76970) [64](https://archive.org/details/jbc.bj.uj.edu.pl.0007_NDIGCZAS038538_106406087)
 
@@ -1748,6 +1756,12 @@ Daty publikacji odróżniamy od dat opisanych wydarzeń. Przy jednostkach oznacz
 
 176. [Jerzy Szwankowski, Reprezentacja okręgu wyborczego Południowe Pomorze w Izbie Panów, „Zeszyty Chojnickie” 41, 2025](https://miastochojnice.pl/zeszyty-chojnickie/pdfs/zeszyty-chojnickie-41.pdf#page=45) · PL  
    S. 44, załącznik 1, poz. 17: „Łoża, Dr Max Gause, 906,47 ha, 7 500 marek”. Rubryka „Od kiedy w posiadaniu rodziny” jest pusta. — Odczyt ze skanu · XII 2026
+
+177. [Tomasz Gliniecki, Gdańsk–Gdynia 1945 — seria „Historyczne Bitwy”, fragment rozdziału 4](https://www.onet.pl/kultura/bellona/gdansk-gdynia-1945-fragment-ksiazki-z-serii-historyczne-bitwy/g2elp1d,30bc1058) · PL  
+   Fragment ogłoszony przez wydawcę w serwisie Onet 14 IV 2026. „3. Korpus Pancerny Gwardii, który zdobył Olszanowo i Łozę”, pod datą 25 II 1945. — Sprawdzono ze źródłem · XII 2026
+
+178. [A. S. Zawjałow, T. J. Kaladin, Wostoczno-Pomieranskaja nastupatielnaja opieracyja sowietskich wojsk](http://militera.lib.ru/h/zavialov_kalyadin/04.html) · PL  
+   Moskwa 1960, rozdział 4, s. 112–113. Studium sztabowe w języku rosyjskim. Łoży nie wymienia, podaje linię Olszanowo – majątek Biernatka. — Sprawdzono ze źródłem · XII 2026
 
 ## O opracowaniu
 
