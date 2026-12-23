@@ -278,6 +278,8 @@ Na pierwszej karcie księgi zgonów z 1876 roku ktoś starannie wpisał nazwę m
 
 Okręgiem kierowali kolejno ludzie z różnych majątków. W 1874 roku był to Rieck z Wyczech, od października 1887 roku Wilkens z Bińcza. [15](https://www.territorial.de/pommern/schlocha/loosen.htm) W grudniu 1890 roku zastępcą naczelnika został Metzing, prywatny leśniczy z Bińcza. Pół roku później był nim Fink, właściciel dóbr Rittersberg, dzisiejszego Grodziska. W styczniu 1894 roku naczelnikiem mianowano barona von der Goltza, [właściciela dóbr w Bińczu](https://adamzorib.github.io/bincze/#swinie96). W maju 1897 roku ogłoszono Finka naczelnikiem. Wykaz okręgu podaje go jeszcze przy kadencjach od 1903 i 1909 roku. [104](https://archive.org/details/pbc.gda.pl.Nr_19_76402/page/n7/mode/1up) [15](https://www.territorial.de/pommern/schlocha/loosen.htm)
 
+Zastępcą Wilkensa został w październiku 1887 roku von Münchow, rotmistrz w stanie spoczynku. [207](https://bibliotekacyfrowa.eu/Content/84393/90201.pdf#page=2) To najpewniej ktoś z rodziny właścicieli Gockowa, którzy około 1914 roku mieli telefon w centrali Loosen.
+
 Równolegle w źródłach pojawia się *Standesamt Loosen*. To urząd stanu cywilnego. Pod jego nazwą przechowuje się księgi obejmujące rodziny z kilku miejscowości. Miejsca sporządzenia aktu, zamieszkania zgłaszającego i samego zdarzenia mogą się różnić. Dlatego w odpisie rodzinnym warto zanotować każde z nich. [17](https://westpreussen.de/pages/forschungshilfen/standesamtsregister/quellen.php?ID=354) [16](https://metryki.genealodzy.pl/id5347) [34](https://agoff.de/?p=94682)
 
 ![Geglenfelde w księdze urzędu Loosen](assets/metryka.webp)
@@ -345,6 +347,10 @@ Rok później w wykazie Bernharda Pompeckiego szkoła ma **dwie klasy, dwa etaty
 Numer 32 w wykazie szkół. Hauptlehrer oznacza głównego nauczyciela. Dalej, przy drugim stanowisku, brakuje nazwiska. [21](https://dlibra.bibliotekaelblaska.pl/Content/10211/PDF/34856_300.pdf#page=133)
 
 Patronem szkoły był według wykazu właściciel dóbr Rieck z Loosen, a szkolnym inspektorem na miejscu pastor Dieckmann z Olszanowa. Wpis o patronie budzi pytanie. Rieck z Wyczech zmarł przed listopadem 1884 roku, a w 1885 roku dobra w Łoży miała Charlotte Rieck. Wykaz mógł powtórzyć starsze dane albo wymienić innego członka rodziny. Nabór z 1886 roku i zapis z 1887 roku pokazują kłopot z obsadą drugiego stanowiska w dwóch różnych chwilach. Ktoś mógł w międzyczasie przyjąć tę pracę i odejść. Nie wiemy również, z których wsi przychodziły wszystkie dzieci. [21](https://dlibra.bibliotekaelblaska.pl/Content/10211/PDF/34856_300.pdf#page=133) [20](https://pbc.gda.pl/Content/75749/Nr_022.pdf#page=8) [18](https://pbc.gda.pl/Content/76306/Nr_48.pdf#page=2) [55](https://archive.org/details/17524144128888bsb-11654085)
+
+30 października 1887 roku do Łoży przyjechali nauczyciele z okolicznych wsi. Odbyło się tu pierwsze zebranie ich nowego towarzystwa. Nazwali je wędrownym, bo za każdym razem miało się spotykać gdzie indziej. Na drugie zebranie wybrano Rzeczenicę. [205](https://bibliotekacyfrowa.eu/Content/84423/90220.pdf#page=2)
+
+Dwa lata później, 16 listopada 1889 roku, nauczyciele spotkali się w Łoży znowu. Gospodarzem był Boltze. Mówił o tym, jak szkoła uczy miłości do ojczyzny. Uczył tu najpewniej na drugim stanowisku, które w 1887 roku było wolne. Potem rozmawiano o pieniądzach. Planowano kasę z rentami dla wdów po nauczycielach, ale składkę 10 marek rocznie uznano za zbyt wysoką. Pięć osób miało też na próbę zamówić razem towary kolonialne, takie jak kawa czy cukier, żeby sprawdzić, czy warto założyć spółdzielnię. [206](https://bibliotekacyfrowa.eu/Content/85227/92151.pdf#page=2)
 
 > **Dwa pytania do archiwum**  
 > Ile zarabiał nauczyciel i kto uczył po Krammie? W Pile pod numerem 5629 skatalogowano dokumenty uposażenia z lat 1868–1907. Sąsiednia jednostka 5628 obejmuje sprawy nauczania i personelu z lat 1901–1942. Pod numerem 5630 znajdziemy ciąg dalszy spraw płacowych z lat 1907–1922, z materiałem datowanym też na rok 1883. [22](https://www.szukajwarchiwach.gov.pl/seria?_Seria_cur=27&_Seria_delta=100&_Seria_id_serii=486204&_Seria_nameofjsp=jednostki&_Seria_resetCur=false&p_p_id=Seria&p_p_lifecycle=0&p_p_mode=view&p_p_state=normal)
@@ -651,6 +657,8 @@ W sierpniu 1948 roku powiatowi człuchowskiemu przydzielono 200 koni z Danii. Mi
 
 Na początku 1949 roku Łoża figuruje w wykazie trzyletnich szkół przysposobienia rolniczego. Z tej samej gminy wymieniono też Biskupnicę i Olszanowo. Liczby uczniów wykaz nie podaje. [119](https://archive.org/details/jbc.bj.uj.edu.pl.0003_NDIGCZAS038538_106406145/page/n3/mode/1up)
 
+Znamy nazwisko nauczycielki, która urządzała w Łoży polską szkołę. Była to Tekla Zawrotiuk. Potem zorganizowała ośmioklasową szkołę w Biskupnicy i tam uczyła. W listopadzie 1967 roku, z okazji Dnia Nauczyciela, dostała Krzyż Kawalerski Orderu Odrodzenia Polski. W którym roku zaczynała w Łoży, gazeta nie podała. [192](https://bibliotekacyfrowa.eu/Content/66994/PDF/72807.pdf#page=3)
+
 Poczty we wsi już nie było. W spisie placówek z 1 stycznia 1948 roku Łoży brakuje. Najbliższe agencje działały w Biskupnicy, Bińczu i Domisławiu. [188](https://polona.pl/preview/0cff07c3-a387-443b-a4b5-32fe16f303d0)
 
 Majątek Zielonka, dawny Grünhof, wkrótce zmienił nazwę. Od stycznia 1950 roku urzędowo nazywał się Przyjezierze. [120](https://archive.org/details/jbc.bj.uj.edu.pl.0012_NDIGCZAS038538_106406183/page/n2/mode/1up)
@@ -668,6 +676,10 @@ Punkt 3 wylicza pięć dotychczasowych gromad gminy Łoża. Trzy pozostałe z pu
 W spisie telefonów na rok 1954 sołectwo Łoża ma numer 14 w sieci Czarnego. Przed wojną wieś miała własną centralę. W tym spisie już jej nie ma. Gmina Łoża ma swoje telefony w Biskupnicy. Numer 1 należał do prezydium gminnej rady narodowej, 7 do sekretarza, 5 do delegatury Ministerstwa Skupu, a 4 do filii gminnej spółdzielni „Samopomoc Chłopska”. Spis mówi tylko o tym, kto miał telefon, a nie o wszystkim, co działało we wsi. [157](https://archive.org/details/cia-readingroom-document-cia-rdp82-00041r000100120001-4/page/n30/mode/1up) [41](https://archive.org/details/rtb-1-aach-berlichingen/RTB_4_Karbow-Quittainen/page/n585/mode/1up)
 
 Na przełomie 1959 i 1960 roku do Wyczech dołączono Biernatkę. Uchwała wojewódzkiej rady z 30 września 1959 roku weszła w życie 31 grudnia, opracowanie Żurawskiego podaje 1 stycznia 1960 roku. Uchwałą z 29 września 1971 roku zniesiono gromady Wyczechy i Sierpowo i utworzono z nich gromadę Czarne. Zalesie i Gockowo przeszły wtedy do gromady Rzeczenica. Nowy podział obowiązywał od początku 1972 roku. 9 grudnia 1972 roku rada utworzyła gminę Czarne z dziewięciu sołectw. Jest wśród nich sołectwo Wyczechy, osobnego sołectwa Łoża nie ma. Gminy zaczęły działać z początkiem 1973 roku. [66](https://archive.org/details/jbc.bj.uj.edu.pl.0011_NDIGCZAS038477_106109977) [46](https://bazhum.muzhp.pl/media/texts/supskie-studia-historyczne/1993-tom-2/slupskie_studia_historyczne-r1993-t2-s155-162.pdf#page=6) [67](https://archive.org/details/jbc.bj.uj.edu.pl.0010_NDIGCZAS038527_106118410) [68](https://archive.org/details/jbc.bj.uj.edu.pl.0014_NDIGCZAS038527_106118430)
+
+Na początku lipca 1965 roku Franciszek Klorek, pracownik PGR Łoża, znalazł na polu małą monetę. Wybito ją w 1754 roku. Obok zatartego wizerunku króla można było przeczytać: „Augustus III Rex Poloniae”. Znalazca zaniósł ją kierownikowi szkoły w Wyczechach Stefanowi Gwizdale, a ten wysłał ją do redakcji „Głosu Słupskiego”. Gazeta zapowiedziała, że przekaże monetę Muzeum w Słupsku. [193](https://bibliotekacyfrowa.eu/Content/65836/PDF/72088-0001.pdf#page=1)
+
+W połowie lat sześćdziesiątych do Łoży przyjeżdżał teatr amatorski z Olszanowa. Prowadziła go nauczycielka Teresa Rosińska. Zespół miał około trzech premier w roku i grał też w Bińczu, Gwieździnie i Wyczechach. Za zarobione pieniądze kupiono do szkoły w Olszanowie telewizor. [194](https://bibliotekacyfrowa.eu/Content/66133/PDF/72308.pdf#page=7)
 
 Od 1 stycznia 1972 roku rolnicy indywidualni z Łoży i z całej dotychczasowej gromady Wyczechy mieli płacić obniżony podatek gruntowy. Stawka wynosiła 135 złotych od hektara gruntów ornych, liczonego według urzędowego przelicznika. Obniżkę dostały miejsca, w których wcześniej rolnicy mieli mniejsze obowiązkowe dostawy zboża, ziemniaków i zwierząt rzeźnych. [163](https://archive.org/details/jbc.bj.uj.edu.pl.0011_NDIGCZAS038527_106118411/page/n1/mode/1up)
 
@@ -705,6 +717,8 @@ W wykazie dróg zakładowych, ogłoszonym w lipcu 1988 roku, Łoża występuje s
 
 W lipcu 1994 roku inną mapę okolicy nakreślił „Głos Czarnego”. Obsługiwane przez pocztę w Wyczechach wsie to także Domisław, Nadziejewo i Łoża. Ta ostatnia była najmniejsza, miała według gazety 108 mieszkańców. Doręczycielem był Dariusz Kownacki. Naczelniczka Teresa Słyk tłumaczyła, że na życzenie można było dostać do domu prasę i część artykułów pierwszej potrzeby. Taka usługa przydawała się szczególnie osobom starszym i samotnym. [88](https://bibliotekacyfrowa.eu/Content/27227/29238-0001.pdf#page=6)
 
+W kwietniu 2008 roku gazeta opisała trasy rowerowe w powiecie. Jedna prowadziła przez Łożę. Zaczynała się w Człuchowie, biegła przez Skórzewo, Krępsk i Olszanowo, a za Łożą przez Raciniewo i Domisław do Czarnego. Miała 35 kilometrów. [204](https://bibliotekacyfrowa.eu/Content/82503/89853.pdf#page=8)
+
 ### Pięć działek w Łoży
 
 Po likwidacji PGR Wyczechy Agencja Własności Rolnej Skarbu Państwa wystawiła na sprzedaż nieruchomość o nazwie „Łoża”. W obrębie Łoża leżało pięć działek. Miały razem 201,63 ha. Więcej ziemi leżało w obrębie Raciniewo, 357,62 ha. Na Biernatkę przypadało 73,97 ha. Łącznie oferowano 633,22 ha wraz z zabudowaniami. [89](https://bibliotekacyfrowa.eu/Content/15506/PDF/8609-0001.pdf#page=12) [90](https://www.bibliotekacyfrowa.eu/Content/15558/PDF/8637-0001.pdf#page=10)
@@ -714,6 +728,12 @@ Pierwsze znane nam ogłoszenie, z 28 marca 2000 roku, zapowiadało na 14 kwietni
 ### Piechotą do autobusu
 
 8 lutego 2002 roku „Głos Pomorza” opisał drogę osiemnaściorga uczniów z Łoży. Młodsi szli do podstawówki w Wyczechach. Starsi docierali tam na autobus do gimnazjum w Czarnem. O dowóz upominał się radny Dariusz Kojnecki. Burmistrz Jan Zieniuk mówił, że nie znalazł chętnego do przewozu dzieci mikrobusem za cenę, którą gmina mogła zaakceptować. [91](https://bibliotekacyfrowa.eu/Content/15407/15106-0001.pdf#page=7)
+
+Jesienią 2008 roku nad Łożą przeleciał balon. Przywiózł go do Czarnego Mariusz Mozol, który od dziecka chciał zobaczyć okolicę z góry. Lot prowadził też nad Raciniewem, Zalesiem i Rzeczenicą. Była mgła i załoga chwilami widziała wokół siebie tylko biel. [195](https://bibliotekacyfrowa.eu/Content/82586/89884.pdf#page=12)
+
+Na drogę z Wyczech do Łoży narzekano także osiem lat później. W grudniu 2010 roku jeden z radnych nazwał jej stan katastrofalnym. [196](https://bibliotekacyfrowa.eu/Content/82664/89827.pdf#page=7)
+
+W tej samej kadencji w radzie zasiadał mieszkaniec Łoży, Marek Kuśta. Zapowiadał, że zadba o wygląd wsi i warunki życia mieszkańców. Radny z Wyczech Krzysztof Kozioł chciał doprowadzić do remontu asfaltu na drodze do Łoży. [197](https://bibliotekacyfrowa.eu/Content/82666/89829.pdf#page=8)
 
 W raporcie gminy za 2025 rok Łoża ma już własny wiersz w tabeli dowozów do podstawówki w Wyczechach. 30 września 2024 roku dowożono z niej dziesięcioro dzieci, rok później dziewięcioro. Liczby z gazety i z raportu dotyczą różnych grup uczniów. Kiedy rozpoczęły się kursy, pozostaje do ustalenia. [73](https://bip.czarne.pl/dokumenty/8768) [91](https://bibliotekacyfrowa.eu/Content/15407/15106-0001.pdf#page=7)
 
@@ -727,11 +747,25 @@ W 2024 roku gminna spółka sama ułożyła wodociąg do Łoży-Wybudowania. W m
 
 Raport za 2025 rok wymienia przebudowę wodociągu z Wyczech do Łoży i stację podnoszenia ciśnienia wśród wykonanych prac. Zakończenie części kanalizacyjnej jest tam na liście zadań. Czy domy w Łoży są już podłączone, raport nie mówi. [138](https://bip.czarne.pl/pobierz/13669)
 
+### Sześćdziesiąt sześć metrów w głąb
+
+Nie wszyscy w Łoży mieli wodę z wodociągu. W suche lato 2006 roku wyschły studnie przy dawnych budynkach nadleśnictwa. Mieszkało tam trzynaście osób. Najmłodsza miała trzy lata, najstarsza 89. Pompa nie miała czego podawać do kranów, a w starej studni na korbę wiadro uderzało o dno. Wodę wożono ze wsi. [198](https://bibliotekacyfrowa.eu/Content/81625/89237.pdf#page=3)
+
+Gmina zmierzyła odległość do wodociągu. Było to 1400 metrów, a rura kosztowałaby blisko 60 tysięcy złotych. Postanowiono najpierw pogłębić studnię. [199](https://bibliotekacyfrowa.eu/Content/81626/89238.pdf#page=3)
+
+We wrześniu 2006 roku kopano już na głębokości 34 metrów i wody nie znaleziono. Miejsca na nową studnię szukali specjaliści z Poznania. [200](https://bibliotekacyfrowa.eu/Content/81635/89247.pdf#page=3)
+
+W grudniu 2006 roku woda wreszcie popłynęła. Trafiono na nią dopiero około sześćdziesiątego metra. Nowa studnia miała 66,5 metra i kosztowała około 40 tysięcy złotych. Wiercono ją dwa tygodnie, a wodę potrzebną do pracy wiertła dowożono beczkowozem. Mieszkanka powiedziała gazecie, że woda jest „czyściutka, jak mineralna”. [201](https://bibliotekacyfrowa.eu/Content/81646/89258.pdf#page=7)
+
 ### Kiedy Łoża chciała mieć własne sołectwo
 
 W lipcu 2024 roku grupa mieszkańców złożyła wniosek o podział wspólnego sołectwa Wyczechy–Łoża. 9 września burmistrz zarządził konsultacje. Podczas głosowania 29 października za rozdzieleniem wsi opowiedziały się 42 osoby, 36 było przeciw. Według relacji Weekend FM frekwencja w całym sołectwie wyniosła 13,5 procent. [48](https://bip.czarne.pl/dokumenty/7855) [49](https://rada.czarne.pl/pliki/czarne/zalaczniki/340/protokol-z-obrad-xvii-sesji-rm-w-czarnem.pdf#page=5) [50](https://weekendfm.pl/?n=120540&slug=wyczechy-i-oza-w-gminie-czarne-nadal-beda-tworzyc-jedno-soectwo-radni-nie-zgodzili-sie-na-podzia)
 
 Wspólne sołectwo ma oparcie w statucie z 2007 roku. Jego pierwszy paragraf wymienia dwie miejscowości, Wyczechy i Łożę. Na sesji padły też liczby, których nie ma w urzędowym ogłoszeniu wyników. Według wypowiedzi zapisanych w protokole w Łoży uprawnione do głosowania były 72 osoby, w Wyczechach 536. Z Łoży głosowały 24 osoby, z Wyczech 58. To łącznie 82 z 608 uprawnionych, czyli 13,5 procent. [71](https://bip.czarne.pl/dokumenty/5638) [49](https://rada.czarne.pl/pliki/czarne/zalaczniki/340/protokol-z-obrad-xvii-sesji-rm-w-czarnem.pdf#page=5)
+
+We wrześniu 2009 roku wspólne sołectwo Wyczechy–Łoża zdobyło najwięcej punktów w turnieju wsi. Odbył się on podczas gminnych dożynek w Wyczechach. Kobiety z sołectw lepiły pierogi i ujeżdżały mechanicznego byka, a sołtysi w kolorowych perukach wspinali się na dmuchaną zjeżdżalnię. [202](https://bibliotekacyfrowa.eu/Content/82456/89586.pdf#page=8)
+
+Osobne sołectwo nie było nowym pomysłem. Już przed wyborami w listopadzie 2010 roku kandydatka na burmistrza Grażyna Kolbusz zapowiadała utworzenie sołectw Łoża i Wronkowo. Obiecywała też remont drogi do Łoży. [203](https://bibliotekacyfrowa.eu/Content/82659/89822.pdf#page=6)
 
 Podane przez radio liczby głosów za i przeciw sumują się do 78. Liczby podane przez radnego Ireneusza Raplisa dają łącznie 82 uczestników. Różnicy czterech osób nie da się wyjaśnić samym porównaniem tych liczb. [49](https://rada.czarne.pl/pliki/czarne/zalaczniki/340/protokol-z-obrad-xvii-sesji-rm-w-czarnem.pdf#page=5) [50](https://weekendfm.pl/?n=120540&slug=wyczechy-i-oza-w-gminie-czarne-nadal-beda-tworzyc-jedno-soectwo-radni-nie-zgodzili-sie-na-podzia)
 
@@ -855,9 +889,13 @@ Wybierz datę, żeby przejść do odpowiedniego miejsca w kronice.
 
 **1886–1887** — Nabór nauczyciela i wykaz szkoły z dwiema klasami. [20](https://pbc.gda.pl/Content/75749/Nr_022.pdf#page=8) [21](https://dlibra.bibliotekaelblaska.pl/Content/10211/PDF/34856_300.pdf#page=133)
 
+**30 X 1887** — Pierwsze zebranie wędrownego towarzystwa nauczycieli odbywa się w Łoży. [205](https://bibliotekacyfrowa.eu/Content/84423/90220.pdf#page=2)
+
 **13 IX 1889** — Termin licytacji dóbr na wniosek spadkobiercy. [56](https://archive.org/details/kpbc.umk.pl.KM_01427_1889_161_154375)
 
 **17 XII 1889** — Rieck już wyprowadził się z Łoży, zastępuje go Grunenwald. [152](https://www.digitale-sammlungen.de/de/view/bsb11575915?page=457)
+
+**16 XI 1889** — Nauczyciele zebrani w Łoży postanawiają na próbę robić wspólne zakupy. [206](https://bibliotekacyfrowa.eu/Content/85227/92151.pdf#page=2)
 
 **11 VI 1890** — Nocny pożar dworu. Właścicielem jest berliński mistrz murarski Gause. [57](https://archive.org/details/dlibra.bibliotekaelblaska.pl.136.9427811)
 
@@ -941,7 +979,11 @@ Wybierz datę, żeby przejść do odpowiedniego miejsca w kronice.
 
 **1 I 1960** — Metryki z gromady Wyczechy, w tym z Łoży, prowadzi urząd w Czarnem. [161](https://archive.org/details/jbc.bj.uj.edu.pl.0013_NDIGCZAS038477_106109980/page/n0/mode/1up)
 
+**VII 1965** — Pracownik PGR Łoża znajduje na polu monetę Augusta III z 1754 roku. [193](https://bibliotekacyfrowa.eu/Content/65836/PDF/72088-0001.pdf#page=1)
+
 **31 XII 1966** — Pięć dróg lokalnych w Łoży w urzędowym spisie. [126](https://archive.org/details/jbc.bj.uj.edu.pl.0003_NDIGCZAS038477_107665341/page/n7/mode/1up)
+
+**XI 1967** — Tekla Zawrotiuk, organizatorka powojennej szkoły w Łoży, dostaje Krzyż Kawalerski Orderu Odrodzenia Polski. [192](https://bibliotekacyfrowa.eu/Content/66994/PDF/72807.pdf#page=3)
 
 **21 VIII 1974** — W gospodarstwie planowano przerobić obory na tuczarnie. [86](https://bibliotekacyfrowa.eu/Content/74785/mPDF/80296.pdf#page=5)
 
@@ -956,6 +998,10 @@ Wybierz datę, żeby przejść do odpowiedniego miejsca w kronice.
 **V–VI 2000** — Dwa ogłoszenia przetargowe. Grunty w trzech obrębach. [89](https://bibliotekacyfrowa.eu/Content/15506/PDF/8609-0001.pdf#page=12) [90](https://www.bibliotekacyfrowa.eu/Content/15558/PDF/8637-0001.pdf#page=10)
 
 **8 II 2002** — Rodzice zabiegają o dowóz dzieci do Wyczech. [91](https://bibliotekacyfrowa.eu/Content/15407/15106-0001.pdf#page=7)
+
+**XII 2006** — Po miesiącach bez wody w Łoży powstaje studnia głęboka na 66,5 metra. [201](https://bibliotekacyfrowa.eu/Content/81646/89258.pdf#page=7)
+
+**XI 2010** — Kandydatka na burmistrza zapowiada utworzenie sołectwa Łoża. [203](https://bibliotekacyfrowa.eu/Content/82659/89822.pdf#page=6)
 
 **31 III 2011** — Spis powszechny: 88 mieszkańców. [136](https://stat.gov.pl/download/gfx/portalinformacyjny/pl/defaultaktualnosci/5670/21/1/1/1_miejscowosci_ludnosc_nsp2011.xlsx)
 
@@ -1831,6 +1877,54 @@ Daty publikacji odróżniamy od dat opisanych wydarzeń. Przy jednostkach oznacz
 
 191. [Entscheidungen des Königlichen Obertribunals, tom 33, 1856](https://www.digitale-sammlungen.de/de/view/bsb10396819?page=413) · DE  
    S. 401–402 (obrazy 413–414), nr 54. Spór o list zastawny „Loosen und Geglenfelde” nr 10. Wyrok z 8 X 1856 r. — Odczyt ze skanu · XII 2026
+
+192. [„Głos Słupski”, Zasłużeni wychowawcy młodzieży](https://bibliotekacyfrowa.eu/Content/66994/PDF/72807.pdf#page=3) · PL  
+   22 XI 1967, nr 280 (4698), s. 3. Odznaczenia z okazji Dnia Nauczyciela, wśród nich Tekla Zawrotiuk. — Odczyt ze skanu · XII 2026
+
+193. [„Głos Słupski”, Pieniążek sprzed dwustu lat](https://bibliotekacyfrowa.eu/Content/65836/PDF/72088-0001.pdf#page=1) · PL  
+   14 VII 1965, nr 167 (3993), s. 1. Moneta z 1754 roku znaleziona na polu przez pracownika PGR Łoża. — Odczyt ze skanu · XII 2026
+
+194. [„Głos Słupski Tygodnia”, Na uboczu](https://bibliotekacyfrowa.eu/Content/66133/PDF/72308.pdf#page=7) · PL  
+   16–17 IV 1966, nr 91 (4228), s. 7. Reportaż o szkole w Olszanowie, w nim akapit o amatorskim teatrze, który objeżdżał okoliczne wsie. — Odczyt ze skanu · XII 2026
+
+195. [„Dziennik Człuchowski”, Uparł się i poleciał za swoim marzeniem](https://bibliotekacyfrowa.eu/Content/82586/89884.pdf#page=12) · PL  
+   21 XI 2008, [nr 47], s. 12. Lot balonem nad Raciniewem, Łożą, Zalesiem i Rzeczenicą. — Odczyt ze skanu · XII 2026
+
+196. [„Dziennik Człuchowski”, Bez zmian u sterów w gminach](https://bibliotekacyfrowa.eu/Content/82664/89827.pdf#page=7) · PL  
+   10 XII 2010, [nr 49], s. 7. Po wyborach samorządowych. Radny o drodze powiatowej z Wyczech do Łoży. — Odczyt ze skanu · XII 2026
+
+197. [„Dziennik Człuchowski”, Prezentujemy radnych z Czarnego](https://bibliotekacyfrowa.eu/Content/82666/89829.pdf#page=8) · PL  
+   23 XII 2010, [nr 51], s. 8. Sylwetki radnych, wśród nich Marek Kuśta z Łoży. — Odczyt ze skanu · XII 2026
+
+198. [„Dziennik Człuchowski”, A wodociąg tak blisko](https://bibliotekacyfrowa.eu/Content/81625/89237.pdf#page=3) · PL  
+   21 VII 2006, nr 29, s. 3. Wyschnięte studnie przy dawnych budynkach nadleśnictwa w Łoży. — Odczyt ze skanu · XII 2026
+
+199. [„Dziennik Człuchowski”, Może wystarczy studnia?](https://bibliotekacyfrowa.eu/Content/81626/89238.pdf#page=3) · PL  
+   28 VII 2006, nr 30, s. 3. Gmina liczy koszt doprowadzenia wodociągu do dawnych budynków nadleśnictwa. — Odczyt ze skanu · XII 2026
+
+200. [„Dziennik Człuchowski”, Łoża ciągle bez wody](https://bibliotekacyfrowa.eu/Content/81635/89247.pdf#page=3) · PL  
+   29 IX 2006, nr 39, s. 3. Krótka wiadomość o nieudanym pogłębianiu studni. — Odczyt ze skanu · XII 2026
+
+201. [„Dziennik Człuchowski”, Można w końcu zrobić pranie](https://bibliotekacyfrowa.eu/Content/81646/89258.pdf#page=7) · PL  
+   15 XII 2006, [nr 50], s. 7. Nowa studnia głębinowa w Łoży, koszt i relacja mieszkanki. — Odczyt ze skanu · XII 2026
+
+202. [„Dziennik Człuchowski”, Gm. Czarne świętowała dożynki w Wyczechach](https://bibliotekacyfrowa.eu/Content/82456/89586.pdf#page=8) · PL  
+   18 IX 2009, [nr 38], s. 8. Dożynki gminne w Wyczechach i turniej wsi. — Odczyt ze skanu · XII 2026
+
+203. [„Dziennik Człuchowski”, Wybory samorządowe 2010](https://bibliotekacyfrowa.eu/Content/82659/89822.pdf#page=6) · PL  
+   5 XI 2010, [nr 44], s. 6. Kandydatka na burmistrza Czarnego o sołectwie Łoża i drodze do wsi. — Odczyt ze skanu · XII 2026
+
+204. [„Dziennik Człuchowski”, Tylko dwa koła i... całe mnóstwo przyjemności](https://bibliotekacyfrowa.eu/Content/82503/89853.pdf#page=8) · PL  
+   18 IV 2008, [nr 16], s. 8. Trasy rowerowe w powiecie człuchowskim, z mapą. — Odczyt ze skanu · XII 2026
+
+205. [„Konitzer Tageblatt”, Pierwsze zebranie nauczycieli w Łoży](https://bibliotekacyfrowa.eu/Content/84423/90220.pdf#page=2) · DE  
+   4 XI 1887, nr 258, s. 2. Założycielskie zebranie wędrownego towarzystwa nauczycieli. — Odczyt ze skanu · XII 2026
+
+206. [„Konitzer Tageblatt”, Nauczyciele znów w Łoży](https://bibliotekacyfrowa.eu/Content/85227/92151.pdf#page=2) · DE  
+   19 XI 1889, nr 271, s. 2. Wykład Boltzego, renty dla wdów i próba wspólnych zakupów. — Odczyt ze skanu · XII 2026
+
+207. [„Konitzer Tageblatt”, Naczelnik obwodu Łoża](https://bibliotekacyfrowa.eu/Content/84393/90201.pdf#page=2) · DE  
+   13 X 1887, nr 239, s. 2. Nominacja Wilkensa i jego zastępcy von Münchowa. — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
