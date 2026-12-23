@@ -471,6 +471,8 @@ D. oznacza Dorf, wieś, a Rg. to Rittergut, dobra rycerskie. Dalej wymieniono Do
 
 Wiadomość z grudnia 1911 roku dotyczy wydziału powiatowego, po niemiecku Kreisausschuss. [31](https://kpbc.umk.pl/Content/166460/PDF/KM_01427_1911_II_298.pdf#page=6)
 
+W 1907 roku dr Max Gause był na liście ziemian, którzy wybierali z okręgu posła do Izby Panów, wyższej izby pruskiego parlamentu. Zapisano przy nim Łożę, 906 hektarów i 7500 marek dochodu. Przy większości nazwisk podano, od kiedy majątek należy do rodziny. Przy Łoży to miejsce zostało puste. [176](https://miastochojnice.pl/zeszyty-chojnickie/pdfs/zeszyty-chojnickie-41.pdf#page=45)
+
 20 sierpnia 1908 roku pruski dziennik urzędowy ogłosił nadanie szlachectwa. Wykaz podaje pełne imiona: **Gustav Philipp Max Gause**. Był doktorem prawa, dawnym asesorem sądowym i rotmistrzem rezerwy pułku dragonów. Zapisano go już jako pana fideikomisu Loosen, czyli majątku niepodzielnego i dziedziczonego w jednej linii. Fideikomis istniał więc już w sierpniu 1908 roku. Imię Gustav łączy go z berlińskim mistrzem murarskim i z architektem Carlem, który w całości nazywał się Gustav Georg Carl. To poszlaka, nie dowód pokrewieństwa. [95](https://de.wikipedia.org/wiki/Carl_Gause) [94](https://archive.org/details/archiv-fur-stamm-und-wappenkunde-10-r-11-r/page/n31/mode/1up)
 
 W wykazie towarzystwa dendrologicznego z 1908 roku stoi jeszcze samo „Gause, Dr.”. W grudniu 1911 roku gazeta pisze już „Dr. von Gause”. W 1916 roku wybrano go zastępcą członka komisji odwoławczej podatku dochodowego w rejencji kwidzyńskiej. Toruńska gazeta także nazwała go wtedy właścicielem fideikomisu. [29](https://www.zobodat.at/pdf/Mitt-Deutschen-dendrol-Ges_17_0234-0279.pdf#page=20) [31](https://kpbc.umk.pl/Content/166460/PDF/KM_01427_1911_II_298.pdf#page=6) [63](https://archive.org/details/kpbc.umk.pl.KM_01427_1916_I_054_169620)
@@ -848,6 +850,8 @@ Wybierz datę, żeby przejść do odpowiedniego miejsca w kronice.
 **1905–1910** — Liczba mieszkańców wsi i dóbr łącznie spada z 340 do 308. [28](https://kpbc.umk.pl/dlibra/publication/20642/edition/31688) [30](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3)
 
 **ok. 1906** — Plan linii elektrowni nad Gwdą pokazuje transformatory w Łoży i Grünhofie. [109](https://archive.org/details/elektrotechnische-zeitschrift-28.1907/page/n1054/mode/1up)
+
+**1907** — Max Gause z Łoży wśród wyborców posła do Izby Panów. Majątek ma 906 hektarów. [176](https://miastochojnice.pl/zeszyty-chojnickie/pdfs/zeszyty-chojnickie-41.pdf#page=45)
 
 **20 VIII 1908** — Ogłoszono szlachectwo dr. Maxa Gausego, pana fideikomisu Loosen. [94](https://archive.org/details/archiv-fur-stamm-und-wappenkunde-10-r-11-r/page/n31/mode/1up)
 
@@ -1741,6 +1745,9 @@ Daty publikacji odróżniamy od dat opisanych wydarzeń. Przy jednostkach oznacz
 
 175. [Zenon Romanow, Proces Zarządu Okręgu Państwowych Nieruchomości Ziemskich w Koszalinie w 1948 roku, „Zapiski Historyczne” 82, 2017, z. 3](https://www.zapiskihistoryczne.pl/files/issues/67d88793d74741273b3da584557a51b4_ZH_2017_3_05_Romanow_N-bd.pdf#page=6) · PL  
    S. 90. Wśród administratorów zespołów z dawnych rodzin ziemiańskich „Golian (Łoża, powiat człuchowski)”. — Odczyt ze skanu · XII 2026
+
+176. [Jerzy Szwankowski, Reprezentacja okręgu wyborczego Południowe Pomorze w Izbie Panów, „Zeszyty Chojnickie” 41, 2025](https://miastochojnice.pl/zeszyty-chojnickie/pdfs/zeszyty-chojnickie-41.pdf#page=45) · PL  
+   S. 44, załącznik 1, poz. 17: „Łoża, Dr Max Gause, 906,47 ha, 7 500 marek”. Rubryka „Od kiedy w posiadaniu rodziny” jest pusta. — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
