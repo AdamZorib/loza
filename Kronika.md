@@ -590,6 +590,8 @@ W przypadku Łoży opowieść o konkretnym domu można zacząć od zachowanych w
 
 14 września 1947 roku starostwo naliczyło w Łoży dziesięć rodzin polskich i jedną ukraińską. To liczba rodzin, nie osób. Rodzina ukraińska znalazła się tu w ramach akcji „Wisła”. Tak nazwano przymusowe wysiedlenie ludności ukraińskiej z południowo-wschodniej Polski, które wojsko rozpoczęło 28 kwietnia 1947 roku, i osiedlenie jej w rozproszeniu na ziemiach zachodnich i północnych. Zielonki, czyli dawnego folwarku Grünhof, tabela nie wymienia. Nie wiemy, czy ją pominięto, czy policzono razem z Łożą. [156](https://bazhum.muzhp.pl/media/texts/supskie-studia-historyczne/1997-tom-5/slupskie_studia_historyczne-r1997-t5-s227-238.pdf#page=12)
 
+Majątek w Łoży należał wtedy do państwa. Jednym z administratorów był Golian. Historyk Zenon Romanow wymienia go wśród ludzi z dawnych rodzin ziemiańskich, którzy zarządzali zespołami państwowych majątków. Łoża była więc najpewniej siedzibą takiego zespołu. Imienia Goliana ani dat jego pracy nie znamy. [175](https://www.zapiskihistoryczne.pl/files/issues/67d88793d74741273b3da584557a51b4_ZH_2017_3_05_Romanow_N-bd.pdf#page=6)
+
 W 1953 roku władze województwa planowały w Łoży lekcje ukraińskiego dla piętnaściorga dzieci. Do otwarcia nie doszło. Skąd miało być tylu uczniów, skoro sześć lat wcześniej naliczono jedną ukraińską rodzinę, nie wiemy. [166](https://osvita.org.pl/uploads/images/01/rm08.pdf)
 
 > **Gdzie szukać śladów jednej rodziny?**  
@@ -1736,6 +1738,9 @@ Daty publikacji odróżniamy od dat opisanych wydarzeń. Przy jednostkach oznacz
 
 174. [„Ruch telefoniczny z Niemcami”, „Nowy Dziennik” (Kraków) z 27 II 1928 r.](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS001737_1928_058/page/n12/mode/1up) · PL  
    S. 13. Lista miejscowości, z którymi Kraków dostaje połączenie od 1 marca, między innymi Bärenwalde, Domslaff i Loosen. — Odczyt ze skanu · XII 2026
+
+175. [Zenon Romanow, Proces Zarządu Okręgu Państwowych Nieruchomości Ziemskich w Koszalinie w 1948 roku, „Zapiski Historyczne” 82, 2017, z. 3](https://www.zapiskihistoryczne.pl/files/issues/67d88793d74741273b3da584557a51b4_ZH_2017_3_05_Romanow_N-bd.pdf#page=6) · PL  
+   S. 90. Wśród administratorów zespołów z dawnych rodzin ziemiańskich „Golian (Łoża, powiat człuchowski)”. — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
