@@ -1715,16 +1715,16 @@ Daty publikacji odróżniamy od dat opisanych wydarzeń. Przy jednostkach oznacz
    S. 128, poz. 463: „Loosen”, właściciel „F. v. Manteuffel”, 24 włóki, 127 mieszkańców. S. 25: rodzina właściciela. Praca na podstawie odpisów katastru z lat 1772–1773, bo oryginałów autor nie miał. — Odczyt ze skanu · XII 2026
 
 170. [Die Deutschen östlich von Oder und Neiße 1945–1950, t. 4, 2004](https://www.digitale-sammlungen.de/de/view/bsb00139627?page=199) · DE  
-   S. 189, dokument 61b: Niemcy przeznaczeni do wysiedlenia w powiecie, 15 I 1946 r. S. 138, przypis 3: raport Jana Krupińskiego z września 1945 r. Odczyt ze skanu. — Odczyt ze skanu · XII 2026
+   S. 189, dokument 61b: Niemcy przeznaczeni do wysiedlenia w powiecie, 15 I 1946 r. S. 138, przypis 3: raport Jana Krupińskiego z września 1945 r. — Odczyt ze skanu · XII 2026
 
 171. [Die Deutschen östlich von Oder und Neiße 1945–1950, t. 3, 2004](https://www.digitale-sammlungen.de/de/view/bsb00139625?page=520) · DE  
-   S. 512, dokument 232: plan wysiedleń z 12 marca 1947 r. Odczyt ze skanu. — Odczyt ze skanu · XII 2026
+   S. 512, dokument 232: plan wysiedleń z 12 marca 1947 r. — Odczyt ze skanu · XII 2026
 
 172. [Jahrbücher Johannes Lindenblatts oder Chronik Johannes von der Pusilie, Königsberg 1823](https://www.digitale-sammlungen.de/de/view/bsb10013540?page=36) · DE  
-   S. XXX, lista zamawiających: „Die Dorfschule zu Loosen”. Odczyt ze skanu. — Odczyt ze skanu · XII 2026
+   S. XXX, lista zamawiających: „Die Dorfschule zu Loosen”. — Odczyt ze skanu · XII 2026
 
 173. [Amtsblatt Marienwerder, 1885, s. 13](https://www.digitale-sammlungen.de/de/view/bsb11575911?page=57) · DE  
-   Poz. 102: przymusowa sprzedaż gospodarstwa handlarza bydła Augusta Scheunemanna w Łoży. Odczyt ze skanu. — Odczyt ze skanu · XII 2026
+   Poz. 102: przymusowa sprzedaż gospodarstwa handlarza bydła Augusta Scheunemanna w Łoży. — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
