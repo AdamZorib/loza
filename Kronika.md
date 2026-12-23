@@ -160,6 +160,8 @@ Najstarszy dowód pochodzi z 20 lipca 1723 roku. Elżbieta Bornowa, o której pi
 
 W internetowej bazie dworów i pałaców podwójne nazwisko Manteuffel-Kiełpiński nosi pułkownik Piotr Ewald. Według noty miał Łożę i Olszanowo, a odziedziczył je po nim Franciszek Kiełpiński. Pruskie źródła z lat 1772–1789 tego obrazu nie potwierdzają. Wykaz wasali zna Franza starszego w Łoży i Wyczechach oraz Franza młodszego w Olszanowie, a Goldbeck pisze o kapitanie, nie o pułkowniku. Imienia Piotr w nich nie ma. Jest za to w dokumencie z 1723 roku, opisanym wyżej, więc początek noty może być prawdziwy. Samo podobieństwo imion nie wystarcza też do utożsamienia Franciszka z którymś z dwóch Franzów. [11](https://dipp.info.pl/baza-dipp/pomorskie/powiat-czluchowski/gmina-czarne/palac-loza) [9](https://digital.martin-opitz-bibliothek.de/detailseite/id/3321/page/33) [10](https://archive.org/details/10000859bsb/page/n272/mode/1up) Podwójne nazwisko potwierdza za to wpis z 1722 roku, o którym była mowa wyżej. [144](http://agadd.home.net.pl/metrykalia/4/3/sygn.%2020/pages/PL_1_4_3-20_0021.htm)
 
+27 września 1772 roku w Malborku szlachta przejętych ziem składała hołd królowi pruskiemu. Na liście jest Franz von Manteuffel-Kiełpiński, asesor sądu ziemskiego w Człuchowie. To najpewniej starszy Franz, właściciel Łoży i Wyczech. Sam nie pojechał. Hołd złożył za niego Franz Ewald z Olszanowa, najpewniej jego syn. Przy obu wpisano herb Rogala. Lista potwierdza więc podwójne nazwisko także dla czasów pierwszego rozbioru. [183](https://www.digitale-sammlungen.de/de/view/bsb11825837?page=60)
+
 Według tej samej noty Kiełpińscy mieli sprzedać majątek w 1804 roku Pawłowi Przytarskiemu z Raciniewa. Wypisy Maxa Bära dla sąsiedniego Raciniewa przynoszą nazwisko Przywidzki, a przy innej posiadłości w powiecie także Przywicki. To wskazówka do poszukiwań. Brakuje aktu sprzedaży Łoży, który potwierdzałby imię, nazwisko kupującego oraz datę transakcji. [11](https://dipp.info.pl/baza-dipp/pomorskie/powiat-czluchowski/gmina-czarne/palac-loza) [93](https://digital.martin-opitz-bibliothek.de/detailseite/id/3321/page/139)
 
 ### Wojsko w okolicy, 1807 i 1813
@@ -319,6 +321,10 @@ Przy poszukiwaniu rodziny z Grünhofu łatwo minąć właściwy wpis. Na samym d
 ![Dobra. Więcej kobiet niż mężczyzn](assets/spis165.jpg)
 
 21 gospodarstw w 8 domach. Wszystkich 123 mieszkańców obszaru dworskiego spisano jako ewangelików. [19](https://pbc.gda.pl/dlibra/publication/11472/edition/7504)
+
+### Troje na lato do Saksonii
+
+Ziemia w Łoży dawała niewiele. W książce Karla Kaergera z 1890 roku dochód gruntowy wypada we wsi na 4,1 marki na mieszkańca. W Domisławiu było to ponad 35 marek. Trzy osoby ze wsi jeździły na sezon „na saksy”, do pracy przy burakach w Saksonii. Kaerger łączył takie wyjazdy z biedą. Przy tak słabej ziemi troje na 220 mieszkańców to jednak mało. Dworu w Łoży tabela nie wymienia. [182](https://www.digitale-sammlungen.de/de/view/bsb11481299?page=275)
 
 ### Kto stanie przed drugą klasą?
 
@@ -783,6 +789,8 @@ Wybierz datę, żeby przejść do odpowiedniego miejsca w kronice.
 
 **1772–1773** — Pruski kataster. W indeksie dwie serie po 21 wpisów. [8](https://www.odessa3.org/collections/land/wprussia/)
 
+**27 IX 1772** — Hołd królowi pruskiemu w Malborku. Franza von Manteuffel-Kiełpińskiego zastępuje właściciel Olszanowa. [183](https://www.digitale-sammlungen.de/de/view/bsb11825837?page=60)
+
 **1774–1776** — Franz von Manteuffel mieszka u córki w Człuchowie. [9](https://digital.martin-opitz-bibliothek.de/detailseite/id/3321/page/33)
 
 **1789** — Goldbeck odnotowuje dziewiętnaście palenisk. [10](https://archive.org/details/10000859bsb/page/n272/mode/1up)
@@ -844,6 +852,8 @@ Wybierz datę, żeby przejść do odpowiedniego miejsca w kronice.
 **17 XII 1889** — Rieck już wyprowadził się z Łoży, zastępuje go Grunenwald. [152](https://www.digitale-sammlungen.de/de/view/bsb11575915?page=457)
 
 **11 VI 1890** — Nocny pożar dworu. Właścicielem jest berliński mistrz murarski Gause. [57](https://archive.org/details/dlibra.bibliotekaelblaska.pl.136.9427811)
+
+**1890** — Książka o robotnikach sezonowych: z Łoży trzy osoby wyjeżdżają „na saksy”. [182](https://www.digitale-sammlungen.de/de/view/bsb11481299?page=275)
 
 **1892** — Ogłoszenie w sprawie miejsca pobytu Louisa Sommera. [23](https://pbc.gda.pl/Content/73369/Nr_041.pdf#page=1)
 
@@ -1781,6 +1791,12 @@ Daty publikacji odróżniamy od dat opisanych wydarzeń. Przy jednostkach oznacz
 
 181. [Georg Schmidt, Die Familie von dem Borne, t. II](https://www.digitale-sammlungen.de/de/view/bsb11842295?page=454) · DE  
    Dokument nr 699, s. 440–441. 3 X 1709 Elżbieta ze Stolińskich jest już żoną majora Joachima Gottfrieda Borna. — Odczyt ze skanu · XII 2026
+
+182. [Karl Kaerger, Die Sachsengängerei](https://www.digitale-sammlungen.de/de/view/bsb11481299?page=275) · DE  
+   Berlin (Parey) 1890, tabela XVI, s. 263–264. Gmina Loosen: 220 mieszkańców, 3 wyjeżdżających, dochód gruntowy 4,1 marki na osobę. Dóbr Loosen w tabeli nie ma. Roku tabela nie podaje. Najnowsze liczby dla powiatu w tekście są z 1888 r. — Odczyt ze skanu · XII 2026
+
+183. [Lista szlachty składającej hołd w 1772 roku](https://www.digitale-sammlungen.de/de/view/bsb11825837?page=60) · DE  
+   Vierteljahrsschrift für Wappen-, Siegel- und Familienkunde, t. 20, 1892, s. 52, nr 119. Mocodawca: „von Manteuffel-Kielpinski, Franz, Landgerichts-Assessor von Schlochau (W.: Rogala)”. Pełnomocnik: Franz Ewald auf Elsenau. — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
