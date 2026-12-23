@@ -192,6 +192,8 @@ W grudniu 1826 roku Łoża należała już, razem z Wyczechami, do Landschaftu, 
 
 W lutym 1833 roku sąd w Kwidzynie wystawił na sprzedaż także sąsiednie dobra Hammerstein. Należały do masy likwidacyjnej landrata Gerdesa, czyli do majątku przeznaczonego na spłatę wierzycieli. [143](https://www.digitale-sammlungen.de/de/view/bsb10001681?page=184)
 
+Długi zapisane na Łoży krążyły potem po Prusach jako papiery wartościowe. List zastawny nr 10 na dobrach Łoża i Wyczechy był wart tysiąc talarów. Według zgłoszenia von Toporskiego spłonął w grudniu 1847 roku w Rathsthal. [189](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS018713_67332498/page/n3/mode/1up) Sąd umorzył ten list 2 lutego 1853 roku. [190](https://www.digitale-sammlungen.de/de/view/bsb10486465?page=596) Trzy lata później najwyższy sąd pruski rozstrzygał spór o list z tym samym numerem i na tę samą kwotę. Zajęli go wierzyciele byłego właściciela dóbr T., a jego żona twierdziła, że papier należy do niej. Przegrała 8 października 1856 roku. [191](https://www.digitale-sammlungen.de/de/view/bsb10396819?page=413) Czy był to stary papier, czy nowy, wydany w jego miejsce, z wyroku nie wynika. Całą sprawę opisuje [Kronika Wyczech](https://adamzorib.github.io/wyczechy/#tryb56).
+
 ### Święty Franciszek przy dawnym trakcie
 
 Łoża leżała przy trakcie prowadzącym z Debrzna w stronę Czarnego, w lesistej okolicy. Od 1818 roku należała do nowo utworzonego powiatu człuchowskiego. W źródłach niemieckich odtąd łatwiej ją odszukać, dopisując do Loosen nazwę powiatu *Kreis Schlochau*. [7](https://dir.icm.edu.pl/pl/Slownik_geograficzny/Tom_V/762) [12](https://www.his-data.de/objekt/1/2/8/5/schlochau%2Ckrs%2Crahmen.htm)
@@ -830,6 +832,8 @@ Wybierz datę, żeby przejść do odpowiedniego miejsca w kronice.
 **X 1848** — Wspólny sąd patrymonialny Łoży i Wyczech w Czarnem. [135](https://archive.org/details/bub_gb_i8sDAAAAcAAJ/page/n917/mode/1up)
 
 **6 X 1852** — Rieck na liście wyborców do Pierwszej Izby. [148](https://www.digitale-sammlungen.de/de/view/bsb10014924?page=327)
+
+**8 X 1856** — Najwyższy sąd pruski oddala skargę o list zastawny na Łoży i Wyczechach. [191](https://www.digitale-sammlungen.de/de/view/bsb10396819?page=413)
 
 **1857** — Rieck z Łoży jest właścicielem dóbr i oskarżycielem policyjnym. [116](https://archive.org/details/bub_gb_UTgEAAAAcAAJ/page/n275/mode/1up)
 
@@ -1818,6 +1822,15 @@ Daty publikacji odróżniamy od dat opisanych wydarzeń. Przy jednostkach oznacz
 
 188. [Spis placówek pocztowo-telekomunikacyjnych, Dyrekcja Okręgu Poczt i Telegrafów w Szczecinie, stan z 1 stycznia 1948 roku](https://polona.pl/preview/0cff07c3-a387-443b-a4b5-32fe16f303d0) · PL  
    S. 32–33, obwód Człuchów. Łoży wśród agencji nie ma. — Odczyt ze skanu · XII 2026
+
+189. [Zeitung des Großherzogthums Posen, nr 45](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS018713_67332498/page/n3/mode/1up) · DE  
+   23 II 1848, s. 222. Obwieszczenie wystawione w Kwidzynie 5 II, list zastawny nr 10 na dobrach Loosen i Geglenfelde. — Odczyt ze skanu · XII 2026
+
+190. [Königlich Preußischer Staats-Anzeiger, 12 IV 1853](https://www.digitale-sammlungen.de/de/view/bsb10486465?page=596) · DE  
+   Obraz 596, ogłoszenie nr 488. List nr 10 „Loosen und Geglenfelde” na 1000 talarów umorzony wyrokiem sądu z 2 II 1853 r. — Odczyt ze skanu · XII 2026
+
+191. [Entscheidungen des Königlichen Obertribunals, tom 33, 1856](https://www.digitale-sammlungen.de/de/view/bsb10396819?page=413) · DE  
+   S. 401–402 (obrazy 413–414), nr 54. Spór o list zastawny „Loosen und Geglenfelde” nr 10. Wyrok z 8 X 1856 r. — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
