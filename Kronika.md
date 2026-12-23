@@ -224,6 +224,8 @@ W 1823 roku w Królewcu po raz pierwszy wydrukowano kronikę Prus z czasów krzy
 
 Dwór miał też własny sąd. W 1845 roku sędzią był Knoch, radca z Czarnego. Jesienią tego roku sąd wystawił na licytację gospodarstwo numer 12, należące do spadkobierców Joachima Christiana Pankowa. Liczyło 60 mórg i 121 prętów, czyli około 15 hektarów. Wyceniono je na 615 talarów i 15 srebrnych groszy. Sprzedaż miała się odbyć w Łoży 6 lutego 1846 roku. Wyniku nie znamy. [115](https://archive.org/details/bub_gb_i8oDAAAAcAAJ/page/n140/mode/1up) [114](https://archive.org/details/bub_gb_i8oDAAAAcAAJ/page/n717/mode/1up)
 
+Czterdzieści lat później pod młotek poszło znacznie mniejsze gospodarstwo. Należało do handlarza bydła Augusta Scheunemanna i miało niespełna trzy hektary. Sąd w Czarnem wyznaczył przymusową sprzedaż na 3 marca 1885 roku. Kto je kupił, nie wiemy. [173](https://www.digitale-sammlungen.de/de/view/bsb11575911?page=57)
+
 Trzy lata później ten sam sąd obejmował już dwa majątki. Jesienią 1848 roku zapisano go jako sąd patrymonialny Łoży i Wyczech z siedzibą w Czarnem. Wpłacił 20 talarów w imieniu nieletniej Caroline Prodöhl, gdy zbierano dobrowolne wpłaty na potrzeby państwa. Wspólny sąd sugeruje, że oba majątki miały wtedy jednego właściciela. Nazwiska wykaz nie podaje. [135](https://archive.org/details/bub_gb_i8sDAAAAcAAJ/page/n917/mode/1up)
 
 Podczas rewolucji 1848 roku właściciel dóbr Rieck podpisał odezwę z powiatu człuchowskiego. Sygnatariusze żądali, żeby nowe prawo wyborcze powstało na wspólnych obradach króla i sejmu. Miejscowości przy nazwisku nie ma, ale najpewniej był to Rieck z Łoży. [168](https://www.digitale-sammlungen.de/de/view/bsb10505447?page=17)
@@ -806,6 +808,8 @@ Wybierz datę, żeby przejść do odpowiedniego miejsca w kronice.
 **1876** — Pierwszy akt w zachowanej księdze zgonów sporządzono w Wyczechach. [16](https://metryki.genealodzy.pl/id5347)
 
 **1 XII 1885** — Dwie części Łoży. W 32 budynkach spisano 343 osoby. [19](https://pbc.gda.pl/dlibra/publication/11472/edition/7504)
+
+**3 III 1885** — Sąd w Czarnem wyznaczył przymusową sprzedaż gospodarstwa Augusta Scheunemanna. [173](https://www.digitale-sammlungen.de/de/view/bsb11575911?page=57)
 
 **1886–1887** — Nabór nauczyciela i wykaz szkoły z dwiema klasami. [20](https://pbc.gda.pl/Content/75749/Nr_022.pdf#page=8) [21](https://dlibra.bibliotekaelblaska.pl/Content/10211/PDF/34856_300.pdf#page=133)
 
@@ -1718,6 +1722,9 @@ Daty publikacji odróżniamy od dat opisanych wydarzeń. Przy jednostkach oznacz
 
 172. [Jahrbücher Johannes Lindenblatts oder Chronik Johannes von der Pusilie, Königsberg 1823](https://www.digitale-sammlungen.de/de/view/bsb10013540?page=36) · DE  
    S. XXX, lista zamawiających: „Die Dorfschule zu Loosen”. Odczyt ze skanu. — Odczyt ze skanu · XII 2026
+
+173. [Amtsblatt Marienwerder, 1885, s. 13](https://www.digitale-sammlungen.de/de/view/bsb11575911?page=57) · DE  
+   Poz. 102: przymusowa sprzedaż gospodarstwa handlarza bydła Augusta Scheunemanna w Łoży. Odczyt ze skanu. — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
