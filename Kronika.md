@@ -45,6 +45,8 @@ Dalszy ciąg przywileju na s. 87. Uzasadnienie ulgi, termin płatności, wosk i 
 
 To najstarszy znany nam dokument, który wymienia właściciela Łoży po odejściu Krzyżaków. O jakie wojny chodziło, nie napisano. [129](http://agadd2.home.net.pl/metrykalia/MK/0040/PL_1_4_1-040_0104.html)
 
+Kilkanaście lat wcześniej, około 1510 roku, wieś trafiła do spisu dziesięcin arcybiskupa gnieźnieńskiego. Zapisano ją jako Łoszan. Płacono po sześć groszy od łanu, a Łoża płaciła od siedmiu, razem 42 grosze. [209](https://www.digitale-sammlungen.de/de/view/bsb11486970?page=109) W 1360 roku dostała 44 włóki. Dlaczego dziesięcinę liczono tylko od siedmiu, spis nie wyjaśnia. Gwieździn płacił wtedy od 21 łanów, Bińcze od pięciu.
+
 ![Cała wieś Losen w przywileju z 1526 roku](assets/mk1526.webp)
 
 Pierwszy wiersz zaczyna się od słów „Losen integram”, czyli „całą Łożę”. Dalej jest „Gegenwoelde”, Wyczechy, z wyjątkiem ośmiu łanów Thomasa Beckera. Metryka Koronna, księga 40, s. 96. [129](http://agadd2.home.net.pl/metrykalia/MK/0040/PL_1_4_1-040_0104.html)
@@ -309,6 +311,8 @@ Jeden z ośmiu domów w dobrach znajdował się w folwarku Grünhof. Mieszkało 
 W 1885 roku we wsi stały 24 domy, a gospodarstw domowych było 39. W dobrach było ich 21 w ośmiu domach. W jednym domu mieszkało więc zwykle kilka rodzin. We wsi wypadało średnio ponad dziewięć osób na dom, w dobrach ponad piętnaście. Jak wyglądały te mieszkania, spis nie podaje. [19](https://pbc.gda.pl/dlibra/publication/11472/edition/7504)
 
 Pięć lat później we wsi było już tylko 180 osób, o czterdzieści mniej. W dobrach ubyły cztery, zostało 119. Gdzie wyjechali, spis nie mówi. Ani we wsi, ani przy dworze nie zapisano żadnego katolika. We wsi mieszkało czworo Żydów. [185](https://polona.pl/preview/84e3a6fc-bc58-47f0-b424-81021bd988c4)
+
+W grudniu 1895 roku we wsi było 195 osób, a w dobrach 125. W ciągu pięciu lat przybyło więc piętnaście osób po stronie wsi i sześć po stronie dworu. Gospodarstw domowych we wsi było 36, a w dobrach 21. Żydów spisano siedmioro. [208](https://www.digitale-sammlungen.de/de/view/bsb11865511?page=172) Tyle samo było ich dziesięć lat później.
 
 ![Wieś pod numerem 52](assets/spis160.jpg)
 
@@ -803,6 +807,8 @@ Wybierz datę, żeby przejść do odpowiedniego miejsca w kronice.
 
 **XV wiek** — Loosen wśród dóbr lennych komturii człuchowskiej. [124](https://archive.org/details/kpbc.umk.pl.EOD_OPEN_021_06_255251/page/n380/mode/1up)
 
+**1510–1511** — Łoża płaci arcybiskupowi dziesięcinę od siedmiu łanów. [209](https://www.digitale-sammlungen.de/de/view/bsb11486970?page=109)
+
 **21 VI 1526** — Zygmunt Stary daje Henningowi de Wolde nowy przywilej na całą Łożę. [129](http://agadd2.home.net.pl/metrykalia/MK/0040/PL_1_4_1-040_0104.html)
 
 **31 X 1557** — Zygmunt August potwierdza przywilej Henningowi i czterem jego braciom. [130](http://agadd2.home.net.pl/metrykalia/MK/0091/PL_1_4_1-091_0026.html)
@@ -904,6 +910,8 @@ Wybierz datę, żeby przejść do odpowiedniego miejsca w kronice.
 **1 XII 1890** — Spis: 180 osób we wsi i 119 w dobrach. Przez pięć lat wieś straciła czterdziestu mieszkańców. [185](https://polona.pl/preview/84e3a6fc-bc58-47f0-b424-81021bd988c4)
 
 **1892** — Ogłoszenie w sprawie miejsca pobytu Louisa Sommera. [23](https://pbc.gda.pl/Content/73369/Nr_041.pdf#page=1)
+
+**2 XII 1895** — Spis: 195 osób we wsi i 125 w dobrach. [208](https://www.digitale-sammlungen.de/de/view/bsb11865511?page=172)
 
 **IV 1897** — W Łoży zaczyna działać agencja pocztowa. [58](https://archive.org/details/kpbc.umk.pl.KM_02475_1897_083_264444/page/n4/mode/1up)
 
@@ -1925,6 +1933,12 @@ Daty publikacji odróżniamy od dat opisanych wydarzeń. Przy jednostkach oznacz
 
 207. [„Konitzer Tageblatt”, Naczelnik obwodu Łoża](https://bibliotekacyfrowa.eu/Content/84393/90201.pdf#page=2) · DE  
    13 X 1887, nr 239, s. 2. Nominacja Wilkensa i jego zastępcy von Münchowa. — Odczyt ze skanu · XII 2026
+
+208. [Gemeindelexikon für die Provinz Westpreußen, spis z 2 XII 1895](https://www.digitale-sammlungen.de/de/view/bsb11865511?page=172) · DE  
+   Berlin 1898, powiat Schlochau. Gmina nr 52 na s. 158–159, dobra nr 117 na s. 160–161. — Odczyt ze skanu · XII 2026
+
+209. [Jan Korytkowski, Arcybiskupi gnieźnieńscy, t. 1](https://www.digitale-sammlungen.de/de/view/bsb11486970?page=109) · PL  
+   Poznań 1888, s. 94–95. Dziesięciny arcybiskupa z lat 1510–1511. Łoszan, 7 łanów. — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
