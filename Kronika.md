@@ -24,11 +24,11 @@ Początek dokumentu nr 73 w wydaniu Paula Panskego. Nad tekstem Loosen, w treśc
 
 W pierwszej połowie XV wieku zakon spisywał swoje dochody i ludzi winnych mu służbę. Lotar Weber zestawił z takich ksiąg majątki komturii człuchowskiej. Łoża stoi wśród dóbr lennych, czyli takich, których posiadacze służyli zakonowi. Wsie płacące czynsz mają osobną listę. Ważnym źródłem był spis z lat 1437–1438, lecz przy samych nazwach Weber nie podaje daty. [124](https://archive.org/details/kpbc.umk.pl.EOD_OPEN_021_06_255251/page/n380/mode/1up)
 
-Był to zły czas. W 1433 roku kraj niszczyli husyci, a po nich wpadali Pomorzanie. Cztery lata później we wsiach należących do samego zakonu zajęta była niewiele ponad jedna czwarta gospodarstw. Historyk Karl Kasiske przypuszcza, że dobra rycerskie ucierpiały podobnie. Liczb dla Łoży nie podaje i my ich nie znamy. [125](https://archive.org/details/dlibra.bibliotekaelblaska.pl.35313.24054815/page/n51/mode/1up)
+Pierwsza połowa XV wieku była złym czasem. W 1433 roku kraj niszczyli husyci, a po nich wpadali Pomorzanie. Cztery lata później we wsiach należących do samego zakonu zajęta była niewiele ponad jedna czwarta gospodarstw. Historyk Karl Kasiske przypuszcza, że dobra rycerskie ucierpiały podobnie. Liczb dla Łoży nie podaje i my ich nie znamy. [125](https://archive.org/details/dlibra.bibliotekaelblaska.pl.35313.24054815/page/n51/mode/1up)
 
 ### Owies na świętego Marcina
 
-O ziemi dowiadujemy się czegoś więcej niż tylko tego, ile jej było. Wystawca wprost przyznał, że rola jest słaba. Tym uzasadnił ulgę. Każdego roku w dzień św. Marcina należało oddać jako płużne, czyli daninę od uprawianej ziemi, po jednym szeflu owsa z każdej **zasiedlonej** włóki. To jedno słowo zmienia rachunek. Bez wiadomości o tym, ile włók już obsadzono, nie da się ustalić, ile ziarna trafiało do zakonu. [1](https://kpbc.umk.pl/dlibra/publication/4307/edition/10318)
+O ziemi dowiadujemy się czegoś więcej niż tylko tego, ile jej było. Wystawca wprost przyznał, że rola jest słaba. Tym uzasadnił ulgę. Każdego roku w dzień św. Marcina należało oddać jako płużne, czyli daninę od uprawianej ziemi, po jednym szeflu owsa z każdej **zasiedlonej** włóki. To jedno słowo zmienia rachunek. Bez wiadomości o tym, ile włók już obsadzono, nie da się ustalić, ile ziarna trafiało do zakonu. [1](https://kpbc.umk.pl/dlibra/publication/4307/edition/10318) Szefel to dawna miara objętości zboża, a włóka to około 17 hektarów.
 
 Do tego dochodziły funt wosku i denar koloński na znak uznania zwierzchności. Zamiast denara kolońskiego można było dać pięć pruskich. Odbiorcy nadania mieli też stawiać się na wezwanie do służby i do pracy przy wznoszeniu, naprawie lub rozbiórce zamków. W gronie świadków znalazł się człuchowski komtur Heynrich von Tabach. [1](https://kpbc.umk.pl/dlibra/publication/4307/edition/10318)
 
@@ -55,9 +55,9 @@ Pierwszy wiersz zaczyna się od słów „Losen integram”, czyli „całą Ło
 
 ### Dziedzic jako świadek
 
-W czasach Rzeczypospolitej Łoża była wsią szlachecką w województwie pomorskim, na terenie starostwa człuchowskiego. Jednego z właścicieli spotykamy przy okazji wydarzenia w odległym o kilkanaście kilometrów Człuchowie. W 1569 roku lub niedługo potem starosta Stanisław Latalski powołał tam na pastora Johannesa Elarda. Sam rok 1569 to u Freytaga data odejścia poprzednika, brata Elarda. Dnia powołania historyk nie podaje. Na dokumencie jako świadek wystąpił dziedzic Łoży, Mathäus de Sylva. [4](https://dlibra.bibliotekaelblaska.pl/Content/49813/PDF/Heft48.pdf#page=78) [6](https://poewangelicku.pl/przewodnik/dziedzictwo/de/loza-cmentarz.html)
+W czasach Rzeczypospolitej Łoża była wsią szlachecką w województwie pomorskim, na terenie starostwa człuchowskiego. Jednego z właścicieli spotykamy przy okazji wydarzenia w odległym o kilkanaście kilometrów Człuchowie. W 1569 roku lub niedługo potem starosta Stanisław Latalski powołał tam na pastora Johannesa Elarda. Znamy tę sprawę od historyka Hermanna Freytaga. Według niego w 1569 roku odszedł poprzednik, brat Elarda. Dnia powołania Freytag nie podaje. Na dokumencie jako świadek wystąpił dziedzic Łoży, Mathäus de Sylva. [4](https://dlibra.bibliotekaelblaska.pl/Content/49813/PDF/Heft48.pdf#page=78) [6](https://poewangelicku.pl/przewodnik/dziedzictwo/de/loza-cmentarz.html)
 
-Historyk Hermann Freytag obok łacińskiego *de Sylva* wpisał niemieckie *vom Walde*. Przypuszczał, że świadek był ewangelikiem i krewnym pomorskiego ochmistrza o tym nazwisku. Obok niego świadczyli Christian Manteuffel z Woltersdorfu oraz bracia Petrus i Markus Borne. Oba nazwiska wrócą w dziejach Łoży: Borne w 1589 roku, Manteuffel w XVIII wieku. Pokrewieństwa tych osób nie znamy. W polskim herbarzu pod rokiem 1570 spotykamy z kolei Macieja a Walde. Obok siebie pojawiają się nazwy trzech miejscowości, które dziś należą do gminy Czarne. To Łoża, Raciniewo i Wyczechy. Herbarz nie objaśnia nazwy Gilgenfeld. Jej połączenie z Wyczechami to nasz wniosek. Potwierdza go rejestr z 1570 roku, bo Maciej a Walde płacił także w Wyczechach. [110](https://jbc.bj.uj.edu.pl/Content/798568/NDIGDRUK048573.pdf#page=258) [4](https://dlibra.bibliotekaelblaska.pl/Content/49813/PDF/Heft48.pdf#page=78) [5](https://bc.radom.pl/Content/44457/53-2764.pdf#page=137)
+Freytag obok łacińskiego *de Sylva* wpisał niemieckie *vom Walde*. Przypuszczał, że świadek był ewangelikiem i krewnym pomorskiego ochmistrza o tym nazwisku. Obok niego świadczyli Christian Manteuffel z Woltersdorfu oraz bracia Petrus i Markus Borne. Oba nazwiska wrócą w dziejach Łoży: Borne w 1589 roku, Manteuffel w XVIII wieku. Pokrewieństwa tych osób nie znamy. W polskim herbarzu pod rokiem 1570 spotykamy z kolei Macieja a Walde. Obok siebie pojawiają się nazwy trzech miejscowości, które dziś należą do gminy Czarne. To Łoża, Raciniewo i Gilgenfeld, czyli najpewniej Wyczechy. Herbarz tej ostatniej nazwy nie objaśnia, to nasz wniosek. Potwierdza go rejestr z 1570 roku, bo Maciej a Walde płacił także w Wyczechach. [110](https://jbc.bj.uj.edu.pl/Content/798568/NDIGDRUK048573.pdf#page=258) [4](https://dlibra.bibliotekaelblaska.pl/Content/49813/PDF/Heft48.pdf#page=78) [5](https://bc.radom.pl/Content/44457/53-2764.pdf#page=137)
 
 O braciach Borne można powiedzieć coś więcej. Freytag nazywa ich dziedzicami Breitenfelde, czyli Sierpowa. W rejestrze poborowym z 1570 roku Piotr i Marek Bornowie płacą właśnie tam podatek od 28 osiadłych łanów. Zgadzają się imiona, wieś i czas. Wnioskujemy więc, że to ci sami ludzie, choć rejestr nie nazywa ich braćmi. Czy krewnym braci był pastor Johann Borne, nie wiemy. [110](https://jbc.bj.uj.edu.pl/Content/798568/NDIGDRUK048573.pdf#page=258) [4](https://dlibra.bibliotekaelblaska.pl/Content/49813/PDF/Heft48.pdf#page=78)
 
@@ -170,7 +170,7 @@ Obławą w powiecie kierował Gerdes, właściciel dóbr i poborca podatków ze 
 
 ## 1805–1873 · Co trzecią niedzielę z Czarnego
 
-W wieży wisiał dzwon, w kościele był też mały dzwonek. W ołtarzu stała rzeźbiona postać Ukrzyżowanego. Po bokach znajdowały się obrazy Matki Boskiej Bolesnej i świętego Jana. Tyle szczegółów dawnego wnętrza można odtworzyć z opisu przywołanego przez Łukasza Sikorrę. [6](https://poewangelicku.pl/przewodnik/dziedzictwo/de/loza-cmentarz.html)
+W wieży wisiał dzwon, w kościele był też mały dzwonek. W ołtarzu stała rzeźbiona postać Ukrzyżowanego. Po bokach znajdowały się obrazy Matki Boskiej Bolesnej i świętego Jana. Tak wyglądało wnętrze dawnego kościoła według opisu, który przytacza Łukasz Sikorra. [6](https://poewangelicku.pl/przewodnik/dziedzictwo/de/loza-cmentarz.html)
 
 ### Spadek po landracie Gerdesie
 
@@ -208,7 +208,7 @@ Dwie następne teczki dotyczą rachunków z lat 1846–1848 i dzierżawy gruntó
 
 ### Czterdzieści sześć osób?
 
-Ten sam słownik podaje, że Łoża jest wsią szlachecką, a jako zwierzchność wpisuje Geglenfelde, czyli Wyczechy. Mieszkańców liczy zaledwie 46. Ta liczba to zagadka, bo w 1789 roku było tu dziewiętnaście palenisk, a w 1858 roku 316 osób. Liczba jest najpewniej niepełna, może obejmuje tylko część wsi. Autorzy tego nie wyjaśniają. [101](https://archive.org/details/10000947bsb/page/n133/mode/1up) [10](https://archive.org/details/10000859bsb/page/n272/mode/1up) [54](https://archive.org/details/WestPrussia-AddressBooks/Statistisch%20Topographisches%20Adress-Handbuch%20von%20Westpreussen%201858/page/n346/mode/1up) Zwierzchność w Wyczechach łatwiej zrozumieć: w 1825 roku obie wsie należały do jednego spadku. [146](https://www.digitale-sammlungen.de/de/view/bsb10014899?page=265)
+Słownik miejscowości Prus z 1822 roku podaje, że Łoża jest wsią szlachecką. Jako zwierzchność wpisuje Geglenfelde, czyli Wyczechy. Mieszkańców liczy zaledwie 46. Ta liczba to zagadka, bo w 1789 roku było tu dziewiętnaście palenisk, a w 1858 roku 316 osób. Liczba jest najpewniej niepełna, może obejmuje tylko część wsi. Autorzy tego nie wyjaśniają. [101](https://archive.org/details/10000947bsb/page/n133/mode/1up) [10](https://archive.org/details/10000859bsb/page/n272/mode/1up) [54](https://archive.org/details/WestPrussia-AddressBooks/Statistisch%20Topographisches%20Adress-Handbuch%20von%20Westpreussen%201858/page/n346/mode/1up) Zwierzchność w Wyczechach łatwiej zrozumieć: w 1825 roku obie wsie należały do jednego spadku. [146](https://www.digitale-sammlungen.de/de/view/bsb10014899?page=265)
 
 Leksykon Niemiec Eugena Huhna, w tomie z 1846 roku, liczy w Loosen 21 domów i 180 mieszkańców. [112](https://archive.org/details/11416182bsb/page/n181/mode/1up)
 
@@ -216,23 +216,25 @@ Leksykon Niemiec Eugena Huhna, w tomie z 1846 roku, liczy w Loosen 21 domów i 1
 
 Pozycja 2986. W kolumnie zwierzchności Geglenfelde, czyli Wyczechy. Dalej filia Hammersteinu i 46 osób. [101](https://archive.org/details/10000947bsb/page/n133/mode/1up)
 
-### Trzysta dwadzieścia osób pod trzydziestoma dachami
+### Szkoła, która zamówiła kronikę
 
 W 1823 roku w Królewcu po raz pierwszy wydrukowano kronikę Prus z czasów krzyżackich, którą przypisywano Janowi z Pusilii. Na początku książki jest lista tych, którzy ją zamówili. Obok uczonych i urzędników stoi na niej kilkadziesiąt wiejskich szkół, a wśród nich „Die Dorfschule zu Loosen”. To najstarszy znany nam ślad szkoły w Łoży. Kto zdecydował o zakupie i kto za niego zapłacił, lista nie podaje. [172](https://www.digitale-sammlungen.de/de/view/bsb10013540?page=36)
 
 8 stycznia 1843 roku władze w Kwidzynie publicznie pochwaliły nauczyciela Ulricha z Łoży. Założył szkółkę drzew i sadził szlachetne gatunki drzew. Razem z nim wyróżniono Haßa z Czarnego. Ulrich jest najstarszym nauczycielem z Łoży, którego nazwisko znamy. [150](https://www.digitale-sammlungen.de/de/view/bsb10014915?page=58)
 
+### Rieckowie i dworski sąd
+
 Dwór miał też własny sąd. W 1845 roku sędzią był Knoch, radca z Czarnego. Jesienią tego roku sąd wystawił na licytację gospodarstwo numer 12, należące do spadkobierców Joachima Christiana Pankowa. Liczyło 60 mórg i 121 prętów, czyli około 15 hektarów. Wyceniono je na 615 talarów i 15 srebrnych groszy. Sprzedaż miała się odbyć w Łoży 6 lutego 1846 roku. Wyniku nie znamy. [115](https://archive.org/details/bub_gb_i8oDAAAAcAAJ/page/n140/mode/1up) [114](https://archive.org/details/bub_gb_i8oDAAAAcAAJ/page/n717/mode/1up)
 
-Czterdzieści lat później pod młotek poszło znacznie mniejsze gospodarstwo. Należało do handlarza bydła Augusta Scheunemanna i miało niespełna trzy hektary. Sąd w Czarnem wyznaczył przymusową sprzedaż na 3 marca 1885 roku. Kto je kupił, nie wiemy. [173](https://www.digitale-sammlungen.de/de/view/bsb11575911?page=57)
-
-Trzy lata później ten sam sąd obejmował już dwa majątki. Jesienią 1848 roku zapisano go jako sąd patrymonialny Łoży i Wyczech z siedzibą w Czarnem. Wpłacił 20 talarów w imieniu nieletniej Caroline Prodöhl, gdy zbierano dobrowolne wpłaty na potrzeby państwa. Wspólny sąd sugeruje, że oba majątki miały wtedy jednego właściciela. Nazwiska wykaz nie podaje. [135](https://archive.org/details/bub_gb_i8sDAAAAcAAJ/page/n917/mode/1up)
+W 1848 roku sąd dworski z Łoży obejmował już dwa majątki. Jesienią zapisano go jako sąd patrymonialny Łoży i Wyczech z siedzibą w Czarnem. Wpłacił 20 talarów w imieniu nieletniej Caroline Prodöhl, gdy zbierano dobrowolne wpłaty na potrzeby państwa. Wspólny sąd sugeruje, że oba majątki miały wtedy jednego właściciela. Nazwiska wykaz nie podaje. [135](https://archive.org/details/bub_gb_i8sDAAAAcAAJ/page/n917/mode/1up)
 
 Podczas rewolucji 1848 roku właściciel dóbr Rieck podpisał odezwę z powiatu człuchowskiego. Sygnatariusze żądali, żeby nowe prawo wyborcze powstało na wspólnych obradach króla i sejmu. Miejscowości przy nazwisku nie ma, ale najpewniej był to Rieck z Łoży. [168](https://www.digitale-sammlungen.de/de/view/bsb10505447?page=17)
 
 W październiku 1852 roku Rieck, właściciel dóbr rycerskich w Łoży, był na liście trzydziestu wyborców, którzy mieli wybrać posła do Pierwszej Izby, wyższej izby pruskiego parlamentu. O miejscu na liście decydowały podatki. Rieck płacił rocznie 129 talarów i 14 srebrnych groszy podatku gruntowego oraz 60 talarów dochodowego. To najstarsza znana nam drukowana wiadomość z epoki o Rieckach w Łoży. Czy to ten sam człowiek, którego „Kś. F.” obwinił o los kościoła, nie wiemy. [148](https://www.digitale-sammlungen.de/de/view/bsb10014924?page=327) [7](https://dir.icm.edu.pl/pl/Slownik_geograficzny/Tom_V/762)
 
 Od 1 stycznia 1857 roku dwór w Łoży miał własnego oskarżyciela policyjnego. Został nim Rieck. Wcześniej tę funkcję pełnił tu Heller z Czarnego. [149](https://www.digitale-sammlungen.de/de/view/bsb10014929?page=24) Latem tego roku dziennik urzędowy znów nazwał Riecka z Łoży właścicielem dóbr rycerskich i oskarżycielem policyjnym w tutejszym okręgu dworskim. Zastępcą wyznaczono mu Hellera, burmistrza Czarnego. [116](https://archive.org/details/bub_gb_UTgEAAAAcAAJ/page/n275/mode/1up)
+
+### Trzysta dwadzieścia osób pod trzydziestoma dachami
 
 Z tego samego roku pochodzi wykaz dóbr rycerskich całych Prus. Riecka podaje przy sąsiednim Geglenfelde, czyli w Wyczechach. Łoży wśród dóbr powiatu człuchowskiego nie wymienia w ogóle. Powodu nie znamy. Mogła być wtedy liczona razem z Wyczechami, ale to tylko przypuszczenie. [139](https://iiif.onb.ac.at/images/ABO/Z22511040X/00000067/full/full/0/native.jpg)
 
@@ -262,9 +264,9 @@ Na pierwszej karcie księgi zgonów z 1876 roku ktoś starannie wpisał nazwę m
 
 ### Urząd po sąsiedzku
 
-18 czerwca 1874 roku z czterech gmin wiejskich i ośmiu obszarów dworskich utworzono *Amtsbezirk Loosen*. Do okręgu należały między innymi Łoża, Olszanowo, Raciniewo, Wyczechy i dobra Bińcze. Początkowo sprawami okręgu zajmował się naczelnik w Wyczechach. [15](https://www.territorial.de/pommern/schlocha/loosen.htm)
+18 czerwca 1874 roku z czterech gmin wiejskich i ośmiu obszarów dworskich, czyli majątków będących osobnymi jednostkami, utworzono *Amtsbezirk Loosen*. Do okręgu należały między innymi Łoża, Olszanowo, Raciniewo, Wyczechy i dobra Bińcze. Początkowo sprawami okręgu zajmował się naczelnik w Wyczechach. [15](https://www.territorial.de/pommern/schlocha/loosen.htm)
 
-Okręgiem kierowali kolejno ludzie z różnych majątków. W 1874 roku był to Rieck z Wyczech, od października 1887 roku Wilkens z Bińcza. [15](https://www.territorial.de/pommern/schlocha/loosen.htm) W grudniu 1890 roku zastępcą naczelnika został Metzing, prywatny leśniczy z Bińcza. Pół roku później był nim Fink, właściciel dóbr Rittersberg, dzisiejszego Grodziska. W maju 1897 roku ogłoszono Finka naczelnikiem. Wykaz okręgu podaje go jeszcze przy kadencjach od 1903 i 1909 roku. [104](https://archive.org/details/pbc.gda.pl.Nr_19_76402/page/n7/mode/1up) [15](https://www.territorial.de/pommern/schlocha/loosen.htm)
+Okręgiem kierowali kolejno ludzie z różnych majątków. W 1874 roku był to Rieck z Wyczech, od października 1887 roku Wilkens z Bińcza. [15](https://www.territorial.de/pommern/schlocha/loosen.htm) W grudniu 1890 roku zastępcą naczelnika został Metzing, prywatny leśniczy z Bińcza. Pół roku później był nim Fink, właściciel dóbr Rittersberg, dzisiejszego Grodziska. W styczniu 1894 roku naczelnikiem mianowano barona von der Goltza, [właściciela dóbr w Bińczu](https://adamzorib.github.io/bincze/#swinie96). W maju 1897 roku ogłoszono Finka naczelnikiem. Wykaz okręgu podaje go jeszcze przy kadencjach od 1903 i 1909 roku. [104](https://archive.org/details/pbc.gda.pl.Nr_19_76402/page/n7/mode/1up) [15](https://www.territorial.de/pommern/schlocha/loosen.htm)
 
 Równolegle w źródłach pojawia się *Standesamt Loosen*. To urząd stanu cywilnego. Pod jego nazwą przechowuje się księgi obejmujące rodziny z kilku miejscowości. Miejsca sporządzenia aktu, zamieszkania zgłaszającego i samego zdarzenia mogą się różnić. Dlatego w odpisie rodzinnym warto zanotować każde z nich. [17](https://westpreussen.de/pages/forschungshilfen/standesamtsregister/quellen.php?ID=354) [16](https://metryki.genealodzy.pl/id5347) [34](https://agoff.de/?p=94682)
 
@@ -292,7 +294,7 @@ Jeden z ośmiu domów w dobrach znajdował się w folwarku Grünhof. Mieszkało 
 
 ### Dlaczego trzydzieści dwa domy to sześćdziesiąt gospodarstw?
 
-W kolumnie 15 liczono budynki mieszkalne, również puste. Kolumna 16 obejmuje gospodarstwa domowe, łącznie z zakładami zbiorowymi. W pierwszej części Łoży widać 24 budynki i 39 gospodarstw, w drugiej 8 i 21. Przeciętnie na budynek przypadało tu odpowiednio nieco ponad dziewięć i ponad piętnaście osób. To różnica między dwiema częściami tej samej miejscowości. Spis nie podaje, jak wyglądały mieszkania w poszczególnych domach. [19](https://pbc.gda.pl/dlibra/publication/11472/edition/7504)
+W 1885 roku we wsi stały 24 domy, a gospodarstw domowych było 39. W dobrach było ich 21 w ośmiu domach. W jednym domu mieszkało więc zwykle kilka rodzin. We wsi wypadało średnio ponad dziewięć osób na dom, w dobrach ponad piętnaście. Jak wyglądały te mieszkania, spis nie podaje. [19](https://pbc.gda.pl/dlibra/publication/11472/edition/7504)
 
 ![Wieś pod numerem 52](assets/spis160.jpg)
 
@@ -337,7 +339,13 @@ W podręczniku z 1868 roku przy Raciniewie wpisano w rubryce związku szkolnego
 
 Jesienią 1904 roku prasa informowała już o nadzorze nad nową szkołą w Raciniewie, a w styczniu następnego roku o poszukiwaniu tam nauczyciela. W 1911 roku P. Gehrke nadal umieszczał Łożę wśród szkół z dwoma nauczycielami. W statystyce na 1 maja 1927 roku policzono w Łoży 18 chłopców i 39 dziewcząt. Różnica między 182 uczniami w 1887 roku a 57 po czterdziestu latach dotyczy całej szkoły. Ile dzieci pochodziło z samej Łoży, wciąż nie wiadomo. [21](https://dlibra.bibliotekaelblaska.pl/Content/10211/PDF/34856_300.pdf#page=133) [79](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77539808/page/n1/mode/1up) [80](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77549500/page/n2/mode/1up) [81](https://pbc.gda.pl/Content/79781/Od_17240_8_1911.pdf#page=89) [82](https://archive.org/details/dlibra.bibliotekaelblaska.pl.KD.2791.2_300.1137143112)
 
+![Trzy klasy i 57 dzieci](assets/loza1927.jpg)
+
+Strona 74, czwarty wiersz od dołu. Nr 247, Loosen. W kolumnach 9 i 10 osobno chłopcy i dziewczęta, w jedenastej suma. [82](https://archive.org/details/dlibra.bibliotekaelblaska.pl.KD.2791.2_300.1137143112)
+
 ### Licytacja, pożar i mistrz murarski z Berlina
+
+W 1885 roku pod młotek poszło niewielkie gospodarstwo we wsi. Należało do handlarza bydła Augusta Scheunemanna i miało niespełna trzy hektary. Sąd w Czarnem wyznaczył przymusową sprzedaż na 3 marca 1885 roku. Kto je kupił, nie wiemy. [173](https://www.digitale-sammlungen.de/de/view/bsb11575911?page=57)
 
 W lipcu 1889 roku toruńska gazeta doniosła, że dobra rycerskie Loosen pod Czarnem zostaną 13 września zlicytowane na wniosek jednego ze spadkobierców. Liczba hektarów stoi w zagięciu strony i jest słabo czytelna, zapewne 853. Wyniku licytacji nie znaleźliśmy. [56](https://archive.org/details/kpbc.umk.pl.KM_01427_1889_161_154375)
 
@@ -371,7 +379,7 @@ Pozycja 4414 z 8 października 1892 roku. Kilka wierszy wystarcza do ustalenia i
 
 Pod koniec października 1897 roku na drodze z Gockowa do Łoży zginął Friedrich Michalke, robotnik z Gockowa. Przewoził młockarnię i dostał się pod jej koła. Zmarł na miejscu. Gazeta nie podała dokładnego dnia ani tego, dokąd wieziono maszynę. [123](https://archive.org/details/kpbc.umk.pl.KM_02475_1897_256_264783/page/n1/mode/1up)
 
-Jesienią 1899 roku nastąpiła kolejna zmiana w urzędzie stanu cywilnego. Dotychczasowy zastępca Grunewald wyprowadził się. Na jego miejsce powołano Schrödera z Łoży, zastępcę przełożonego obszaru dworskiego. Także tym razem praca dla majątku łączyła się z obowiązkami wobec rodzin w całej okolicy. [24](https://pbc.gda.pl/Content/74004/Nr_044.pdf#page=1)
+Jesienią 1899 roku nastąpiła kolejna zmiana w urzędzie stanu cywilnego. Dotychczasowy zastępca Grunewald, najpewniej ten sam, którego w 1889 roku zapisano jako Grunenwalda, wyprowadził się. Na jego miejsce powołano Schrödera z Łoży, zastępcę przełożonego obszaru dworskiego. Także tym razem praca dla majątku łączyła się z obowiązkami wobec rodzin w całej okolicy. [24](https://pbc.gda.pl/Content/74004/Nr_044.pdf#page=1)
 
 ![Schröder zastępuje Grunewalda](assets/zastepca.webp)
 
@@ -431,7 +439,7 @@ Z dawnego zespołu dworskiego internetowa baza dworów i pałaców opisuje park 
 
 ### Transformator w Łoży i drugi w Grünhofie
 
-Elektrownia nad Gwdą, należąca do spółdzielni założonej w 1902 roku, pracowała od 1 stycznia 1904 roku. Plan jej linii, opublikowany w 1907 roku, pokazuje przy Łoży transformator o mocy 20 kilowatów. Drugi, piętnastokilowatowy, stał osobno w folwarku Grünhof. W Wyczechach linia się rozgałęziała, ale transformatora tam nie zaznaczono. Do lipca 1906 roku prąd najpewniej więc do Łoży dotarł. Dokładnej daty nie znamy. Z planu nie wynika też, czy zasilał domy, dwór, czy tylko maszyny. [109](https://archive.org/details/elektrotechnische-zeitschrift-28.1907/page/n1054/mode/1up)
+Elektrownia nad Gwdą, należąca do spółdzielni założonej w 1902 roku, pracowała od 1 stycznia 1904 roku. Plan jej linii, opublikowany w 1907 roku, pokazuje przy Łoży transformator o mocy 20 kilowatów. Drugi, piętnastokilowatowy, stał osobno w folwarku Grünhof. W Wyczechach linia się rozgałęziała, ale transformatora tam nie zaznaczono. Plan pokazuje stan z 1 lipca 1906 roku, więc prąd najpewniej był w Łoży już wtedy. Dokładnej daty nie znamy. Z planu nie wynika też, czy zasilał domy, dwór, czy tylko maszyny. [109](https://archive.org/details/elektrotechnische-zeitschrift-28.1907/page/n1054/mode/1up)
 
 ### We wsi ubywało ludzi, w majątku przybywało
 
@@ -482,10 +490,6 @@ W czerwcu 1929 roku dr von Gause zasiadał też w komisji, która w Międzyrz
 ![Do kogo zwrócić się po pożarze?](assets/danzig.webp)
 
 W kalendarzu na 1928 rok obok nazwiska i imienia członka rady wydrukowano nazwę majątku Loosen. [35](https://archive.org/details/dlibra.bibliotekaelblaska.pl.1928_300.179126615/page/n119/mode/1up)
-
-![Trzy klasy i 57 dzieci](assets/loza1927.jpg)
-
-Strona 74, czwarty wiersz od dołu. Nr 247, Loosen. W kolumnach 9 i 10 osobno chłopcy i dziewczęta, w jedenastej suma. [82](https://archive.org/details/dlibra.bibliotekaelblaska.pl.KD.2791.2_300.1137143112)
 
 ### Siedemdziesiąt trzy wpisy na listach strat
 
@@ -578,11 +582,11 @@ W sierpniu 1948 roku mieszkańcy mogli przeczytać w dzienniku wojewódzkim, że
 
 Rok 1945 przyniósł zmianę granicy i niemal całkowitą zmianę życia na ziemi człuchowskiej. Część niemieckich mieszkańców uciekła w czasie wojny, kolejnych wysiedlono po jej zakończeniu. Do wsi w powiecie przyjeżdżały polskie rodziny. W dokumentach urzędu w Człuchowie obok siebie występują informacje o wyjazdach ludności niemieckiej, wykazy przybyłych i zestawienia dostępnych gospodarstw. [42](https://www.szukajwarchiwach.gov.pl/de/zespol/-/zespol/68299)
 
-Dla samej wsi nie znamy liczb, ale znamy je dla powiatu. We wrześniu 1945 roku były w nim 5732 gospodarstwa do 100 hektarów, a osadnicy zajęli 2325. 15 stycznia 1946 roku do wysiedlenia przeznaczono 23 639 Niemców, z tego 18 208 na wsi. [170](https://www.digitale-sammlungen.de/de/view/bsb00139627?page=199) W marcu 1947 roku zostało ich w powiecie około 14 tysięcy. [171](https://www.digitale-sammlungen.de/de/view/bsb00139625?page=520)
+Ile gospodarstw zajęli osadnicy w samej wsi i ilu Niemców stąd wysiedlono, nie wiemy. Znamy liczby dla całego powiatu. We wrześniu 1945 roku były w nim 5732 gospodarstwa do 100 hektarów, a osadnicy zajęli 2325. 15 stycznia 1946 roku do wysiedlenia przeznaczono 23 639 Niemców, z tego 18 208 na wsi. [170](https://www.digitale-sammlungen.de/de/view/bsb00139627?page=199) W marcu 1947 roku zostało ich w powiecie około 14 tysięcy. [171](https://www.digitale-sammlungen.de/de/view/bsb00139625?page=520)
 
 W przypadku Łoży opowieść o konkretnym domu można zacząć od zachowanych w Słupsku akt gminy z lat 1946–1954. Urzędnicy ustalali, ile osób pomieszczą budynki, kto objął ziemię i co na niej zasiano. W zbiorze są księgi meldunkowe, wykazy osadników rolnych, protokoły zebrań i spisy osób przesiedlonych w ramach akcji „Wisła”, określonej w opisie skrótem „W”. [43](https://www.szukajwarchiwach.gov.pl/zespol/-/zespol/76970)
 
-14 września 1947 roku starostwo naliczyło w Łoży dziesięć rodzin polskich i jedną ukraińską. To liczba rodzin, nie osób. Rodzina ukraińska znalazła się tu w ramach akcji „Wisła”. Tak nazwano przymusowe wysiedlenie ludności ukraińskiej z południowo-wschodniej Polski, które wojsko rozpoczęło 28 kwietnia 1947 roku, i osiedlenie jej w rozproszeniu na ziemiach zachodnich i północnych. Zielonki tabela nie wymienia. Nie wiemy, czy ją pominięto, czy policzono razem z Łożą. [156](https://bazhum.muzhp.pl/media/texts/supskie-studia-historyczne/1997-tom-5/slupskie_studia_historyczne-r1997-t5-s227-238.pdf#page=12)
+14 września 1947 roku starostwo naliczyło w Łoży dziesięć rodzin polskich i jedną ukraińską. To liczba rodzin, nie osób. Rodzina ukraińska znalazła się tu w ramach akcji „Wisła”. Tak nazwano przymusowe wysiedlenie ludności ukraińskiej z południowo-wschodniej Polski, które wojsko rozpoczęło 28 kwietnia 1947 roku, i osiedlenie jej w rozproszeniu na ziemiach zachodnich i północnych. Zielonki, czyli dawnego folwarku Grünhof, tabela nie wymienia. Nie wiemy, czy ją pominięto, czy policzono razem z Łożą. [156](https://bazhum.muzhp.pl/media/texts/supskie-studia-historyczne/1997-tom-5/slupskie_studia_historyczne-r1997-t5-s227-238.pdf#page=12)
 
 W 1953 roku władze województwa planowały w Łoży lekcje ukraińskiego dla piętnaściorga dzieci. Do otwarcia nie doszło. Skąd miało być tylu uczniów, skoro sześć lat wcześniej naliczono jedną ukraińską rodzinę, nie wiemy. [166](https://osvita.org.pl/uploads/images/01/rm08.pdf)
 
@@ -645,7 +649,7 @@ Pod sygnaturą 27/804/0/1.3/25 zachował się gminny wykaz osadników rolnych z 
 
 ### Co stało się z pałacem
 
-O powojennych losach dworu mówi maszynopis ewidencji parku z czerwca 1979 roku. Pałac był murowany, dwukondygnacyjny, na kamiennym fundamencie, kryty papą. W południowo-wschodniej części miał czworokątną wieżę ze śladami po zegarze, od zachodu oszkloną werandę. Po wojnie przez pewien czas mieściła się w nim „GRN z Biskupnicy”. Skrótu autor nie rozwinął. Potem budynek przejął PGR Łoża. Mieszkano w nim do 1976 roku. W 1979 roku był już zrujnowany, a jako właściciela wpisano kombinat rolny w Wyczechach. [69](https://zabytek.pl/pl/obiekty/park-palacowy-862979)
+O powojennych losach dworu mówi maszynopis ewidencji parku z czerwca 1979 roku. Pałac był murowany, dwukondygnacyjny, na kamiennym fundamencie, kryty papą. W południowo-wschodniej części miał czworokątną wieżę ze śladami po zegarze, od zachodu oszkloną werandę. Po wojnie przez pewien czas mieściła się w nim „GRN z Biskupnicy”. To najpewniej gminna rada narodowa. Potem budynek przejął PGR Łoża. Mieszkano w nim do 1976 roku. W 1979 roku był już zrujnowany, a jako właściciela wpisano kombinat rolny w Wyczechach. [69](https://zabytek.pl/pl/obiekty/park-palacowy-862979)
 
 Karta zespołu folwarcznego z 1989 roku mówi o pałacu „rozebranym kilka lat temu”. Rozbiórka przypada więc na lata między 1979 a 1989 rokiem. Dokładnej daty nie znaleźliśmy, podobnie jak dat utworzenia i likwidacji gospodarstwa państwowego. Fotografii z tej dokumentacji nie zamieszczamy, bo nie znamy praw do ich reprodukcji. [69](https://zabytek.pl/pl/obiekty/park-palacowy-862979)
 
@@ -667,13 +671,13 @@ Dziś w Łoży nie ma kościoła ani kaplicy. Wieś należy do parafii Świętej
 
 Urzędowy spis dróg pokazuje stan z końca 1966 roku. Łoża była wtedy węzłem dróg lokalnych. Prowadziły stąd do Gockowa, Zalesia, Wyczech i Biskupnicy, do Breńska przez Strzeszyn oraz do Raciniewa i Ostrowa. Do gospodarstwa w Łoży wiodła droga zakładowa, a utrzymywał ją PGR Wyczechy. Pięć lat później w spisie dróg lokalnych zostały dwie przez Łożę: z Wyczech do Biskupnicy i przez Raciniewo do Nadziejewa. [126](https://archive.org/details/jbc.bj.uj.edu.pl.0003_NDIGCZAS038477_107665341/page/n7/mode/1up) [127](https://archive.org/details/jbc.bj.uj.edu.pl.0003_NDIGCZAS038477_107665341/page/n44/mode/1up) [128](https://archive.org/details/jbc.bj.uj.edu.pl.0011_NDIGCZAS038527_106118426/page/n5/mode/1up)
 
-W wykazie dróg zakładowych, ogłoszonym w lipcu 1988 roku, Łoża występuje sześć razy. Cztery kolejne numery należały do PGR Wyczechy. Numer 39 06 123 Z zaczynał się przy drodze 39 476. Dalej zapisano drogi z Gockowa i Zalesia, wreszcie pod numerem 39 06 126 Z drogę z Łoży do Raciniewa. Dwiema dalszymi, z Łoży do drogi 201 i z Łoży do Biernatki, zarządzało Nadleśnictwo Człuchów. [87](https://bibliotekacyfrowa.eu/Content/434/465.pdf#page=11)
+W wykazie dróg zakładowych, ogłoszonym w lipcu 1988 roku, Łoża występuje sześć razy. Czterema drogami zarządzał PGR Wyczechy, a dwiema, w tym drogą do Biernatki, Nadleśnictwo Człuchów. [87](https://bibliotekacyfrowa.eu/Content/434/465.pdf#page=11)
 
 W lipcu 1994 roku inną mapę okolicy nakreślił „Głos Czarnego”. Obsługiwane przez pocztę w Wyczechach wsie to także Domisław, Nadziejewo i Łoża. Ta ostatnia była najmniejsza, miała według gazety 108 mieszkańców. Doręczycielem był Dariusz Kownacki. Naczelniczka Teresa Słyk tłumaczyła, że na życzenie można było dostać do domu prasę i część artykułów pierwszej potrzeby. Taka usługa przydawała się szczególnie osobom starszym i samotnym. [88](https://bibliotekacyfrowa.eu/Content/27227/29238-0001.pdf#page=6)
 
 ### Pięć działek w Łoży
 
-Po likwidacji PGR Wyczechy Agencja Własności Rolnej Skarbu Państwa wystawiła na sprzedaż nieruchomość o nazwie „Łoża”. W obrębie Łoża leżało pięć działek o numerach **25/3, 42/3, 81, 83/11 i 95/2**. W 2000 roku figurowały w księdze wieczystej nr 21179 w Człuchowie. Miały razem 201,63 ha. Więcej ziemi leżało w obrębie Raciniewo, 357,62 ha. Na Biernatkę przypadało 73,97 ha. Łącznie oferowano 633,22 ha wraz z zabudowaniami. [89](https://bibliotekacyfrowa.eu/Content/15506/PDF/8609-0001.pdf#page=12) [90](https://www.bibliotekacyfrowa.eu/Content/15558/PDF/8637-0001.pdf#page=10)
+Po likwidacji PGR Wyczechy Agencja Własności Rolnej Skarbu Państwa wystawiła na sprzedaż nieruchomość o nazwie „Łoża”. W obrębie Łoża leżało pięć działek. Miały razem 201,63 ha. Więcej ziemi leżało w obrębie Raciniewo, 357,62 ha. Na Biernatkę przypadało 73,97 ha. Łącznie oferowano 633,22 ha wraz z zabudowaniami. [89](https://bibliotekacyfrowa.eu/Content/15506/PDF/8609-0001.pdf#page=12) [90](https://www.bibliotekacyfrowa.eu/Content/15558/PDF/8637-0001.pdf#page=10)
 
 Pierwsze znane nam ogłoszenie, z 28 marca 2000 roku, zapowiadało na 14 kwietnia drugi przetarg z ceną 1 459 000 zł. Przytacza je [Kronika Biernatki](https://adamzorib.github.io/biernatka/). 24 maja 2000 roku ogłoszono cenę wywoławczą za całość w wysokości 1 021 300 zł. Przetarg wyznaczono na 12 czerwca. W wydaniu z 29 czerwca cenę obniżono do 729 500 zł, a termin ustalono na 18 lipca. W obu ogłoszeniach przetarg nosi numer trzeci. Żadne z nich nie podaje, czy doszło do sprzedaży. [89](https://bibliotekacyfrowa.eu/Content/15506/PDF/8609-0001.pdf#page=12) [90](https://www.bibliotekacyfrowa.eu/Content/15558/PDF/8637-0001.pdf#page=10)
 
