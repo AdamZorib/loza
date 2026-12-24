@@ -268,7 +268,7 @@ W 1858 roku podręcznik adresowy Prus Zachodnich podaje dla wsi i dóbr razem 31
 
 Wiersz Loosen z podręcznika adresowego Prus Zachodnich. Trójkąt oznacza parafię ewangelicką, krzyż katolicką. Liczba 316 to mieszkańcy wsi i dóbr razem. [54](https://archive.org/details/WestPrussia-AddressBooks/Statistisch%20Topographisches%20Adress-Handbuch%20von%20Westpreussen%201858/page/n346/mode/1up)
 
-W podręczniku statystycznym wydanym w 1868 roku gmina i dobra zajmują jeden wiersz. Z 75 budynków trzydzieści było mieszkalnych. Spośród 320 mieszkańców 317 zapisano jako ewangelików, troje jako katolików. Ewangelicy należeli do parafii w Olszanowie, katolicy do parafii w Czarnem. [14](https://upload.wikimedia.org/wikipedia/commons/f/f8/Topographisch-statistisches_Handbuch_f%C3%BCr_den_Regierungsbezirk_Marienwerder._Nach_amtlichen_Quellen_im_Auftrage_der_K%C3%B6niglichen_Regierung_%28IA_bub_gb_cQMrAQAAMAAJ%29.pdf#page=222)
+W podręczniku statystycznym wydanym w 1868 roku gmina i dobra zajmują jeden wiersz. Z 75 budynków trzydzieści było mieszkalnych. Spośród 320 mieszkańców 317 zapisano jako ewangelików, troje jako katolików. Ewangelicy należeli do parafii w Olszanowie, katolicy do parafii w Czarnem. [14](https://upload.wikimedia.org/wikipedia/commons/f/f8/Topographisch-statistisches_Handbuch_f%C3%BCr_den_Regierungsbezirk_Marienwerder._Nach_amtlichen_Quellen_im_Auftrage_der_K%C3%B6niglichen_Regierung_%28IA_bub_gb_cQMrAQAAMAAJ%29.pdf#page=222) W grudniu 1867 roku spis naliczył 342 osoby, a cztery lata później 318. [223](https://www.digitale-sammlungen.de/de/view/bsb11182547?page=498)
 
 Około 1870 roku Łoża i Wyczechy miały już dwóch różnych Riecków. Na liście udziałowców przyszłej kolei stoi D. Rieck z Łoży z kwotą tysiąca talarów i H. Rieck z Wyczech z kwotą 600. Czy zapłacili, nie wiemy, bo wielu podpisanych po cichu zwolniono z wpłaty. [165](https://www.digitale-sammlungen.de/de/view/bsb11177518?page=62)
 
@@ -1085,7 +1085,9 @@ Wybierz datę, żeby przejść do odpowiedniego miejsca w kronice.
 | 1822 | 46 | Słownik Mützella i Kruga, liczba najpewniej niepełna. [101](https://archive.org/details/10000947bsb/page/n133/mode/1up) |
 | 1846 | 180 | Leksykon Huhna, rok wydania tomu. Wieś, 21 domów. [112](https://archive.org/details/11416182bsb/page/n181/mode/1up) |
 | 1858 | 316 | Wieś i dobra razem w podręczniku adresowym. [54](https://archive.org/details/WestPrussia-AddressBooks/Statistisch%20Topographisches%20Adress-Handbuch%20von%20Westpreussen%201858/page/n346/mode/1up) |
-| 1868 | 320 | Wieś i dobra w roku wydania podręcznika. [14](https://upload.wikimedia.org/wikipedia/commons/f/f8/Topographisch-statistisches_Handbuch_f%C3%BCr_den_Regierungsbezirk_Marienwerder._Nach_amtlichen_Quellen_im_Auftrage_der_K%C3%B6niglichen_Regierung_%28IA_bub_gb_cQMrAQAAMAAJ%29.pdf#page=222) |
+| przed 1867 | 320 | Wieś i dobra. Druk z 1868 roku, liczby z nieco wcześniejszego spisu. [14](https://upload.wikimedia.org/wikipedia/commons/f/f8/Topographisch-statistisches_Handbuch_f%C3%BCr_den_Regierungsbezirk_Marienwerder._Nach_amtlichen_Quellen_im_Auftrage_der_K%C3%B6niglichen_Regierung_%28IA_bub_gb_cQMrAQAAMAAJ%29.pdf#page=222) |
+| 1867 | 342 | 220 we wsi i 122 w dobrach. [223](https://www.digitale-sammlungen.de/de/view/bsb11182547?page=498) |
+| 1871 | 318 | 31 domów. 215 we wsi i 103 w dobrach, w tym 6 w folwarku Grünhof. [223](https://www.digitale-sammlungen.de/de/view/bsb11182547?page=498) |
 | 1885 | 343 | 220 we wsi i 123 w dobrach. [19](https://pbc.gda.pl/dlibra/publication/11472/edition/7504) |
 | 1905 | 340 | 192 we wsi i 148 w dobrach. [28](https://kpbc.umk.pl/dlibra/publication/20642/edition/31688) |
 | 1910 | 308 | 147 we wsi i 161 w dobrach. [30](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3) |
@@ -1237,7 +1239,7 @@ Liczba obok nazwiska oznacza, ile razy indeks wymienia je pod Loosen. Zachowano 
 
 ### Gdzie szukać metryk?
 
-Parafia ewangelicka zmieniała się. Spisy z 1868, 1885, 1905 i 1925 roku podają **Elsenau** (Olszanowo). Podręcznik z 1858 roku i spis z 1910 roku podają **Ruthenberg** (Raciniewo), tak samo niemiecki wykaz miejscowości. Ewangelickich wpisów trzeba więc szukać w obu parafiach. [14](https://upload.wikimedia.org/wikipedia/commons/f/f8/Topographisch-statistisches_Handbuch_f%C3%BCr_den_Regierungsbezirk_Marienwerder._Nach_amtlichen_Quellen_im_Auftrage_der_K%C3%B6niglichen_Regierung_%28IA_bub_gb_cQMrAQAAMAAJ%29.pdf#page=222) [19](https://pbc.gda.pl/dlibra/publication/11472/edition/7504) [28](https://kpbc.umk.pl/dlibra/publication/20642/edition/31688) [33](https://www.wbc.poznan.pl/dlibra/publication/edition/126785) [54](https://archive.org/details/WestPrussia-AddressBooks/Statistisch%20Topographisches%20Adress-Handbuch%20von%20Westpreussen%201858/page/n346/mode/1up) [30](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3) [75](https://westpreussen.de/pages/forschungshilfen/ortsverzeichnis/details.php?ID=4029)
+Parafia ewangelicka zmieniała się. Książka z 1868 roku i spisy z 1885, 1905 i 1925 roku podają **Elsenau** (Olszanowo). Podręcznik z 1858 roku i spis z 1910 roku podają **Ruthenberg** (Raciniewo), tak samo niemiecki wykaz miejscowości. Ewangelickich wpisów trzeba więc szukać w obu parafiach. [14](https://upload.wikimedia.org/wikipedia/commons/f/f8/Topographisch-statistisches_Handbuch_f%C3%BCr_den_Regierungsbezirk_Marienwerder._Nach_amtlichen_Quellen_im_Auftrage_der_K%C3%B6niglichen_Regierung_%28IA_bub_gb_cQMrAQAAMAAJ%29.pdf#page=222) [19](https://pbc.gda.pl/dlibra/publication/11472/edition/7504) [28](https://kpbc.umk.pl/dlibra/publication/20642/edition/31688) [33](https://www.wbc.poznan.pl/dlibra/publication/edition/126785) [54](https://archive.org/details/WestPrussia-AddressBooks/Statistisch%20Topographisches%20Adress-Handbuch%20von%20Westpreussen%201858/page/n346/mode/1up) [30](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3) [75](https://westpreussen.de/pages/forschungshilfen/ortsverzeichnis/details.php?ID=4029)
 
 Wspólne dla wszystkich wsi pomoce są na portalu Ziemia Czarne: [przewodnik po dawnych nazwach, parafiach i księgach](https://adamzorib.github.io/czarne/przodkowie.html), [skorowidz nazwisk](https://adamzorib.github.io/czarne/nazwiska.html) oraz [słownik dawnych miar i urzędów](https://adamzorib.github.io/czarne/slownik.html).
 
@@ -1317,7 +1319,7 @@ Meyers podaje odległość czterech kilometrów z Łoży do stacji w Domisławiu
 
 ### Olszanowo (Elsenau)
 
-Do tej parafii zaliczano ewangelików z Łoży w spisach z 1868, 1885, 1905 i 1925 roku. Pod koniec XIX wieku miejscowy pastor Dieckmann doglądał również szkoły w Loosen. [21](https://dlibra.bibliotekaelblaska.pl/Content/10211/PDF/34856_300.pdf#page=133) [14](https://upload.wikimedia.org/wikipedia/commons/f/f8/Topographisch-statistisches_Handbuch_f%C3%BCr_den_Regierungsbezirk_Marienwerder._Nach_amtlichen_Quellen_im_Auftrage_der_K%C3%B6niglichen_Regierung_%28IA_bub_gb_cQMrAQAAMAAJ%29.pdf#page=222) [33](https://www.wbc.poznan.pl/dlibra/publication/edition/126785)
+Do tej parafii zaliczały ewangelików z Łoży książka z 1868 roku i spisy z 1885, 1905 i 1925 roku. Pod koniec XIX wieku miejscowy pastor Dieckmann doglądał również szkoły w Loosen. [21](https://dlibra.bibliotekaelblaska.pl/Content/10211/PDF/34856_300.pdf#page=133) [14](https://upload.wikimedia.org/wikipedia/commons/f/f8/Topographisch-statistisches_Handbuch_f%C3%BCr_den_Regierungsbezirk_Marienwerder._Nach_amtlichen_Quellen_im_Auftrage_der_K%C3%B6niglichen_Regierung_%28IA_bub_gb_cQMrAQAAMAAJ%29.pdf#page=222) [33](https://www.wbc.poznan.pl/dlibra/publication/edition/126785)
 
 **Kroniki okolicy** [Raciniewo](https://adamzorib.github.io/raciniewo/) · [Wyczechy](https://adamzorib.github.io/wyczechy/) · [Biernatka](https://adamzorib.github.io/biernatka/) · [Gockowo](https://adamzorib.github.io/gockowo/) · [Grodzisko](https://adamzorib.github.io/grodzisko/) · [Olszanowo](https://adamzorib.github.io/olszanowo/) · [Nadziejewo](https://adamzorib.github.io/nadziejewo/) · [Breńsk](https://adamzorib.github.io/brensk/) · [Gwieździn](https://adamzorib.github.io/gwiezdzin/) · [Domisław](https://adamzorib.github.io/domislaw/) · [wszystkie kroniki](https://adamzorib.github.io/czarne/#kroniki)
 
@@ -2028,6 +2030,9 @@ Daty publikacji odróżniamy od dat opisanych wydarzeń. Przy jednostkach oznacz
 
 222. [Jean Loillier, droga do domu wiosną 1945 roku](http://stalag2b.free.fr/Loillier.htm) · FR  
    Notatka jeńca nr 77320 na odwrocie fotografii, odczytana przez jego rodzinę. W zapisie „Lössen”, które rodzina uznaje za Łożę. Po francusku. — Strona internetowa · XII 2026
+
+223. [Die Gemeinden und Gutsbezirke der Provinz Preussen, spis z 1 grudnia 1871 roku](https://www.digitale-sammlungen.de/de/view/bsb11182547?page=498) · DE  
+   Königliches Statistisches Bureau, Berlin 1874. S. 484–485, nr 55, i s. 488–489, nr 143 „Loosen”: wieś 215 osób, dobra 103, razem 31 domów; w 1867 roku 220 i 122 osoby. Dobra stoją na obrazie 502. — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
