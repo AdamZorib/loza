@@ -198,6 +198,8 @@ Późniejsze opracowania podają Gerdesa jako właściciela Łoży pod 1816 roki
 
 W kwietniu 1825 roku Łoża i Wyczechy należały do spadku po „zmarłym landracie Gerdesie” i były pod zarządem przymusowym. Kurator, czyli wyznaczony zarządca, Konietzka szukał dzierżawcy na trzy lata, od świętego Jana. Licytację wyznaczono na 16 maja we dworze w Hammersteinie. Pola miały być obsiane, a do majątku należały żywy i martwy inwentarz oraz pokaźna owczarnia. Sam inwentarz, bez owiec, wyceniono na 1119 talarów. Dzierżawca musiał dać 1800 talarów kaucji. Rok wcześniej dobra też wydzierżawiano. [146](https://www.digitale-sammlungen.de/de/view/bsb10014899?page=265)
 
+Imiona landrata podaje książka dawnych mieszkańców powiatu, wydana w Kilonii w 1976 roku: Karl Wilhelm. Według niej w 1824 roku ziemię dworu oddzielono od ziemi wsi. Gospodarze przestali być poddanymi, ale za tę wolność oddali dworowi połowę swoich pól. Ślad było widać jeszcze przed drugą wojną. Dwór miał wtedy 80 procent ziemi. Cała gmina liczyła 1129 hektarów i 208 mieszkańców. [221](https://www.schlochau.de/index.php/kreis-schlochau/gemeinden/stegers)
+
 W grudniu 1826 roku Łoża należała już, razem z Wyczechami, do Landschaftu, czyli ziemskiego towarzystwa kredytowego Prus Zachodnich. Dobra przysądzono mu najpewniej za niespłacony dług. Dłużnikiem był najpewniej zmarły landrat Gerdes. Licytację wyznaczono na 5 kwietnia 1827 roku o dziesiątej rano w Czarnem. Oba majątki wyceniono w 1824 roku na 19 046 talarów. Miały razem 5636 mórg i trzy folwarki: w Łoży, w Wyczechach i w Grünhofie. W Łoży było ponad tysiąc mórg pola, w Grünhofie 76. Późniejsze opracowanie pisze, że Rieck miał Łożę po 1827 roku. Ta data dobrze pasuje do licytacji, ale nazwiska kupującego w druku nie znaleźliśmy. [142](https://www.digitale-sammlungen.de/de/view/bsb10795738?page=62) Najstarszy znany nam druk z epoki, który nazywa Riecka właścicielem Łoży, pochodzi dopiero z 1852 roku. [148](https://www.digitale-sammlungen.de/de/view/bsb10014924?page=327)
 
 W lutym 1833 roku sąd w Kwidzynie wystawił na sprzedaż także sąsiednie dobra Hammerstein. Należały do masy likwidacyjnej landrata Gerdesa, czyli do majątku przeznaczonego na spłatę wierzycieli. [143](https://www.digitale-sammlungen.de/de/view/bsb10001681?page=184)
@@ -2010,6 +2012,9 @@ Daty publikacji odróżniamy od dat opisanych wydarzeń. Przy jednostkach oznacz
 
 220. [Günther Maas, Ueber Endmoränen in Westpreussen und angrenzenden Gebieten](https://archive.org/details/bub_gb_zMw3AQAAMAAJ/page/n266/mode/1up) · DE  
    „Jahrbuch der Königlich Preussischen Geologischen Landesanstalt”, t. 21 za 1900 rok, druk 1901, s. 109–111. — Odczyt ze skanu · XII 2026
+
+221. [„Der Kreis Schlochau”, Kilonia 1976, opis wsi](https://www.schlochau.de/index.php/kreis-schlochau/gemeinden/stegers) · DE  
+   Książka dawnych mieszkańców powiatu, opracowanie Manfred Vollack i Heinrich Lemke, za stroną Heimatkreis Schlochau. Hasło Loosen: podział z 1824 roku, udział dworu w ziemi, liczba mieszkańców. Rok danych najpewniej 1939. — Opracowanie wtórne · XII 2026
 
 ## O opracowaniu
 
