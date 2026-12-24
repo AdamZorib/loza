@@ -10,6 +10,8 @@ Pierwszy kłopot z odnalezieniem Łoży pojawia się już w pierwszym dokumencie
 
 Ludzie bywali tu na długo przed przywilejem. Major Kasiski badał w XIX wieku stare groby wokół Szczecinka i w powiecie człuchowskim. Napisał, że w tym powiecie kurhany pojawiają się pasami. Zaczynają się milę na wschód od Hammersteinu, dzisiejszego Czarnego, „bei Losen und bei Gotzkau”. Losen to najpewniej Łoża, a Gotzkau to Gockowo. Liczby grobów pod Łożą jednak nie podał. W jego spisie z powiatu człuchowskiego jest jedenaście grup, a żadnej nie opisano przy Łoży. [108](https://archive.org/details/schriftendernatu312natu/page/n385/mode/1up)
 
+Wzgórza przy wsi są o wiele starsze. Usypał je lądolód. Geolog Günther Maas zapisał około 1900 roku, że od Grodziska przez Łożę po hutę szkła przy dzisiejszej Biernatce ciągnie się pas stromych kop i grzbietów. Prawie każde wzniesienie to ciasno ułożone głazy. Pas rozdziela dwa krajobrazy. Po stronie Olszanowa są pagórki i jeziora. Po stronie Czarnego leży równina z piasku, który naniosła woda z topniejącego lodu. [220](https://archive.org/details/bub_gb_zMw3AQAAMAAJ/page/n266/mode/1up)
+
 Gminny wykaz stanowisk archeologicznych z 2015 roku nie wymienia w Łoży żadnego kurhanu. Jest w nim pięć osad z wczesnego średniowiecza. Jedna z nich trwała także później. Nie wiemy, czy kurhany rozorano, czy leżały poza granicami dzisiejszej wsi. [70](https://bip.czarne.pl/dokumenty/2671)
 
 W XIII wieku ta ziemia należała najpewniej do okręgu kasztelana ze Szczytna. Rządził nim w imieniu pomorskiego księcia. Pól było mało, większość kraju zajmował las. [215](https://polona.pl/preview/e08740ad-1eab-4da1-91a6-23b9cf0b454d) Na wyspie i nad brzegami jezior [zostały cztery grody](https://adamzorib.github.io/czarne/kasztelania.html).
@@ -2005,6 +2007,9 @@ Daty publikacji odróżniamy od dat opisanych wydarzeń. Przy jednostkach oznacz
 
 219. [Karte des Deutschen Reiches 1∶100 000, arkusz 160 Friedland i. Westpr.](http://maps.mapywig.org/m/German_maps/series/100K_KDR_Generalstabskarte/600dpi/KDR100_160_Friedland_i._Westpr._1917_nnvmnRT_BN_Sygn.ZZK_S-14_632.jpg) · DE  
    Pomiar pruskiego Sztabu Generalnego z 1874 roku, wydanie 1877, druk z 1917 roku z uzupełnieniami. Egzemplarz Biblioteki Narodowej ZZK S-14 632, porównany z drugim, starszym drukiem bez daty (ZZK S-4 547). — Odczyt ze skanu · XII 2026
+
+220. [Günther Maas, Ueber Endmoränen in Westpreussen und angrenzenden Gebieten](https://archive.org/details/bub_gb_zMw3AQAAMAAJ/page/n266/mode/1up) · DE  
+   „Jahrbuch der Königlich Preussischen Geologischen Landesanstalt”, t. 21 za 1900 rok, druk 1901, s. 109–111. — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
