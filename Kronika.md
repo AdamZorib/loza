@@ -517,7 +517,7 @@ W 1907 roku dr Max Gause był na liście ziemian, którzy wybierali z okręgu po
 
 W wykazie towarzystwa dendrologicznego z 1908 roku stoi jeszcze samo „Gause, Dr.”. W grudniu 1911 roku gazeta pisze już „Dr. von Gause”. W 1916 roku wybrano go zastępcą członka komisji odwoławczej podatku dochodowego w rejencji kwidzyńskiej. Toruńska gazeta także nazwała go wtedy właścicielem fideikomisu. [29](https://www.zobodat.at/pdf/Mitt-Deutschen-dendrol-Ges_17_0234-0279.pdf#page=20) [31](https://kpbc.umk.pl/Content/166460/PDF/KM_01427_1911_II_298.pdf#page=6) [63](https://archive.org/details/kpbc.umk.pl.KM_01427_1916_I_054_169620)
 
-Przyrodą interesował się dłużej. W maju 1914 roku „von Gause, Loosen Wpr.” był członkiem Zachodniopruskiego Towarzystwa Botaniczno-Zoologicznego w Gdańsku. W 1922 roku do towarzystwa dendrologicznego wstąpił z kolei Tassilo von Gause, właściciel dóbr Zawadda koło Przechlewa w tym samym powiecie. To samo nazwisko i ten sam powiat czynią pokrewieństwo prawdopodobnym, a wzmacnia je lista strat z 1914 roku. Wprost żadne znane nam źródło go nie potwierdza. [105](https://archive.org/details/berichtdeswestpr3619west/page/n48/mode/1up) [106](https://archive.org/details/mitteilungenderd3133deut/page/n839/mode/1up)
+Przyrodą interesował się dłużej. W maju 1914 roku „von Gause, Loosen Wpr.” był członkiem Zachodniopruskiego Towarzystwa Botaniczno-Zoologicznego w Gdańsku. W 1922 roku do towarzystwa dendrologicznego wstąpił z kolei Tassilo von Gause, właściciel dóbr Zawadda koło [Przechlewa](https://adamzorib.github.io/przechlewo/) w tym samym powiecie. To samo nazwisko i ten sam powiat czynią pokrewieństwo prawdopodobnym, a wzmacnia je lista strat z 1914 roku. Wprost żadne znane nam źródło go nie potwierdza. [105](https://archive.org/details/berichtdeswestpr3619west/page/n48/mode/1up) [106](https://archive.org/details/mitteilungenderd3133deut/page/n839/mode/1up)
 
 ![Szlachectwo dla właściciela Łoży, 1908](assets/szlachectwo08.webp)
 
@@ -751,7 +751,7 @@ W wykazie dróg zakładowych, ogłoszonym w lipcu 1988 roku, Łoża występuje s
 
 W lipcu 1994 roku inną mapę okolicy nakreślił „Głos Czarnego”. Obsługiwane przez pocztę w Wyczechach wsie to także Domisław, Nadziejewo i Łoża. Ta ostatnia była najmniejsza, miała według gazety 108 mieszkańców. Doręczycielem był Dariusz Kownacki. Naczelniczka Teresa Słyk tłumaczyła, że na życzenie można było dostać do domu prasę i część artykułów pierwszej potrzeby. Taka usługa przydawała się szczególnie osobom starszym i samotnym. [88](https://bibliotekacyfrowa.eu/Content/27227/29238-0001.pdf#page=6)
 
-W kwietniu 2008 roku gazeta opisała trasy rowerowe w powiecie. Jedna prowadziła przez Łożę. Zaczynała się w Człuchowie, biegła przez Skórzewo, Krępsk i Olszanowo, a za Łożą przez Raciniewo i Domisław do Czarnego. Miała 35 kilometrów. [204](https://bibliotekacyfrowa.eu/Content/82503/89853.pdf#page=8)
+W kwietniu 2008 roku gazeta opisała trasy rowerowe w powiecie. Jedna prowadziła przez Łożę. Zaczynała się w Człuchowie, biegła przez Skórzewo, [Krępsk](https://adamzorib.github.io/krepsk/) i Olszanowo, a za Łożą przez Raciniewo i Domisław do Czarnego. Miała 35 kilometrów. [204](https://bibliotekacyfrowa.eu/Content/82503/89853.pdf#page=8)
 
 ### Pięć działek w Łoży
 
