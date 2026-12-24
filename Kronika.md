@@ -1263,6 +1263,8 @@ Tych rzeczy nie udało się ustalić albo znamy je tylko z drugiej ręki. Każda
 
 ## Mapa okolicy
 
+[Mapa i dzisiejsze zdjęcie lotnicze w jednym kadrze, z suwakiem →](https://adamzorib.github.io/czarne/wtedy-i-dzis.html#loza)
+
 ### Łoża (Loosen)
 
 Na północnym skraju arkusza Ruthenberg znajdziesz Loosen. Wieś i majątek przez lata występowały w dwóch osobnych rubrykach. Razem miały 308 mieszkańców w 1910 roku. [37](https://www.deutschefotothek.de/documents/obj/71052489/df_dk_0010001_2368) [30](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3)
