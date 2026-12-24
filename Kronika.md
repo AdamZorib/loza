@@ -14,7 +14,7 @@ Wzgórza przy wsi są o wiele starsze. Usypał je lądolód. Geolog Günther Maa
 
 Gminny wykaz stanowisk archeologicznych z 2015 roku nie wymienia w Łoży żadnego kurhanu. Jest w nim pięć osad z wczesnego średniowiecza. Jedna z nich trwała także później. Nie wiemy, czy kurhany rozorano, czy leżały poza granicami dzisiejszej wsi. [70](https://bip.czarne.pl/dokumenty/2671)
 
-W XIII wieku ta ziemia należała najpewniej do okręgu kasztelana ze Szczytna. Rządził nim w imieniu pomorskiego księcia. Pól było mało, większość kraju zajmował las. [215](https://polona.pl/preview/e08740ad-1eab-4da1-91a6-23b9cf0b454d) Na wyspie i nad brzegami jezior [zostały cztery grody](https://adamzorib.github.io/czarne/kasztelania.html).
+W XIII wieku ta ziemia należała najpewniej do okręgu kasztelana ze [Szczytna](https://adamzorib.github.io/szczytno/). Rządził nim w imieniu pomorskiego księcia. Pól było mało, większość kraju zajmował las. [215](https://polona.pl/preview/e08740ad-1eab-4da1-91a6-23b9cf0b454d) Na wyspie i nad brzegami jezior [zostały cztery grody](https://adamzorib.github.io/czarne/kasztelania.html).
 
 ### Nagłówek w księdze przywilejów
 
