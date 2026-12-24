@@ -8,9 +8,9 @@ Pierwszy kłopot z odnalezieniem Łoży pojawia się już w pierwszym dokumencie
 
 ### Kurhany na wschód od Czarnego
 
-Ludzie bywali tu na długo przed przywilejem. Major Kasiski badał w XIX wieku stare groby wokół Szczecinka i w powiecie człuchowskim. Napisał, że w tym powiecie kurhany pojawiają się pasami. Zaczynają się milę na wschód od Hammersteinu, dzisiejszego Czarnego, „bei Losen und bei Gotzkau”. Losen to najpewniej Łoża, a Gotzkau to Gockowo. Liczby grobów pod Łożą jednak nie podał. W jego spisie z powiatu człuchowskiego jest jedenaście grup, a żadnej nie opisano przy Łoży. [108](https://archive.org/details/schriftendernatu312natu/page/n385/mode/1up)
+Ludzie bywali tu na długo przed przywilejem. Major Kasiski badał w XIX wieku stare groby wokół Szczecinka i w powiecie człuchowskim. Napisał, że w tym powiecie kurhany pojawiają się pasami. Zaczynają się milę na wschód od Hammersteinu, dzisiejszego Czarnego, „bei Losen und bei Gotzkau”. Losen to najpewniej Łoża, a Gotzkau to [Gockowo](https://adamzorib.github.io/gockowo/). Liczby grobów pod Łożą jednak nie podał. W jego spisie z powiatu człuchowskiego jest jedenaście grup, a żadnej nie opisano przy Łoży. [108](https://archive.org/details/schriftendernatu312natu/page/n385/mode/1up)
 
-Wzgórza przy wsi są o wiele starsze. Usypał je lądolód. Geolog Günther Maas zapisał około 1900 roku, że od Grodziska przez Łożę po hutę szkła przy dzisiejszej Biernatce ciągnie się pas stromych kop i grzbietów. Prawie każde wzniesienie to ciasno ułożone głazy. Pas rozdziela dwa krajobrazy. Po stronie Olszanowa są pagórki i jeziora. Po stronie Czarnego leży równina z piasku, który naniosła woda z topniejącego lodu. [220](https://archive.org/details/bub_gb_zMw3AQAAMAAJ/page/n266/mode/1up)
+Wzgórza przy wsi są o wiele starsze. Usypał je lądolód. Geolog Günther Maas zapisał około 1900 roku, że od [Grodziska](https://adamzorib.github.io/grodzisko/) przez Łożę po hutę szkła przy dzisiejszej Biernatce ciągnie się pas stromych kop i grzbietów. Prawie każde wzniesienie to ciasno ułożone głazy. Pas rozdziela dwa krajobrazy. Po stronie [Olszanowa](https://adamzorib.github.io/olszanowo/) są pagórki i jeziora. Po stronie Czarnego leży równina z piasku, który naniosła woda z topniejącego lodu. [220](https://archive.org/details/bub_gb_zMw3AQAAMAAJ/page/n266/mode/1up)
 
 Gminny wykaz stanowisk archeologicznych z 2015 roku nie wymienia w Łoży żadnego kurhanu. Jest w nim pięć osad z wczesnego średniowiecza. Jedna z nich trwała także później. Nie wiemy, czy kurhany rozorano, czy leżały poza granicami dzisiejszej wsi. [70](https://bip.czarne.pl/dokumenty/2671)
 
@@ -45,11 +45,11 @@ Dalszy ciąg przywileju na s. 87. Uzasadnienie ulgi, termin płatności, wosk i 
 
 ### Henning i jego czterej bracia
 
-21 czerwca 1526 roku w Gdańsku Zygmunt Stary dał nowy przywilej szlachcicowi Henningowi de Wolde. Należała do niego cała Łoża, zapisana jako *Losen*. Miał też cztery łany w Raciniewie, młyn Wronckemühle oraz Wyczechy bez ośmiu łanów. Dawne dokumenty przepadły w czasie wojen w Prusach. Wojewoda pomorski Jerzy z Konopatu zaświadczył jednak, że Henning i jego przodkowie zawsze trzymali te dobra w spokoju. Król nadał je więc dziedzicznie i na zawsze. W zamian zastrzegł służbę wojenną, taką samą jak u innej szlachty pruskiej. [129](http://agadd2.home.net.pl/metrykalia/MK/0040/PL_1_4_1-040_0104.html)
+21 czerwca 1526 roku w Gdańsku Zygmunt Stary dał nowy przywilej szlachcicowi Henningowi de Wolde. Należała do niego cała Łoża, zapisana jako *Losen*. Miał też cztery łany w [Raciniewie](https://adamzorib.github.io/raciniewo/), młyn Wronckemühle oraz Wyczechy bez ośmiu łanów. Dawne dokumenty przepadły w czasie wojen w Prusach. Wojewoda pomorski Jerzy z Konopatu zaświadczył jednak, że Henning i jego przodkowie zawsze trzymali te dobra w spokoju. Król nadał je więc dziedzicznie i na zawsze. W zamian zastrzegł służbę wojenną, taką samą jak u innej szlachty pruskiej. [129](http://agadd2.home.net.pl/metrykalia/MK/0040/PL_1_4_1-040_0104.html)
 
 To najstarszy znany nam dokument, który wymienia właściciela Łoży po odejściu Krzyżaków. O jakie wojny chodziło, nie napisano. [129](http://agadd2.home.net.pl/metrykalia/MK/0040/PL_1_4_1-040_0104.html)
 
-Kilkanaście lat wcześniej, około 1510 roku, wieś trafiła do spisu dziesięcin arcybiskupa gnieźnieńskiego. Zapisano ją jako Łoszan. Płacono po sześć groszy od łanu, a Łoża płaciła od siedmiu, razem 42 grosze. [209](https://www.digitale-sammlungen.de/de/view/bsb11486970?page=109) W 1360 roku dostała 44 włóki. Dlaczego dziesięcinę liczono tylko od siedmiu, spis nie wyjaśnia. Gwieździn płacił wtedy od 21 łanów, Bińcze od pięciu.
+Kilkanaście lat wcześniej, około 1510 roku, wieś trafiła do spisu dziesięcin arcybiskupa gnieźnieńskiego. Zapisano ją jako Łoszan. Płacono po sześć groszy od łanu, a Łoża płaciła od siedmiu, razem 42 grosze. [209](https://www.digitale-sammlungen.de/de/view/bsb11486970?page=109) W 1360 roku dostała 44 włóki. Dlaczego dziesięcinę liczono tylko od siedmiu, spis nie wyjaśnia. [Gwieździn](https://adamzorib.github.io/gwiezdzin/) płacił wtedy od 21 łanów, Bińcze od pięciu.
 
 ![Cała wieś Losen w przywileju z 1526 roku](assets/mk1526.webp)
 
@@ -65,7 +65,7 @@ W czasach Rzeczypospolitej Łoża była wsią szlachecką w województwie pomors
 
 Freytag obok łacińskiego *de Sylva* wpisał niemieckie *vom Walde*. Przypuszczał, że świadek był ewangelikiem i krewnym pomorskiego ochmistrza o tym nazwisku. Obok niego świadczyli Christian Manteuffel z Woltersdorfu oraz bracia Petrus i Markus Borne. Oba nazwiska wrócą w dziejach Łoży: Borne w 1589 roku, Manteuffel w XVIII wieku. Pokrewieństwa tych osób nie znamy. W polskim herbarzu pod rokiem 1570 spotykamy z kolei Macieja a Walde. Obok siebie pojawiają się nazwy trzech miejscowości, które dziś należą do gminy Czarne. To Łoża, Raciniewo i Gilgenfeld, czyli najpewniej Wyczechy. Herbarz tej ostatniej nazwy nie objaśnia, to nasz wniosek. Potwierdza go rejestr z 1570 roku, bo Maciej a Walde płacił także w Wyczechach. [110](https://jbc.bj.uj.edu.pl/Content/798568/NDIGDRUK048573.pdf#page=258) [4](https://dlibra.bibliotekaelblaska.pl/Content/49813/PDF/Heft48.pdf#page=78) [5](https://bc.radom.pl/Content/44457/53-2764.pdf#page=137)
 
-O braciach Borne można powiedzieć coś więcej. Freytag nazywa ich dziedzicami Breitenfelde, czyli Sierpowa. W rejestrze poborowym z 1570 roku Piotr i Marek Bornowie płacą właśnie tam podatek od 28 osiadłych łanów. Zgadzają się imiona, wieś i czas. Wnioskujemy więc, że to ci sami ludzie, choć rejestr nie nazywa ich braćmi. Czy krewnym braci był pastor Johann Borne, nie wiemy. [110](https://jbc.bj.uj.edu.pl/Content/798568/NDIGDRUK048573.pdf#page=258) [4](https://dlibra.bibliotekaelblaska.pl/Content/49813/PDF/Heft48.pdf#page=78)
+O braciach Borne można powiedzieć coś więcej. Freytag nazywa ich dziedzicami Breitenfelde, czyli [Sierpowa](https://adamzorib.github.io/sierpowo/). W rejestrze poborowym z 1570 roku Piotr i Marek Bornowie płacą właśnie tam podatek od 28 osiadłych łanów. Zgadzają się imiona, wieś i czas. Wnioskujemy więc, że to ci sami ludzie, choć rejestr nie nazywa ich braćmi. Czy krewnym braci był pastor Johann Borne, nie wiemy. [110](https://jbc.bj.uj.edu.pl/Content/798568/NDIGDRUK048573.pdf#page=258) [4](https://dlibra.bibliotekaelblaska.pl/Content/49813/PDF/Heft48.pdf#page=78)
 
 ![Mathäus de Sylva, dziedzic Loosen](assets/walde.webp)
 
@@ -87,7 +87,7 @@ Herbarz tylko wymienia nazwy. Więcej mówi rejestr poboru, czyli podatku, z 15
 
 ### Dwóch pastorów i dziewiętnaście kościołów
 
-W słupskim wykazie ordynacji Łoża dwukrotnie występuje razem z Krzemieniewem. 13 lutego 1586 roku do służby w obu kościołach ordynowano Jakoba Tulichiusa z Koszalina, a 3 kwietnia 1589 roku Johanna Bornego. Daty pozwalają odtworzyć obsadę duszpasterską. Nie wiemy, gdzie mieszkali ani jak często pokonywali drogę między wsiami. [4](https://dlibra.bibliotekaelblaska.pl/Content/49813/PDF/Heft48.pdf#page=78)
+W słupskim wykazie ordynacji Łoża dwukrotnie występuje razem z [Krzemieniewem](https://adamzorib.github.io/krzemieniewo/). 13 lutego 1586 roku do służby w obu kościołach ordynowano Jakoba Tulichiusa z Koszalina, a 3 kwietnia 1589 roku Johanna Bornego. Daty pozwalają odtworzyć obsadę duszpasterską. Nie wiemy, gdzie mieszkali ani jak często pokonywali drogę między wsiami. [4](https://dlibra.bibliotekaelblaska.pl/Content/49813/PDF/Heft48.pdf#page=78)
 
 Pełny tekst tego wykazu Freytag ogłosił kilka lat później. Przy Tulichiusie zapisano „ad Eccles. Crummenseh et Lesen in vicina Prussia”, czyli dla kościołów w Krummensee i Lesen w sąsiednich Prusach. Przy Bornem jest „Crummenseh et Losen” oraz pochodzenie, „Baltensis”. Tego określenia nie umiemy pewnie odczytać. Lesen to według Freytaga „zapewne” Loosen, czyli Łoża. Dodał, że innych wiadomości o najdawniejszych ewangelickich czasach nie ma. [111](https://archive.org/details/archiv-fur-reformationsgeschichte-10/page/n382/mode/1up)
 
@@ -121,7 +121,7 @@ Dłuższy łańcuch właścicieli podaje maszynopis ewidencji parku z 1979 roku.
 
 Po Puttkamerze obie wsie przejęli jego następcy prawni. Jednym z nich był Piotr Ewald Manteuffel-Kiełpiński. 8 czerwca 1718 roku w Chojnicach zawarł z Elżbietą ugodę i uznał jej prawo do pieniędzy. Miała też w Łoży i Wyczechach posag, sześć tysięcy guldenów. Przeniesiono go do Raciniewa, na dobra drugiego męża. [179](https://www.digitale-sammlungen.de/de/view/bsb11842295?page=460)
 
-Z pierwszych dziesięcioleci XVIII wieku mamy dwa wpisy w rejestrze królewskiej kancelarii. 5 lipca 1720 roku król wyznaczył komisję, która miała oddzielić dobra ziemskie „Lossen”, czyli Łożę, należące do szlachty, od królewskiego gruntu przy młynie „Frankenmil”. [145](http://agadd.home.net.pl/metrykalia/4/3/sygn.%2019/pages/PL_1_4_3-19_0297.htm) Dwa lata później, 3 listopada 1722 roku, powstała nowa komisja. Miała wytyczyć granicę Łoży z królewskim Hansfeld, czyli Nadziejewem, i zająć się gruntem tego samego młyna. Przy Łoży wpisano królewskiego podpułkownika de Manteuffel Kiełpińskiego, bez imienia. To najpewniej Piotr Ewald, który cztery lata wcześniej zawarł ugodę z wdową po Puttkamerze. Jak komisja poprowadziła granicę, nie wiemy. Nazwa młyna przypomina Wronckemühle z przywileju z 1526 roku, ale czy to ten sam młyn, nie wiemy. [144](http://agadd.home.net.pl/metrykalia/4/3/sygn.%2020/pages/PL_1_4_3-20_0021.htm)
+Z pierwszych dziesięcioleci XVIII wieku mamy dwa wpisy w rejestrze królewskiej kancelarii. 5 lipca 1720 roku król wyznaczył komisję, która miała oddzielić dobra ziemskie „Lossen”, czyli Łożę, należące do szlachty, od królewskiego gruntu przy młynie „Frankenmil”. [145](http://agadd.home.net.pl/metrykalia/4/3/sygn.%2019/pages/PL_1_4_3-19_0297.htm) Dwa lata później, 3 listopada 1722 roku, powstała nowa komisja. Miała wytyczyć granicę Łoży z królewskim Hansfeld, czyli [Nadziejewem](https://adamzorib.github.io/nadziejewo/), i zająć się gruntem tego samego młyna. Przy Łoży wpisano królewskiego podpułkownika de Manteuffel Kiełpińskiego, bez imienia. To najpewniej Piotr Ewald, który cztery lata wcześniej zawarł ugodę z wdową po Puttkamerze. Jak komisja poprowadziła granicę, nie wiemy. Nazwa młyna przypomina Wronckemühle z przywileju z 1526 roku, ale czy to ten sam młyn, nie wiemy. [144](http://agadd.home.net.pl/metrykalia/4/3/sygn.%2020/pages/PL_1_4_3-20_0021.htm)
 
 O tym, jak mieszkańcy kilku wsi utrzymywali miejscowy kościół, opowiada późniejszy polski słownik. Proboszcz miał w Łoży dwie włóki ziemi. Osobno dwie morgi przeznaczono na samą świątynię. Do świadczeń dokładały się Raciniewo i Wyczechy. Według autora hasła mieszkańcy Wyczech przestali je wnosić, gdy wystawili u siebie zbór. Autor nie podał daty tej zmiany. [7](https://dir.icm.edu.pl/pl/Slownik_geograficzny/Tom_V/762)
 
@@ -348,7 +348,7 @@ Przy poszukiwaniu rodziny z Grünhofu łatwo minąć właściwy wpis. Na samym d
 
 ### Troje na lato do Saksonii
 
-Ziemia w Łoży dawała niewiele. W książce Karla Kaergera z 1890 roku dochód gruntowy wypada we wsi na 4,1 marki na mieszkańca. W Domisławiu było to ponad 35 marek. Trzy osoby ze wsi jeździły na sezon „na saksy”, do pracy przy burakach w Saksonii. Kaerger łączył takie wyjazdy z biedą. Przy tak słabej ziemi troje na 220 mieszkańców to jednak mało. Dworu w Łoży tabela nie wymienia. [182](https://www.digitale-sammlungen.de/de/view/bsb11481299?page=275)
+Ziemia w Łoży dawała niewiele. W książce Karla Kaergera z 1890 roku dochód gruntowy wypada we wsi na 4,1 marki na mieszkańca. W [Domisławiu](https://adamzorib.github.io/domislaw/) było to ponad 35 marek. Trzy osoby ze wsi jeździły na sezon „na saksy”, do pracy przy burakach w Saksonii. Kaerger łączył takie wyjazdy z biedą. Przy tak słabej ziemi troje na 220 mieszkańców to jednak mało. Dworu w Łoży tabela nie wymienia. [182](https://www.digitale-sammlungen.de/de/view/bsb11481299?page=275)
 
 ### Kto stanie przed drugą klasą?
 
@@ -366,7 +366,7 @@ Numer 32 w wykazie szkół. Hauptlehrer oznacza głównego nauczyciela. Dalej, p
 
 Patronem szkoły był według wykazu właściciel dóbr Rieck z Loosen, a szkolnym inspektorem na miejscu pastor Dieckmann z Olszanowa. Wpis o patronie budzi pytanie. Rieck z Wyczech zmarł przed listopadem 1884 roku, a w 1885 roku dobra w Łoży miała Charlotte Rieck. Wykaz mógł powtórzyć starsze dane albo wymienić innego członka rodziny. Nabór z 1886 roku i zapis z 1887 roku pokazują kłopot z obsadą drugiego stanowiska w dwóch różnych chwilach. Ktoś mógł w międzyczasie przyjąć tę pracę i odejść. Nie wiemy również, z których wsi przychodziły wszystkie dzieci. [21](https://dlibra.bibliotekaelblaska.pl/Content/10211/PDF/34856_300.pdf#page=133) [20](https://pbc.gda.pl/Content/75749/Nr_022.pdf#page=8) [18](https://pbc.gda.pl/Content/76306/Nr_48.pdf#page=2) [55](https://archive.org/details/17524144128888bsb-11654085)
 
-30 października 1887 roku do Łoży przyjechali nauczyciele z okolicznych wsi. Odbyło się tu pierwsze zebranie ich nowego towarzystwa. Nazwali je wędrownym, bo za każdym razem miało się spotykać gdzie indziej. Na drugie zebranie wybrano Rzeczenicę. [205](https://bibliotekacyfrowa.eu/Content/84423/90220.pdf#page=2)
+30 października 1887 roku do Łoży przyjechali nauczyciele z okolicznych wsi. Odbyło się tu pierwsze zebranie ich nowego towarzystwa. Nazwali je wędrownym, bo za każdym razem miało się spotykać gdzie indziej. Na drugie zebranie wybrano [Rzeczenicę](https://adamzorib.github.io/rzeczenica/). [205](https://bibliotekacyfrowa.eu/Content/84423/90220.pdf#page=2)
 
 Dwa lata później, 16 listopada 1889 roku, nauczyciele spotkali się w Łoży znowu. Gospodarzem był Boltze. Mówił o tym, jak szkoła uczy miłości do ojczyzny. Uczył tu najpewniej na drugim stanowisku, które w 1887 roku było wolne. Potem rozmawiano o pieniądzach. Planowano kasę z rentami dla wdów po nauczycielach, ale składkę 10 marek rocznie uznano za zbyt wysoką. Pięć osób miało też na próbę zamówić razem towary kolonialne, takie jak kawa czy cukier, żeby sprawdzić, czy warto założyć spółdzielnię. [206](https://bibliotekacyfrowa.eu/Content/85227/92151.pdf#page=2)
 
@@ -620,7 +620,7 @@ W 1928 roku Łoża trafiła do krakowskiej gazety. Od 1 marca można było z Kra
 
 ## 1945–2026 · Gmina Łoża z siedzibą w Biskupnicy
 
-W sierpniu 1948 roku mieszkańcy mogli przeczytać w dzienniku wojewódzkim, że Łoża jest zarazem wsią, gromadą i gminą. Kto jednak chciał załatwić sprawę w siedzibie gminy, musiał pojechać do Biskupnicy. Obwieszczenie nosi datę 1 lipca, numer dziennika wyszedł 5 sierpnia. [45](https://jbc.bj.uj.edu.pl/Content/673456/0014_NDIGCZAS038538_106406120.pdf#page=18)
+W sierpniu 1948 roku mieszkańcy mogli przeczytać w dzienniku wojewódzkim, że Łoża jest zarazem wsią, gromadą i gminą. Kto jednak chciał załatwić sprawę w siedzibie gminy, musiał pojechać do [Biskupnicy](https://adamzorib.github.io/biskupnica/). Obwieszczenie nosi datę 1 lipca, numer dziennika wyszedł 5 sierpnia. [45](https://jbc.bj.uj.edu.pl/Content/673456/0014_NDIGCZAS038538_106406120.pdf#page=18)
 
 ### 25 lutego 1945 roku
 
@@ -673,13 +673,13 @@ Wycinek z Monitora Polskiego. Przy Łoży podano zakończenie drugiego przypadku
 
 ### Jedenaście gromad, jedna gmina
 
-W skład gminy wchodziły Biskupnica, Dzików, Grodzisko, Łoża, Międzybórz, Olszanowo, Raciniewo, Nadziejewo, Zalesie, Wyczechy i Ziemnica. Przy numerze czwartym, obok samej wsi Łoża, wpisano majątek Zielonka. W rubryce niemieckiej znajduje się *Grunhof*. To powojenny ślad dawnego folwarku Grünhof, znanego z pruskich spisów. [45](https://jbc.bj.uj.edu.pl/Content/673456/0014_NDIGCZAS038538_106406120.pdf#page=18) [19](https://pbc.gda.pl/dlibra/publication/11472/edition/7504)
+W skład gminy wchodziły Biskupnica, Dzików, Grodzisko, Łoża, [Międzybórz](https://adamzorib.github.io/miedzyborz/), Olszanowo, Raciniewo, Nadziejewo, Zalesie, Wyczechy i Ziemnica. Przy numerze czwartym, obok samej wsi Łoża, wpisano majątek Zielonka. W rubryce niemieckiej znajduje się *Grunhof*. To powojenny ślad dawnego folwarku Grünhof, znanego z pruskich spisów. [45](https://jbc.bj.uj.edu.pl/Content/673456/0014_NDIGCZAS038538_106406120.pdf#page=18) [19](https://pbc.gda.pl/dlibra/publication/11472/edition/7504)
 
 ![Czwarta gromada w wykazie z 1948 roku](assets/gmina.webp)
 
 W tytule części VI widnieje siedziba gminy. W wierszu 4 wymieniono wieś Łoża i majątek Zielonka. [45](https://jbc.bj.uj.edu.pl/Content/673456/0014_NDIGCZAS038538_106406120.pdf#page=18)
 
-Latem 1947 roku wojewoda podzielił powiat na cztery okręgi kominiarskie. Łoża trafiła do drugiego, razem z Wyczechami, Raciniewem, Olszanowem i całą gminą Cierznie. W październiku starosta ogłosił cennik. Kominiarz miał przychodzić do domów raz w miesiącu. Jeśli nie mógł pracować, bo na strychu wisiała bielizna albo zabrakło klucza, należała mu się zwykła zapłata. Za niewpuszczenie go groziła kara do 10 000 złotych. [117](https://archive.org/details/jbc.bj.uj.edu.pl.0010_NDIGCZAS038538_106406091/page/n12/mode/1up) [118](https://archive.org/details/jbc.bj.uj.edu.pl.0013_NDIGCZAS038538_106406096/page/n4/mode/1up)
+Latem 1947 roku wojewoda podzielił powiat na cztery okręgi kominiarskie. Łoża trafiła do drugiego, razem z Wyczechami, Raciniewem, Olszanowem i całą gminą [Cierznie](https://adamzorib.github.io/cierznie/). W październiku starosta ogłosił cennik. Kominiarz miał przychodzić do domów raz w miesiącu. Jeśli nie mógł pracować, bo na strychu wisiała bielizna albo zabrakło klucza, należała mu się zwykła zapłata. Za niewpuszczenie go groziła kara do 10 000 złotych. [117](https://archive.org/details/jbc.bj.uj.edu.pl.0010_NDIGCZAS038538_106406091/page/n12/mode/1up) [118](https://archive.org/details/jbc.bj.uj.edu.pl.0013_NDIGCZAS038538_106406096/page/n4/mode/1up)
 
 W sierpniu 1948 roku powiatowi człuchowskiemu przydzielono 200 koni z Danii. Miały trafić na kredyt do najbiedniejszych rolników, którzy nie mieli konia i objęli gospodarstwo w tym samym roku. Koń kosztował od 78 650 do 133 650 złotych. Przy odbiorze rolnik wpłacał 25 000, a resztę spłacał przez trzy lata. Czy któryś z tych koni trafił do Łoży, nie wiemy. [164](https://archive.org/details/jbc.bj.uj.edu.pl.0017_NDIGCZAS038538_106406124/page/n2/mode/1up)
 
@@ -745,7 +745,7 @@ Dziś w Łoży nie ma kościoła ani kaplicy. Wieś należy do parafii Świętej
 
 ### Drogi i listonosz z Wyczech
 
-Urzędowy spis dróg pokazuje stan z końca 1966 roku. Łoża była wtedy węzłem dróg lokalnych. Prowadziły stąd do Gockowa, Zalesia, Wyczech i Biskupnicy, do Breńska przez Strzeszyn oraz do Raciniewa i Ostrowa. Do gospodarstwa w Łoży wiodła droga zakładowa, a utrzymywał ją PGR Wyczechy. Pięć lat później w spisie dróg lokalnych zostały dwie przez Łożę: z Wyczech do Biskupnicy i przez Raciniewo do Nadziejewa. [126](https://archive.org/details/jbc.bj.uj.edu.pl.0003_NDIGCZAS038477_107665341/page/n7/mode/1up) [127](https://archive.org/details/jbc.bj.uj.edu.pl.0003_NDIGCZAS038477_107665341/page/n44/mode/1up) [128](https://archive.org/details/jbc.bj.uj.edu.pl.0011_NDIGCZAS038527_106118426/page/n5/mode/1up)
+Urzędowy spis dróg pokazuje stan z końca 1966 roku. Łoża była wtedy węzłem dróg lokalnych. Prowadziły stąd do Gockowa, Zalesia, Wyczech i Biskupnicy, do [Breńska](https://adamzorib.github.io/brensk/) przez Strzeszyn oraz do Raciniewa i Ostrowa. Do gospodarstwa w Łoży wiodła droga zakładowa, a utrzymywał ją PGR Wyczechy. Pięć lat później w spisie dróg lokalnych zostały dwie przez Łożę: z Wyczech do Biskupnicy i przez Raciniewo do Nadziejewa. [126](https://archive.org/details/jbc.bj.uj.edu.pl.0003_NDIGCZAS038477_107665341/page/n7/mode/1up) [127](https://archive.org/details/jbc.bj.uj.edu.pl.0003_NDIGCZAS038477_107665341/page/n44/mode/1up) [128](https://archive.org/details/jbc.bj.uj.edu.pl.0011_NDIGCZAS038527_106118426/page/n5/mode/1up)
 
 W wykazie dróg zakładowych, ogłoszonym w lipcu 1988 roku, Łoża występuje sześć razy. Czterema drogami zarządzał PGR Wyczechy, a dwiema, w tym drogą do Biernatki, Nadleśnictwo Człuchów. [87](https://bibliotekacyfrowa.eu/Content/434/465.pdf#page=11)
 
@@ -1318,6 +1318,8 @@ Meyers podaje odległość czterech kilometrów z Łoży do stacji w Domisławiu
 ### Olszanowo (Elsenau)
 
 Do tej parafii zaliczano ewangelików z Łoży w spisach z 1868, 1885, 1905 i 1925 roku. Pod koniec XIX wieku miejscowy pastor Dieckmann doglądał również szkoły w Loosen. [21](https://dlibra.bibliotekaelblaska.pl/Content/10211/PDF/34856_300.pdf#page=133) [14](https://upload.wikimedia.org/wikipedia/commons/f/f8/Topographisch-statistisches_Handbuch_f%C3%BCr_den_Regierungsbezirk_Marienwerder._Nach_amtlichen_Quellen_im_Auftrage_der_K%C3%B6niglichen_Regierung_%28IA_bub_gb_cQMrAQAAMAAJ%29.pdf#page=222) [33](https://www.wbc.poznan.pl/dlibra/publication/edition/126785)
+
+**Kroniki okolicy** [Raciniewo](https://adamzorib.github.io/raciniewo/) · [Wyczechy](https://adamzorib.github.io/wyczechy/) · [Biernatka](https://adamzorib.github.io/biernatka/) · [Gockowo](https://adamzorib.github.io/gockowo/) · [Grodzisko](https://adamzorib.github.io/grodzisko/) · [Olszanowo](https://adamzorib.github.io/olszanowo/) · [Nadziejewo](https://adamzorib.github.io/nadziejewo/) · [Breńsk](https://adamzorib.github.io/brensk/) · [Gwieździn](https://adamzorib.github.io/gwiezdzin/) · [Domisław](https://adamzorib.github.io/domislaw/) · [wszystkie kroniki](https://adamzorib.github.io/czarne/#kroniki)
 
 ## Od młyna do strzelnicy
 
