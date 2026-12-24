@@ -715,6 +715,8 @@ O powojennych losach dworu mówi maszynopis ewidencji parku z czerwca 1979 roku.
 
 Karta zespołu folwarcznego z 1989 roku mówi o pałacu „rozebranym kilka lat temu”. Rozbiórka przypada więc na lata między 1979 a 1989 rokiem. Dokładnej daty nie znaleźliśmy, podobnie jak dat utworzenia i likwidacji gospodarstwa państwowego. Fotografii z tej dokumentacji nie zamieszczamy, bo nie znamy praw do ich reprodukcji. [69](https://zabytek.pl/pl/obiekty/park-palacowy-862979)
 
+Jak wyglądał PGR, pokazuje mapa ze stanem na 1986 rok. Trzy długie budynki i studnia stoją osobno na polu, na północ od wsi. Na zachodzie, przy drodze do Wyczech, jest ogrodzony kwadratowy plac z podpisem „skl.”. To najpewniej skład, ale nie wiemy, czego. [217](https://www.geoportal.gov.pl/pl/dane/mapy/) [Kształt placu widać do dziś](https://adamzorib.github.io/czarne/rok-1986.html#loza).
+
 Gminny program opieki nad zabytkami z 2015 roku datuje założenie parku na koniec XVIII wieku i powtarza wiadomość o pożarze z 1890 roku. W gminnej ewidencji zabytków są zespół folwarczny, wielofunkcyjny budynek gospodarczy, chlewnia, wozownia ze stolarnią i silos. Wykaz w programie z 2015 roku nie wymienia w Łoży zabytków wpisanych do rejestru. Sam program ocenia stan parku niejednolicie: w jednym miejscu pisze, że układ jest nieczytelny, w innym, że relikty są czytelne. [70](https://bip.czarne.pl/dokumenty/2671) [11](https://dipp.info.pl/baza-dipp/pomorskie/powiat-czluchowski/gmina-czarne/palac-loza)
 
 ### Co miało powstać w dawnych oborach?
@@ -776,6 +778,8 @@ Gmina zmierzyła odległość do wodociągu. Było to 1400 metrów, a rura koszt
 We wrześniu 2006 roku kopano już na głębokości 34 metrów i wody nie znaleziono. Miejsca na nową studnię szukali specjaliści z Poznania. [200](https://bibliotekacyfrowa.eu/Content/81635/89247.pdf#page=3)
 
 W grudniu 2006 roku woda wreszcie popłynęła. Trafiono na nią dopiero około sześćdziesiątego metra. Nowa studnia miała 66,5 metra i kosztowała około 40 tysięcy złotych. Wiercono ją dwa tygodnie, a wodę potrzebną do pracy wiertła dowożono beczkowozem. Mieszkanka powiedziała gazecie, że woda jest „czyściutka, jak mineralna”. [201](https://bibliotekacyfrowa.eu/Content/81646/89258.pdf#page=7)
+
+W samej wsi wody szukano jeszcze głębiej. PGR wiercił w Łoży w 1958 i 1985 roku, za każdym razem na 94 metry. W drugiej studni woda stoi 43 metry pod ziemią. [218](https://bazadata.pgi.gov.pl/data/hydro/mhp/gupw/txt/mhpgupw0162objasnienia.pdf)
 
 ### Kiedy Łoża chciała mieć własne sołectwo
 
@@ -1006,6 +1010,8 @@ Wybierz datę, żeby przejść do odpowiedniego miejsca w kronice.
 **5 X 1954** — Uchwała o utworzeniu gromady Wyczechy. [65](https://archive.org/details/jbc.bj.uj.edu.pl.0018_NDIGCZAS038477_106109773)
 
 **1954–1973** — Przez gromady Wyczechy i Czarne do gminy Czarne. [46](https://bazhum.muzhp.pl/media/texts/supskie-studia-historyczne/1993-tom-2/slupskie_studia_historyczne-r1993-t2-s155-162.pdf#page=6)
+
+**1958** — PGR wierci w Łoży na 94 metry. [218](https://bazadata.pgi.gov.pl/data/hydro/mhp/gupw/txt/mhpgupw0162objasnienia.pdf)
 
 **1 I 1960** — Metryki z gromady Wyczechy, w tym z Łoży, prowadzi urząd w Czarnem. [161](https://archive.org/details/jbc.bj.uj.edu.pl.0013_NDIGCZAS038477_106109980/page/n0/mode/1up)
 
@@ -1986,6 +1992,12 @@ Daty publikacji odróżniamy od dat opisanych wydarzeń. Przy jednostkach oznacz
 
 216. [Schroetter i Engelhardt, Karte von Ost-Preussen nebst Preussisch Litthauen und West-Preussen, arkusz XIV](http://maps.mapywig.org/m/German_maps/series/150K_Schroetter_Ost_u_West_Preussen/Schroetter-KvOWP_014_XIV_Schlochau_1796-1802_600dpi_DRMC11178015.jpg) · DE  
    Mapa 1∶150 000 z pomiarów w latach 1796–1802, rytowana w Berlinie w 1806 roku. Egzemplarz ze zbioru Davida Rumseya w serwisie Mapster. Plik ma 38 MB. — Odczyt ze skanu · XII 2026
+
+217. [Mapa topograficzna 1∶10 000, układ 1965, arkusz Olszanowo](https://www.geoportal.gov.pl/pl/dane/mapy/) · PL  
+   Główny Urząd Geodezji i Kartografii, stan na 1986 rok według skorowidza map. Oglądana w usłudze przeglądania Geoportalu. — Odczyt ze skanu · XII 2026
+
+218. [Ewa Prussak, Objaśnienia do Mapy hydrogeologicznej Polski 1∶50 000, arkusz Rzeczenica (0162)](https://bazadata.pgi.gov.pl/data/hydro/mhp/gupw/txt/mhpgupw0162objasnienia.pdf) · PL  
+   Państwowy Instytut Geologiczny, Warszawa 2004, tabele 1a, A i B. Rok wiercenia, głębokość i użytkownik każdej studni. — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
