@@ -216,6 +216,8 @@ Z tego samego roku mamy jeszcze jedno nazwisko. 12 maja 1837 roku, o dziewiąt
 
 Daty nie są pewne. Niemiecka kronika kościołów ewangelickich z 1890 roku pisze, że katolicki kościół w Loosen przestał istnieć „przed czterdziestu laty”, czyli około 1850 roku. Łukasz Sikorra zauważa jeszcze dwie różnice między książką z 1880 roku a hasłem słownika: dziesięcinę liczoną raz w korcach, raz w kopach żyta, oraz nazwisko patrona, Rick albo Rieck. [76](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34892_300.232454812/page/n270/mode/1up) [6](https://poewangelicku.pl/przewodnik/dziedzictwo/de/loza-cmentarz.html) [7](https://dir.icm.edu.pl/pl/Slownik_geograficzny/Tom_V/762)
 
+Na mapie sztabowej, do której teren mierzono w 1874 roku, kościoła w Łoży nie ma. Jest za to wiatrak. Stoi przy starej drodze do Wyczech, w tym samym miejscu, w którym narysowano go około 1800 roku. W latach trzydziestych XX wieku było tam już puste pole, a mąkę robił młyn parowy przy zachodnim wjeździe do wsi. [219](http://maps.mapywig.org/m/German_maps/series/100K_KDR_Generalstabskarte/600dpi/KDR100_160_Friedland_i._Westpr._1917_nnvmnRT_BN_Sygn.ZZK_S-14_632.jpg) [Zobacz wieś na czterech mapach](https://adamzorib.github.io/czarne/cztery-mapy.html#loza).
+
 ![Łoza bez kropki nad „z”](assets/slownik.webp)
 
 Fragment hasła z 1884 roku. Obok opowieści o kościele znalazły się wielkość gruntów i nazwisko właścicielki dóbr. [7](https://dir.icm.edu.pl/pl/Slownik_geograficzny/Tom_V/762)
@@ -910,6 +912,8 @@ Wybierz datę, żeby przejść do odpowiedniego miejsca w kronice.
 **18 VI 1874** — Powstaje okręg administracyjny Loosen. [15](https://www.territorial.de/pommern/schlocha/loosen.htm)
 
 **1 X 1874** — Rusza urząd stanu cywilnego okręgu Łoża dla Łoży, Wyczech, Raciniewa i dworu w Bińczu. [213](https://www.digitale-sammlungen.de/de/view/bsb11182581?page=402)
+
+**1874** — Wiatrak przy drodze do Wyczech na mapie sztabowej. [219](http://maps.mapywig.org/m/German_maps/series/100K_KDR_Generalstabskarte/600dpi/KDR100_160_Friedland_i._Westpr._1917_nnvmnRT_BN_Sygn.ZZK_S-14_632.jpg)
 
 **1876** — Pierwszy akt w zachowanej księdze zgonów sporządzono w Wyczechach. [16](https://metryki.genealodzy.pl/id5347)
 
@@ -1998,6 +2002,9 @@ Daty publikacji odróżniamy od dat opisanych wydarzeń. Przy jednostkach oznacz
 
 218. [Ewa Prussak, Objaśnienia do Mapy hydrogeologicznej Polski 1∶50 000, arkusz Rzeczenica (0162)](https://bazadata.pgi.gov.pl/data/hydro/mhp/gupw/txt/mhpgupw0162objasnienia.pdf) · PL  
    Państwowy Instytut Geologiczny, Warszawa 2004, tabele 1a, A i B. Rok wiercenia, głębokość i użytkownik każdej studni. — Odczyt ze skanu · XII 2026
+
+219. [Karte des Deutschen Reiches 1∶100 000, arkusz 160 Friedland i. Westpr.](http://maps.mapywig.org/m/German_maps/series/100K_KDR_Generalstabskarte/600dpi/KDR100_160_Friedland_i._Westpr._1917_nnvmnRT_BN_Sygn.ZZK_S-14_632.jpg) · DE  
+   Pomiar pruskiego Sztabu Generalnego z 1874 roku, wydanie 1877, druk z 1917 roku z uzupełnieniami. Egzemplarz Biblioteki Narodowej ZZK S-14 632, porównany z drugim, starszym drukiem bez daty (ZZK S-4 547). — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
