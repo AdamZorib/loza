@@ -152,6 +152,8 @@ W 1789 roku Johann Friedrich Goldbeck poświęcił Łoży jeden zwarty wiersz sw
 
 Imienia kapitana Goldbeck nie podaje. Być może był to Karl, najstarszy syn Franza, bo tylko przy nim wykaz wasali zapisał stopień kapitana. To jednak domysł, a nie ustalenie. [9](https://digital.martin-opitz-bibliothek.de/detailseite/id/3321/page/33) [10](https://archive.org/details/10000859bsb/page/n272/mode/1up)
 
+Jak wyglądała ta wieś? Pokazuje to mapa z lat 1796–1802. Zagrody stoją przy skrzyżowaniu, a kościół po wschodniej stronie. Główny trakt z Czarnego przechodził przez sam środek Łoży i dalej wchodził w las. W polu, po drodze do Wyczech, stał wiatrak. [216](http://maps.mapywig.org/m/German_maps/series/150K_Schroetter_Ost_u_West_Preussen/Schroetter-KvOWP_014_XIV_Schlochau_1796-1802_600dpi_DRMC11178015.jpg) [Starą mapę można nałożyć na dzisiejsze zdjęcie](https://adamzorib.github.io/czarne/okolica-1800.html#loza).
+
 ![Jak odnaleźć właściwe Loosen w 1789 roku](assets/goldbeck.webp)
 
 Punkty orientacyjne to Conitz, czyli Chojnice, oraz Hammerstein, dzisiejsze Czarne. W trzeciej kolumnie liczba palenisk. [10](https://archive.org/details/10000859bsb/page/n272/mode/1up)
@@ -1981,6 +1983,9 @@ Daty publikacji odróżniamy od dat opisanych wydarzeń. Przy jednostkach oznacz
 
 215. [Karl Kasiske, Ordenskomturei Schlochau](https://polona.pl/preview/e08740ad-1eab-4da1-91a6-23b9cf0b454d) · DE  
    Elbing 1937, s. 3–12 i 20–29. Kasztelania szczycieńska i zakładanie wsi. Autor chwali Zakon, bierzemy z książki tylko fakty. — Odczyt ze skanu · XII 2026
+
+216. [Schroetter i Engelhardt, Karte von Ost-Preussen nebst Preussisch Litthauen und West-Preussen, arkusz XIV](http://maps.mapywig.org/m/German_maps/series/150K_Schroetter_Ost_u_West_Preussen/Schroetter-KvOWP_014_XIV_Schlochau_1796-1802_600dpi_DRMC11178015.jpg) · DE  
+   Mapa 1∶150 000 z pomiarów w latach 1796–1802, rytowana w Berlinie w 1806 roku. Egzemplarz ze zbioru Davida Rumseya w serwisie Mapster. Plik ma 38 MB. — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
