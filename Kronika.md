@@ -160,6 +160,8 @@ Za Czarnem przemawia jeszcze jeden druk, niezależny od księdza Fankidejskiego.
 
 Najstarszy dowód pochodzi z 20 lipca 1723 roku. Elżbieta Bornowa, o której pisaliśmy wyżej, zapisała wtedy sto guldenów pruskich na naprawę „kościoła w Łoży, który należy do kościoła parafialnego w Hammersteinie”. Tyle samo przeznaczyła dla samego Czarnego. Pieniądze miały być wypłacone po śmierci jej drugiego męża. W 1723 i w 1822 roku Łoża była więc filią Czarnego. Goldbeck najpewniej się pomylił. [180](https://www.digitale-sammlungen.de/de/view/bsb11842295?page=462)
 
+W 1749 roku potwierdził to kartuz Georg Schwengel, który zbierał wiadomości o kościołach Pomorza. Łożę, zapisaną jako Lozen, wymienił wśród czterech filii Czarnego. Przepisał też dekret arcybiskupa Krzysztofa Szembeka, który objechał te strony kilka lat wcześniej. Arcybiskup pochwalił wiernych z kościołów filialnych. Prawie wszędzie zastał pieniądze zebrane na naprawy. [210](https://polona.pl/preview/76ae15ea-82f7-4f7c-8622-a6cd88bb49ec) Czy tak było i w Łoży, z imienia nie napisał.
+
 W internetowej bazie dworów i pałaców podwójne nazwisko Manteuffel-Kiełpiński nosi pułkownik Piotr Ewald. Według noty miał Łożę i Olszanowo, a odziedziczył je po nim Franciszek Kiełpiński. Pruskie źródła z lat 1772–1789 tego obrazu nie potwierdzają. Wykaz wasali zna Franza starszego w Łoży i Wyczechach oraz Franza młodszego w Olszanowie, a Goldbeck pisze o kapitanie, nie o pułkowniku. Imienia Piotr w nich nie ma. Jest za to w dokumencie z 1723 roku, opisanym wyżej, więc początek noty może być prawdziwy. Samo podobieństwo imion nie wystarcza też do utożsamienia Franciszka z którymś z dwóch Franzów. [11](https://dipp.info.pl/baza-dipp/pomorskie/powiat-czluchowski/gmina-czarne/palac-loza) [9](https://digital.martin-opitz-bibliothek.de/detailseite/id/3321/page/33) [10](https://archive.org/details/10000859bsb/page/n272/mode/1up) Podwójne nazwisko potwierdza za to wpis z 1722 roku, o którym była mowa wyżej. [144](http://agadd.home.net.pl/metrykalia/4/3/sygn.%2020/pages/PL_1_4_3-20_0021.htm)
 
 27 września 1772 roku w Malborku szlachta przejętych ziem składała hołd królowi pruskiemu. Na liście jest Franz von Manteuffel-Kiełpiński, asesor sądu ziemskiego w Człuchowie. To najpewniej starszy Franz, właściciel Łoży i Wyczech. Sam nie pojechał. Hołd złożył za niego Franz Ewald z Olszanowa, najpewniej jego syn. Przy obu wpisano herb Rogala. Lista potwierdza więc podwójne nazwisko także dla czasów pierwszego rozbioru. [183](https://www.digitale-sammlungen.de/de/view/bsb11825837?page=60)
@@ -635,6 +637,8 @@ W 1953 roku władze województwa planowały w Łoży lekcje ukraińskiego dla pi
 
 W XIX wieku polscy autorzy używali obu pisowni. Formę z „ż” odnotowano już w 1879 roku. Pięć lat później *Słownik geograficzny* zamieścił hasło „Łoza”. Z kolei w powojennym opisie akt gminnych jeszcze dziś można spotkać wyrażenie „w Łozie”. To trzy przydatne tropy przy wyszukiwaniu starych druków i dokumentów. [2](https://rcin.org.pl/ijp/dlibra/publication/15432/edition/2844) [7](https://dir.icm.edu.pl/pl/Slownik_geograficzny/Tom_V/762) [43](https://www.szukajwarchiwach.gov.pl/zespol/-/zespol/76970)
 
+Obie formy stoją jeszcze obok siebie w 1920 roku, w skorowidzu do polskiej mapy wojskowej Pomorza. Przy niemieckim Loosen wydrukowano: Łoża, Łoza. Tłustym drukiem, a więc na mapie, znalazła się pierwsza. [211](https://polona.pl/preview/a5f7cba7-79d0-4701-ba77-5fe2f1fdfdbc)
+
 Zanim ustalono dzisiejszą nazwę, urzędy używały innej. W ogłoszeniu szczecińskiego urzędu wojewódzkiego z 6 marca 1947 roku wieś nazywa się Łojża, a przymiotnik brzmi łojski. Hasło w „Nazwach miejscowych Polski” wspomina tę formę jako przejściową. Czy przed marcem 1947 roku używano jeszcze innej nazwy, nie ustaliliśmy. [64](https://archive.org/details/jbc.bj.uj.edu.pl.0007_NDIGCZAS038538_106406087) [2](https://rcin.org.pl/ijp/dlibra/publication/15432/edition/2844)
 
 ![Łojża, łojski: nazwa z marca 1947 roku](assets/lojza47.webp)
@@ -684,6 +688,10 @@ Na przełomie 1959 i 1960 roku do Wyczech dołączono Biernatkę. Uchwała wojew
 Na początku lipca 1965 roku Franciszek Klorek, pracownik PGR Łoża, znalazł na polu małą monetę. Wybito ją w 1754 roku. Obok zatartego wizerunku króla można było przeczytać: „Augustus III Rex Poloniae”. Znalazca zaniósł ją kierownikowi szkoły w Wyczechach Stefanowi Gwizdale, a ten wysłał ją do redakcji „Głosu Słupskiego”. Gazeta zapowiedziała, że przekaże monetę Muzeum w Słupsku. [193](https://bibliotekacyfrowa.eu/Content/65836/PDF/72088-0001.pdf#page=1)
 
 W połowie lat sześćdziesiątych do Łoży przyjeżdżał teatr amatorski z Olszanowa. Prowadziła go nauczycielka Teresa Rosińska. Zespół miał około trzech premier w roku i grał też w Bińczu, Gwieździnie i Wyczechach. Za zarobione pieniądze kupiono do szkoły w Olszanowie telewizor. [194](https://bibliotekacyfrowa.eu/Content/66133/PDF/72308.pdf#page=7)
+
+Kto w Łoży uprawiał ziemię? W 1970 roku prawie wyłącznie państwo. Z 567 hektarów pól rolnicy indywidualni mieli 33. Były wśród nich dwa hektary klasy IVa, reszta była słabsza. Z 52 hektarów najlepszej tutejszej ziemi, klasy IIIa, nie mieli nic. [212](https://polona.pl/preview/41e6c0da-290b-4c9e-8b2b-4c0c01683100)
+
+Ten sam rocznik pokazuje, jak się wtedy mieszkało. Gromada Wyczechy, do której należała Łoża, miała 345 mieszkań. Bieżącą wodę miały 84, a ustęp spłukiwany 14. [212](https://polona.pl/preview/41e6c0da-290b-4c9e-8b2b-4c0c01683100) Osobnych liczb dla samej Łoży nie podano.
 
 Od 1 stycznia 1972 roku rolnicy indywidualni z Łoży i z całej dotychczasowej gromady Wyczechy mieli płacić obniżony podatek gruntowy. Stawka wynosiła 135 złotych od hektara gruntów ornych, liczonego według urzędowego przelicznika. Obniżkę dostały miejsca, w których wcześniej rolnicy mieli mniejsze obowiązkowe dostawy zboża, ziemniaków i zwierząt rzeźnych. [163](https://archive.org/details/jbc.bj.uj.edu.pl.0011_NDIGCZAS038527_106118411/page/n1/mode/1up)
 
@@ -832,6 +840,8 @@ Wybierz datę, żeby przejść do odpowiedniego miejsca w kronice.
 **3 XI 1722** — Komisja ma wytyczyć granicę między Łożą a Nadziejewem. [144](http://agadd.home.net.pl/metrykalia/4/3/sygn.%2020/pages/PL_1_4_3-20_0021.htm)
 
 **20 VII 1723** — Elżbieta Bornowa zapisuje sto guldenów na naprawę kościoła w Łoży. [180](https://www.digitale-sammlungen.de/de/view/bsb11842295?page=462)
+
+**1749** — Kościół w Łoży jest jedną z czterech filii parafii w Czarnem. [210](https://polona.pl/preview/76ae15ea-82f7-4f7c-8622-a6cd88bb49ec)
 
 **1772–1773** — Pruski kataster. W indeksie dwie serie po 21 wpisów. [8](https://www.odessa3.org/collections/land/wprussia/)
 
@@ -992,6 +1002,8 @@ Wybierz datę, żeby przejść do odpowiedniego miejsca w kronice.
 **31 XII 1966** — Pięć dróg lokalnych w Łoży w urzędowym spisie. [126](https://archive.org/details/jbc.bj.uj.edu.pl.0003_NDIGCZAS038477_107665341/page/n7/mode/1up)
 
 **XI 1967** — Tekla Zawrotiuk, organizatorka powojennej szkoły w Łoży, dostaje Krzyż Kawalerski Orderu Odrodzenia Polski. [192](https://bibliotekacyfrowa.eu/Content/66994/PDF/72807.pdf#page=3)
+
+**1970** — Rolnicy indywidualni uprawiają w Łoży 33 z 567 hektarów. [212](https://polona.pl/preview/41e6c0da-290b-4c9e-8b2b-4c0c01683100)
 
 **21 VIII 1974** — W gospodarstwie planowano przerobić obory na tuczarnie. [86](https://bibliotekacyfrowa.eu/Content/74785/mPDF/80296.pdf#page=5)
 
@@ -1939,6 +1951,15 @@ Daty publikacji odróżniamy od dat opisanych wydarzeń. Przy jednostkach oznacz
 
 209. [Jan Korytkowski, Arcybiskupi gnieźnieńscy, t. 1](https://www.digitale-sammlungen.de/de/view/bsb11486970?page=109) · PL  
    Poznań 1888, s. 94–95. Dziesięciny arcybiskupa z lat 1510–1511. Łoszan, 7 łanów. — Odczyt ze skanu · XII 2026
+
+210. [Georg Schwengel, Ad historiam ecclesiasticam Pomeraniae apparatus pauper](https://polona.pl/preview/76ae15ea-82f7-4f7c-8622-a6cd88bb49ec) · PL  
+   Wyd. Toruń 1912–1915, po łacinie. S. 468–469: filie Czarnego w 1749 roku. S. 471–478: dekret arcybiskupa Krzysztofa Szembeka dla archidiakonatu kamieńskiego. — Odczyt ze skanu · XII 2026
+
+211. [Skorowidz polsko-niemiecki i niemiecko-polski miejscowości województwa pomorskiego i w. m. Gdańska](https://polona.pl/preview/a5f7cba7-79d0-4701-ba77-5fe2f1fdfdbc) · PL  
+   Zakład Kartograficzny Dowództwa Okręgu Generalnego, Poznań 1920, s. 138. Loosen: „Łoża, Łoza”. — Odczyt ze skanu · XII 2026
+
+212. [Rocznik Statystyczny Powiatu Człuchów 1971](https://polona.pl/preview/41e6c0da-290b-4c9e-8b2b-4c0c01683100) · PL  
+   Powiatowy Inspektorat Statystyczny w Człuchowie, rok I. S. 151: ziemia orna według wsi i klas w 1970 roku. S. 74, 199 i 200: gromada Wyczechy, mieszkania i szkoły. — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
