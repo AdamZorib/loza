@@ -630,6 +630,12 @@ Studium radzieckich wojskowych z 1960 roku o Łoży nie wspomina. Podaje, że o 
 
 Jest też druga data. W kalendarzu, który „Głos Słupski” wydrukował w lutym 1970 roku, Łoża stoi pod 26 lutego, a Olszanowo pod 25. Przy Łoży zapisano 19. Armię, a nie korpus pancerny. [214](https://bibliotekacyfrowa.eu/dlibra/publication/edition/70236) Czołgi mogły minąć wieś w niedzielę, a piechota zająć ją w poniedziałek. To nasze przypuszczenie.
 
+### Miesiąc w Łoży, wiosna 1945 roku
+
+Kilka tygodni po przejściu frontu w Łoży zatrzymali się uwolnieni francuscy jeńcy. Był wśród nich Jean Loillier, mechanik z Szampanii, w Stalagu II B numer 77320. W niewoli pracował najpewniej w Bytowie. Armia Czerwona uwolniła go 7 marca. Dalszą drogę zapisał na odwrocie fotografii. Szedł pieszo przez Sławno, Polanów i Biały Bór do Czarnego. Potem miesiąc spędził we wsi, której nazwę zapisał jako „Lössen”. 4 maja odjechał z Czarnego pociągiem. Był w Człuchowie, Chojnicach i Bydgoszczy, a 17 czerwca dotarł do Lille. [222](http://stalag2b.free.fr/Loillier.htm)
+
+Czy „Lössen” to na pewno Loosen? Tak uważa rodzina jeńca. Podana odległość od Czarnego, dziewięć kilometrów, pasuje do Łoży. Gdzie Francuzi mieszkali i kto ich żywił, notatka nie mówi. [222](http://stalag2b.free.fr/Loillier.htm) Zobacz też, [gdzie jeszcze pracowali jeńcy](https://adamzorib.github.io/czarne/jency.html).
+
 ### Rodziny po obu stronach granicy
 
 Rok 1945 przyniósł zmianę granicy i niemal całkowitą zmianę życia na ziemi człuchowskiej. Część niemieckich mieszkańców uciekła w czasie wojny, kolejnych wysiedlono po jej zakończeniu. Do wsi w powiecie przyjeżdżały polskie rodziny. W dokumentach urzędu w Człuchowie obok siebie występują informacje o wyjazdach ludności niemieckiej, wykazy przybyłych i zestawienia dostępnych gospodarstw. [42](https://www.szukajwarchiwach.gov.pl/de/zespol/-/zespol/68299)
@@ -994,6 +1000,8 @@ Wybierz datę, żeby przejść do odpowiedniego miejsca w kronice.
 **25 II 1945** — Radziecki korpus pancerny zajmuje Olszanowo i Łożę. [177](https://www.onet.pl/kultura/bellona/gdansk-gdynia-1945-fragment-ksiazki-z-serii-historyczne-bitwy/g2elp1d,30bc1058)
 
 **26 II 1945** — Druga data zajęcia wsi, według kalendarza z „Głosu Słupskiego”. [214](https://bibliotekacyfrowa.eu/dlibra/publication/edition/70236)
+
+**IV 1945** — We wsi czekają na powrót uwolnieni francuscy jeńcy. [222](http://stalag2b.free.fr/Loillier.htm)
 
 **1946–1954** — Z tego okresu pochodzą zachowane akta gminy wiejskiej Łoża. [43](https://www.szukajwarchiwach.gov.pl/zespol/-/zespol/76970)
 
@@ -2015,6 +2023,9 @@ Daty publikacji odróżniamy od dat opisanych wydarzeń. Przy jednostkach oznacz
 
 221. [„Der Kreis Schlochau”, Kilonia 1976, opis wsi](https://www.schlochau.de/index.php/kreis-schlochau/gemeinden/stegers) · DE  
    Książka dawnych mieszkańców powiatu, opracowanie Manfred Vollack i Heinrich Lemke, za stroną Heimatkreis Schlochau. Hasło Loosen: podział z 1824 roku, udział dworu w ziemi, liczba mieszkańców. Rok danych najpewniej 1939. — Opracowanie wtórne · XII 2026
+
+222. [Jean Loillier, droga do domu wiosną 1945 roku](http://stalag2b.free.fr/Loillier.htm) · FR  
+   Notatka jeńca nr 77320 na odwrocie fotografii, odczytana przez jego rodzinę. W zapisie „Lössen”, które rodzina uznaje za Łożę. Po francusku. — Strona internetowa · XII 2026
 
 ## O opracowaniu
 
