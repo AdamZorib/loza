@@ -12,6 +12,8 @@ Ludzie bywali tu na długo przed przywilejem. Major Kasiski badał w XIX wieku 
 
 Gminny wykaz stanowisk archeologicznych z 2015 roku nie wymienia w Łoży żadnego kurhanu. Jest w nim pięć osad z wczesnego średniowiecza. Jedna z nich trwała także później. Nie wiemy, czy kurhany rozorano, czy leżały poza granicami dzisiejszej wsi. [70](https://bip.czarne.pl/dokumenty/2671)
 
+W XIII wieku ta ziemia należała najpewniej do okręgu kasztelana ze Szczytna. Rządził nim w imieniu pomorskiego księcia. Pól było mało, większość kraju zajmował las. [215](https://polona.pl/preview/e08740ad-1eab-4da1-91a6-23b9cf0b454d) Na wyspie i nad brzegami jezior [zostały cztery grody](https://adamzorib.github.io/czarne/kasztelania.html).
+
 ### Nagłówek w księdze przywilejów
 
 Odpowiedź zachowała się w nagłówku odpisu. Przywilej znamy z księgi przywilejów komturii człuchowskiej. Według wstępu wydawcy spisano ją nie wcześniej niż 25 lipca 1397 roku. Nad odpisem zestawiono obie nazwy, a między nimi stoi krótkie *adir*, czyli „albo”. Tak czyta ten nagłówek hasło o Łoży w opracowaniu Instytutu Języka Polskiego PAN. Powołuje się przy tym na drugie wydanie dokumentu, w piątym tomie Preußisches Urkundenbuch. Tego tomu nie oglądaliśmy. Z Loosen łączył też nadanie historyk języka Friedrich Lorentz. Według niego odbiorcą był Tylike von Anclam. [2](https://rcin.org.pl/ijp/dlibra/publication/15432/edition/2844) [1](https://kpbc.umk.pl/dlibra/publication/4307/edition/10318) [3](https://dlibra.bibliotekaelblaska.pl/Content/49831/PDF/Heft66.pdf#page=56)
@@ -1976,6 +1978,9 @@ Daty publikacji odróżniamy od dat opisanych wydarzeń. Przy jednostkach oznacz
 
 214. [„Głos Słupski”, kalendarz zajęcia miejscowości w 1945 roku](https://bibliotekacyfrowa.eu/dlibra/publication/edition/70236) · PL  
    24 II 1970, nr 55, s. 5. Ułożony na podstawie książek Bolesława Dolaty i Edmunda Kosiarza. Łoża pod datą 26 lutego, Olszanowo pod datą 25 lutego. Odczyt z tekstu rozpoznanego maszynowo. — Odczyt ze skanu · XII 2026
+
+215. [Karl Kasiske, Ordenskomturei Schlochau](https://polona.pl/preview/e08740ad-1eab-4da1-91a6-23b9cf0b454d) · DE  
+   Elbing 1937, s. 3–12 i 20–29. Kasztelania szczycieńska i zakładanie wsi. Autor chwali Zakon, bierzemy z książki tylko fakty. — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
