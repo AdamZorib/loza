@@ -618,6 +618,8 @@ W sierpniu 1948 roku mieszkańcy mogli przeczytać w dzienniku wojewódzkim, że
 
 Studium radzieckich wojskowych z 1960 roku o Łoży nie wspomina. Podaje, że o czternastej czołówki stały na linii od Olszanowa do majątku w Biernatce. Z Olszanowa do Łoży są cztery kilometry. Czy we wsi strzelano, ile domów ucierpiało i kto z mieszkańców został, nie wiemy. [178](http://militera.lib.ru/h/zavialov_kalyadin/04.html)
 
+Jest też druga data. W kalendarzu, który „Głos Słupski” wydrukował w lutym 1970 roku, Łoża stoi pod 26 lutego, a Olszanowo pod 25. Przy Łoży zapisano 19. Armię, a nie korpus pancerny. [214](https://bibliotekacyfrowa.eu/dlibra/publication/edition/70236) Czołgi mogły minąć wieś w niedzielę, a piechota zająć ją w poniedziałek. To nasze przypuszczenie.
+
 ### Rodziny po obu stronach granicy
 
 Rok 1945 przyniósł zmianę granicy i niemal całkowitą zmianę życia na ziemi człuchowskiej. Część niemieckich mieszkańców uciekła w czasie wojny, kolejnych wysiedlono po jej zakończeniu. Do wsi w powiecie przyjeżdżały polskie rodziny. W dokumentach urzędu w Człuchowie obok siebie występują informacje o wyjazdach ludności niemieckiej, wykazy przybyłych i zestawienia dostępnych gospodarstw. [42](https://www.szukajwarchiwach.gov.pl/de/zespol/-/zespol/68299)
@@ -975,6 +977,8 @@ Wybierz datę, żeby przejść do odpowiedniego miejsca w kronice.
 
 **25 II 1945** — Radziecki korpus pancerny zajmuje Olszanowo i Łożę. [177](https://www.onet.pl/kultura/bellona/gdansk-gdynia-1945-fragment-ksiazki-z-serii-historyczne-bitwy/g2elp1d,30bc1058)
 
+**26 II 1945** — Druga data zajęcia wsi, według kalendarza z „Głosu Słupskiego”. [214](https://bibliotekacyfrowa.eu/dlibra/publication/edition/70236)
+
 **1946–1954** — Z tego okresu pochodzą zachowane akta gminy wiejskiej Łoża. [43](https://www.szukajwarchiwach.gov.pl/zespol/-/zespol/76970)
 
 **6 III 1947** — Urząd wojewódzki ogłasza nazwę Łojża. [64](https://archive.org/details/jbc.bj.uj.edu.pl.0007_NDIGCZAS038538_106406087)
@@ -1243,7 +1247,7 @@ Tych rzeczy nie udało się ustalić albo znamy je tylko z drugiej ręki. Każda
 
 8. Teczki kościoła z lat 1821–1839 w Pile: kiedy naprawdę zawaliła się ściana i kto odmówił naprawy. [13](https://www.szukajwarchiwach.gov.pl/seria?_Seria_cur=4&_Seria_delta=200&_Seria_id_serii=486237&_Seria_nameofjsp=jednostki&_Seria_resetCur=false&p_p_id=Seria&p_p_lifecycle=0&p_p_mode=view&p_p_state=normal) [76](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34892_300.232454812/page/n270/mode/1up)
 
-9. Luty 1945 roku. Tomasz Gliniecki podaje zdobycie Olszanowa i Łoży 25 lutego. O walkach w samej wsi nic nie znaleźliśmy. Walki w sąsiedztwie opisuje Kronika Bińcza. [77](https://adamzorib.github.io/bincze/)
+9. Luty 1945 roku. Tomasz Gliniecki podaje zdobycie Olszanowa i Łoży 25 lutego, a kalendarz z gazety z 1970 roku przy Łoży ma 26 lutego. [214](https://bibliotekacyfrowa.eu/dlibra/publication/edition/70236) O walkach w samej wsi nic nie znaleźliśmy. Walki w sąsiedztwie opisuje Kronika Bińcza. [77](https://adamzorib.github.io/bincze/)
 
 10. Akta gminy Łoża z lat 1946–1954 w Słupsku: nazwa wsi sprzed marca 1947 roku, urzędy w pałacu, osadnicy. [43](https://www.szukajwarchiwach.gov.pl/zespol/-/zespol/76970) [64](https://archive.org/details/jbc.bj.uj.edu.pl.0007_NDIGCZAS038538_106406087)
 
@@ -1967,6 +1971,9 @@ Daty publikacji odróżniamy od dat opisanych wydarzeń. Przy jednostkach oznacz
 
 213. [Amtsblatt der Regierung zu Marienwerder, okręgi urzędów stanu cywilnego](https://www.digitale-sammlungen.de/de/view/bsb11182581?page=402) · DE  
    Dodatek nadzwyczajny z 1 X 1874 do nr 39. S. 2, nr 7, Loosen. — Odczyt ze skanu · XII 2026
+
+214. [„Głos Słupski”, kalendarz zajęcia miejscowości w 1945 roku](https://bibliotekacyfrowa.eu/dlibra/publication/edition/70236) · PL  
+   24 II 1970, nr 55, s. 5. Ułożony na podstawie książek Bolesława Dolaty i Edmunda Kosiarza. Łoża pod datą 26 lutego, Olszanowo pod datą 25 lutego. Odczyt z tekstu rozpoznanego maszynowo. — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
