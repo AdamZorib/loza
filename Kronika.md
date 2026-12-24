@@ -286,6 +286,8 @@ Zastępcą Wilkensa został w październiku 1887 roku von Münchow, rotmistrz w 
 
 Równolegle w źródłach pojawia się *Standesamt Loosen*. To urząd stanu cywilnego. Pod jego nazwą przechowuje się księgi obejmujące rodziny z kilku miejscowości. Miejsca sporządzenia aktu, zamieszkania zgłaszającego i samego zdarzenia mogą się różnić. Dlatego w odpisie rodzinnym warto zanotować każde z nich. [17](https://westpreussen.de/pages/forschungshilfen/standesamtsregister/quellen.php?ID=354) [16](https://metryki.genealodzy.pl/id5347) [34](https://agoff.de/?p=94682)
 
+Początek znamy dokładnie. Od 1 października 1874 roku urodzenia, śluby i zgony zapisywał w Prusach urzędnik państwowy. Okręg numer 7 nazwano od Łoży. Objął wieś i dwór w Łoży, Wyczechach i Raciniewie oraz dwór w Bińczu. Urzędnikiem był jednak Rieck z Wyczech. [213](https://www.digitale-sammlungen.de/de/view/bsb11182581?page=402) Uwaga na Olszanowo. Należało wprawdzie do okręgu urzędowego w Łoży, ale jego akta spisywano w innym urzędzie, w Gockowie. [213](https://www.digitale-sammlungen.de/de/view/bsb11182581?page=402)
+
 ![Geglenfelde w księdze urzędu Loosen](assets/metryka.webp)
 
 Początek aktu nr 1 w księdze zgonów z 1876 roku. Pełny dokument można odnaleźć w Skanotece w jednostce 1876c, plik 001.jpg. [16](https://metryki.genealodzy.pl/id5347)
@@ -896,6 +898,8 @@ Wybierz datę, żeby przejść do odpowiedniego miejsca w kronice.
 **1873–1882** — Obowiązki właścicieli gruntów z Wyczech wobec szkoły w Łoży. [78](https://www.szukajwarchiwach.gov.pl/en/seria?_Seria_cur=6&_Seria_delta=100&_Seria_id_serii=486310&_Seria_nameofjsp=jednostki&_Seria_resetCur=false&p_p_id=Seria&p_p_lifecycle=0&p_p_mode=view&p_p_state=normal)
 
 **18 VI 1874** — Powstaje okręg administracyjny Loosen. [15](https://www.territorial.de/pommern/schlocha/loosen.htm)
+
+**1 X 1874** — Rusza urząd stanu cywilnego okręgu Łoża dla Łoży, Wyczech, Raciniewa i dworu w Bińczu. [213](https://www.digitale-sammlungen.de/de/view/bsb11182581?page=402)
 
 **1876** — Pierwszy akt w zachowanej księdze zgonów sporządzono w Wyczechach. [16](https://metryki.genealodzy.pl/id5347)
 
@@ -1960,6 +1964,9 @@ Daty publikacji odróżniamy od dat opisanych wydarzeń. Przy jednostkach oznacz
 
 212. [Rocznik Statystyczny Powiatu Człuchów 1971](https://polona.pl/preview/41e6c0da-290b-4c9e-8b2b-4c0c01683100) · PL  
    Powiatowy Inspektorat Statystyczny w Człuchowie, rok I. S. 151: ziemia orna według wsi i klas w 1970 roku. S. 74, 199 i 200: gromada Wyczechy, mieszkania i szkoły. — Odczyt ze skanu · XII 2026
+
+213. [Amtsblatt der Regierung zu Marienwerder, okręgi urzędów stanu cywilnego](https://www.digitale-sammlungen.de/de/view/bsb11182581?page=402) · DE  
+   Dodatek nadzwyczajny z 1 X 1874 do nr 39. S. 2, nr 7, Loosen. — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
