@@ -20,7 +20,7 @@ W XIII wieku ta ziemia należała najpewniej do okręgu kasztelana ze [Szczytna]
 
 Odpowiedź zachowała się w nagłówku odpisu. Przywilej znamy z księgi przywilejów komturii człuchowskiej. Według wstępu wydawcy spisano ją nie wcześniej niż 25 lipca 1397 roku. Nad odpisem zestawiono obie nazwy, a między nimi stoi krótkie *adir*, czyli „albo”. Tak czyta ten nagłówek hasło o Łoży w opracowaniu Instytutu Języka Polskiego PAN. Powołuje się przy tym na drugie wydanie dokumentu, w piątym tomie Preußisches Urkundenbuch. Tego tomu nie oglądaliśmy. Z Loosen łączył też nadanie historyk języka Friedrich Lorentz. Według niego odbiorcą był Tylike von Anclam. [2](https://rcin.org.pl/ijp/dlibra/publication/15432/edition/2844) [1](https://kpbc.umk.pl/dlibra/publication/4307/edition/10318) [3](https://dlibra.bibliotekaelblaska.pl/Content/49831/PDF/Heft66.pdf#page=56)
 
-Sam przywilej wystawiono w Człuchowie **22 kwietnia 1360 roku**. Wielki mistrz krzyżacki Winrich von Kniprode przekazał Tylikemu i jego prawowitym spadkobiercom 44 włóki na prawie chełmińskim. Granice gruntów pokazali wcześniej bracia zakonni. Dokument nie mówi, kiedy przybyli tu pierwsi mieszkańcy. [1](https://kpbc.umk.pl/dlibra/publication/4307/edition/10318)
+Sam przywilej wystawiono w [Człuchowie](https://adamzorib.github.io/czluchow/) **22 kwietnia 1360 roku**. Wielki mistrz krzyżacki Winrich von Kniprode przekazał Tylikemu i jego prawowitym spadkobiercom 44 włóki na prawie chełmińskim. Granice gruntów pokazali wcześniej bracia zakonni. Dokument nie mówi, kiedy przybyli tu pierwsi mieszkańcy. [1](https://kpbc.umk.pl/dlibra/publication/4307/edition/10318)
 
 ![Dwie nazwy na jednej stronie](assets/akt86.webp)
 
