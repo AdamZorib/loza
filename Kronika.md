@@ -937,9 +937,9 @@ Wybierz datę, żeby przejść do odpowiedniego miejsca w kronice.
 
 **13 IX 1889** — Termin licytacji dóbr na wniosek spadkobiercy. [56](https://archive.org/details/kpbc.umk.pl.KM_01427_1889_161_154375)
 
-**17 XII 1889** — Rieck już wyprowadził się z Łoży, zastępuje go Grunenwald. [152](https://www.digitale-sammlungen.de/de/view/bsb11575915?page=457)
-
 **16 XI 1889** — Nauczyciele zebrani w Łoży postanawiają na próbę robić wspólne zakupy. [206](https://bibliotekacyfrowa.eu/Content/85227/92151.pdf#page=2)
+
+**17 XII 1889** — Rieck już wyprowadził się z Łoży, zastępuje go Grunenwald. [152](https://www.digitale-sammlungen.de/de/view/bsb11575915?page=457)
 
 **11 VI 1890** — Nocny pożar dworu. Właścicielem jest berliński mistrz murarski Gause. [57](https://archive.org/details/dlibra.bibliotekaelblaska.pl.136.9427811)
 
