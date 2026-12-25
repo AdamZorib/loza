@@ -632,7 +632,7 @@ Jest też druga data. W kalendarzu, który „Głos Słupski” wydrukował w lu
 
 ### Miesiąc w Łoży, wiosna 1945 roku
 
-Kilka tygodni po przejściu frontu w Łoży zatrzymali się uwolnieni francuscy jeńcy. Był wśród nich Jean Loillier, mechanik z Szampanii, w Stalagu II B numer 77320. W niewoli pracował najpewniej w Bytowie. Armia Czerwona uwolniła go 7 marca. Dalszą drogę zapisał na odwrocie fotografii. Szedł pieszo przez Sławno, Polanów i Biały Bór do Czarnego. Potem miesiąc spędził we wsi, której nazwę zapisał jako „Lössen”. 4 maja odjechał z Czarnego pociągiem. Był w Człuchowie, Chojnicach i Bydgoszczy, a 17 czerwca dotarł do Lille. [222](http://stalag2b.free.fr/Loillier.htm)
+Kilka tygodni po przejściu frontu w Łoży zatrzymali się uwolnieni francuscy jeńcy. Był wśród nich Jean Loillier, mechanik z Szampanii, w Stalagu II B numer 77320. W niewoli pracował najpewniej w Bytowie. Armia Czerwona uwolniła go 7 marca. Dalszą drogę zapisał na odwrocie fotografii. Szedł pieszo przez Sławno, Polanów i [Biały Bór](https://adamzorib.github.io/bialy-bor/) do Czarnego. Potem miesiąc spędził we wsi, której nazwę zapisał jako „Lössen”. 4 maja odjechał z Czarnego pociągiem. Był w Człuchowie, Chojnicach i Bydgoszczy, a 17 czerwca dotarł do Lille. [222](http://stalag2b.free.fr/Loillier.htm)
 
 Czy „Lössen” to na pewno Loosen? Tak uważa rodzina jeńca. Podana odległość od Czarnego, dziewięć kilometrów, pasuje do Łoży. Gdzie Francuzi mieszkali i kto ich żywił, notatka nie mówi. [222](http://stalag2b.free.fr/Loillier.htm) Zobacz też, [gdzie jeszcze pracowali jeńcy](https://adamzorib.github.io/czarne/jency.html).
 
