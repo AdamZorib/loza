@@ -208,7 +208,7 @@ Długi zapisane na Łoży krążyły potem po Prusach jako papiery wartościowe.
 
 ### Święty Franciszek przy dawnym trakcie
 
-Łoża leżała przy trakcie prowadzącym z Debrzna w stronę Czarnego, w lesistej okolicy. Od 1818 roku należała do nowo utworzonego powiatu człuchowskiego. W źródłach niemieckich odtąd łatwiej ją odszukać, dopisując do Loosen nazwę powiatu *Kreis Schlochau*. [7](https://dir.icm.edu.pl/pl/Slownik_geograficzny/Tom_V/762) [12](https://www.his-data.de/objekt/1/2/8/5/schlochau%2Ckrs%2Crahmen.htm)
+Łoża leżała przy trakcie prowadzącym z [Debrzna](https://adamzorib.github.io/debrzno/) w stronę Czarnego, w lesistej okolicy. Od 1818 roku należała do nowo utworzonego powiatu człuchowskiego. W źródłach niemieckich odtąd łatwiej ją odszukać, dopisując do Loosen nazwę powiatu *Kreis Schlochau*. [7](https://dir.icm.edu.pl/pl/Slownik_geograficzny/Tom_V/762) [12](https://www.his-data.de/objekt/1/2/8/5/schlochau%2Ckrs%2Crahmen.htm)
 
 Kościół św. Franciszka miał ściany o drewnianym szkielecie z wypełnieniem między belkami. Taką konstrukcję autorzy polskiego słownika nazywali pruskim murem. Budynek kryły deski. Do 1830 roku proboszcz z Czarnego przyjeżdżał zwykle co trzecią niedzielę odprawić nabożeństwo. Później stan budowli stał się na tyle zły, że zaprzestano tych wizyt. [7](https://dir.icm.edu.pl/pl/Slownik_geograficzny/Tom_V/762) [6](https://poewangelicku.pl/przewodnik/dziedzictwo/de/loza-cmentarz.html)
 
