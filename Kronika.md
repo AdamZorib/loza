@@ -270,7 +270,7 @@ Wiersz Loosen z podręcznika adresowego Prus Zachodnich. Trójkąt oznacza paraf
 
 W podręczniku statystycznym wydanym w 1868 roku gmina i dobra zajmują jeden wiersz. Z 75 budynków trzydzieści było mieszkalnych. Spośród 320 mieszkańców 317 zapisano jako ewangelików, troje jako katolików. Ewangelicy należeli do parafii w Olszanowie, katolicy do parafii w Czarnem. [14](https://upload.wikimedia.org/wikipedia/commons/f/f8/Topographisch-statistisches_Handbuch_f%C3%BCr_den_Regierungsbezirk_Marienwerder._Nach_amtlichen_Quellen_im_Auftrage_der_K%C3%B6niglichen_Regierung_%28IA_bub_gb_cQMrAQAAMAAJ%29.pdf#page=222) W grudniu 1867 roku spis naliczył 342 osoby, a cztery lata później 318. [223](https://www.digitale-sammlungen.de/de/view/bsb11182547?page=498)
 
-Około 1870 roku Łoża i Wyczechy miały już dwóch różnych Riecków. Na liście udziałowców przyszłej kolei stoi D. Rieck z Łoży z kwotą tysiąca talarów i H. Rieck z Wyczech z kwotą 600. Czy zapłacili, nie wiemy, bo wielu podpisanych po cichu zwolniono z wpłaty. [165](https://www.digitale-sammlungen.de/de/view/bsb11177518?page=62)
+Około 1870 roku Łoża i Wyczechy miały już dwóch różnych Riecków. Na liście udziałowców przyszłej kolei stoi D. Rieck z Łoży z kwotą tysiąca talarów i H. Rieck z Wyczech z kwotą 600. Czy zapłacili, nie wiemy, bo według świadków wielu podpisanych dostało pisma, które zwalniały z wpłaty. [165](https://www.digitale-sammlungen.de/de/view/bsb11177518?page=62)
 
 Osobny wiersz, z numerem 102, ma folwark Grünhof należący do dóbr. Było tam pięć budynków, w tym jeden dom, i sześcioro mieszkańców, sami ewangelicy. Ziemię folwarku policzono razem z dobrami. Czy tych sześć osób mieści się w liczbie 320, książka nie mówi. Pod następnym numerem stoi drugi Grünhof, należący do Raciniewa. [14](https://upload.wikimedia.org/wikipedia/commons/f/f8/Topographisch-statistisches_Handbuch_f%C3%BCr_den_Regierungsbezirk_Marienwerder._Nach_amtlichen_Quellen_im_Auftrage_der_K%C3%B6niglichen_Regierung_%28IA_bub_gb_cQMrAQAAMAAJ%29.pdf#page=222)
 
@@ -1858,7 +1858,7 @@ Daty publikacji odróżniamy od dat opisanych wydarzeń. Przy jednostkach oznacz
    Poz. 123, s. 283–284. Pismo Wydziału Osiedleńczego z 10 VIII 1948 r.: rozdział 4000 koni między powiaty, ceny i warunki kredytu. — Odczyt ze skanu · XII 2026
 
 165. [Haus der Abgeordneten, sesja 1873/74, druk nr 11, lista udziałowców kolei Wangerin–Konitz](https://www.digitale-sammlungen.de/de/view/bsb11177518?page=62) · DE  
-   S. 37–57. Poz. 433: D. Rieck, właściciel dóbr rycerskich, Loosen, 1000 talarów. Poz. 373: H. Rieck, Geglenfelde, 600 talarów. Podpisy zbierano po odezwie z listopada 1869 r., listę oddano ministrowi w kwietniu 1870 r. Lista nie podaje powiatów. Na s. 28: wielu podpisanych dostało pisma zwalniające z wpłaty. — Odczyt ze skanu · XII 2026
+   S. 37–57. Poz. 433: D. Rieck, właściciel dóbr rycerskich, Loosen, 1000 talarów. Poz. 373: H. Rieck, Geglenfelde, 600 talarów. Podpisy zbierano po odezwie z listopada 1869 r., listę oddano ministrowi w kwietniu 1870 r. Lista nie podaje powiatów. Na s. 28: według świadków wielu podpisanych dostało pisma zwalniające z wpłaty. — Odczyt ze skanu · XII 2026
 
 166. [Marko Syrnyk, Ukrajinśke szkilnyctwo na Koszalinszczyni 1952–2005, „Ridna mowa” nr 8, 2007](https://osvita.org.pl/uploads/images/01/rm08.pdf) · UK  
    S. 67–68, tab. 4: punkty nauki ukraińskiego planowane na rok szkolny 1953/1954. Łoża: 15 dzieci, jedna grupa. Żadnego punktu nie otwarto. — Odczyt ze skanu · XII 2026
