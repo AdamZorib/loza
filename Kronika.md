@@ -409,6 +409,12 @@ Berlińskiego Gustava Gausego można dziś opisać dokładniej. Według niemieck
 
 Kilkanaście dni po notatce z Chicago pojawia się kolejny ślad. 12 lipca 1899 roku grudziądzka gazeta podała, że asesora sądowego dr. Gausego przeniesiono z okręgu berlińskiego sądu Kammergericht do sądu w Czarnem. Dr Gause z Łoży przyjechał więc najpewniej z Berlina, tak jak poprzedni właściciel, i to zaraz po jego śmierci. Najprościej wyjaśniałoby to dziedziczenie. Żadne ze znanych nam źródeł tego jednak nie potwierdza. [99](https://archive.org/details/kpbc.umk.pl.KM_02475_1899_161_259406/page/n4/mode/1up) [60](https://archive.org/details/sim_abendpost-sonntagpost_1899-06-25_26) [25](https://kpbc.umk.pl/Content/163280/PDF/KM_01427_1900_015.pdf#page=2)
 
+Pod koniec 1900 roku Gausowie mieszkali już we dworze. Dr Max Gause i Marie z domu Pintsch zawiadomili przez berlińską gazetę, że urodziła im się zdrowa córka. Podpisali się: majątek Loosen, 23 grudnia 1900 roku. [225](https://www.deutsche-digitale-bibliothek.de/newspaper/item/HACHMNQTAPEH46QDYNYPYBWCVVP6SDDU?issuepage=4)
+
+![Zdrowa córka](assets/corka1900.webp)
+
+Zawiadomienie Maxa i Marie Gause z 23 grudnia 1900 roku. [225](https://www.deutsche-digitale-bibliothek.de/newspaper/item/HACHMNQTAPEH46QDYNYPYBWCVVP6SDDU?issuepage=4)
+
 ### Nazwisko robotnika w gazecie
 
 W spisach majątków giną z oczu ludzie, którzy zarabiali na życie pracą najemną. Jednym z nich był Louis Sommer. W październiku 1892 roku jego nazwisko trafiło do gdańskiego dodatku ogłoszeniowego. Prokurator z Chojnic zwrócił się z prośbą o wiadomość, gdzie przebywa robotnik z Loosen w powiecie człuchowskim. Nie podano przyczyny ani roli Sommera w sprawie. [23](https://pbc.gda.pl/Content/73369/Nr_041.pdf#page=1)
@@ -463,6 +469,10 @@ Jeszcze w tym samym roku Gause pojawił się w prasie przy okazji dyskusji o cen
 
 Relacja z listopada 1900 roku. Wzmianka dotyczy zasad stosowanych w Szczecinku. Nie wynika z niej, że podobny magazyn powstał w Łoży. [26](https://archive.org/details/kpbc.umk.pl.KM_02475_1900_278_260969/page/n1/mode/1up)
 
+W niedzielę 3 lutego 1901 roku w Łoży przemawiał Wilhelm Bruhn, antysemita i wydawca berlińskiej „Staatsbürger-Zeitung”. Jego gazeta powtarzała, że Żydzi zabili w Chojnicach gimnazjalistę Ernsta Wintera. To było kłamstwo. W 1902 roku sąd w Berlinie skazał Bruhna za zniesławienie na sześć miesięcy więzienia. [227](https://de.wikipedia.org/wiki/Wilhelm_Bruhn_(Politiker)) Prezes rejencji próbował utrudniać mu zebrania w okolicy Człuchowa. [226](https://www.deutsche-digitale-bibliothek.de/newspaper/item/PK5TS6UN5CGV4C3AQWGGILN5PG4DJBT7?issuepage=3)
+
+O zebraniu w Łoży wiemy tylko z jego własnej gazety. Treści przemówienia nie podała. Napisała, że mimo głębokiego śniegu przyszli ludzie ze wszystkich pobliskich wsi i wszyscy bili brawo. [226](https://www.deutsche-digitale-bibliothek.de/newspaper/item/PK5TS6UN5CGV4C3AQWGGILN5PG4DJBT7?issuepage=3) Nikt inny tego nie potwierdza. W samej Łoży mieszkali wtedy Żydzi. W 1895 roku spisano ich siedmioro, a w 1905 roku tyle samo. [208](https://www.digitale-sammlungen.de/de/view/bsb11865511?page=172) [28](https://kpbc.umk.pl/dlibra/publication/20642/edition/31688)
+
 Gause działał też w polityce. W lipcu 1901 roku przewodniczył w powiecie człuchowskim grupie Związku Floty, organizacji zabiegającej o rozbudowę marynarki wojennej. [154](https://www.digitale-sammlungen.de/de/view/bsb12041646?page=116) W 1903 roku konserwatyści chcieli wystawić go w wyborach do pruskiego sejmu w okręgu Chojnice–Człuchów. Związek Rolników popierał innego kandydata, Hilgendorffa. Doniosło o tym pismo stowarzyszenia walczącego z antysemityzmem. Zanotowało, że w stosunku do antysemityzmu między oboma kandydatami nie ma podobno dużej różnicy. Przytoczyło też artykuł z „Danziger Zeitung”. Według niego w 1900 roku, w staraniach o urząd landrata, Gause omal nie pokonał von Macha. Jak skończyła się kandydatura do sejmu, nie ustaliliśmy. [155](https://www.digitale-sammlungen.de/de/view/bsb00000907?page=283)
 
 ### Na co przeznaczano 866 hektarów
@@ -478,6 +488,10 @@ Księga adresowa Rzeszy z 1906 roku pokazuje wieś od strony handlu. Przy Loosen
 U góry powierzchnia, zwierzęta i krochmalnia. U dołu właściciel, poczta, parafie i administracja. Warto zwrócić uwagę na podział kolumny bydła. [27](https://archive.org/details/WestPrussia-AddressBooks/Westpreussisches%20Gueter-Adressbuch-%201903/page/n179/mode/1up)
 
 Z dawnego zespołu dworskiego internetowa baza dworów i pałaców opisuje park krajobrazowy i oficynę z końca XIX wieku. Jej elewację wykonano z cegły licowej i ozdobiono ceramiką. Na liście członków niemieckiego towarzystwa dendrologicznego z 1908 roku pojawia się dr Gause z Loosen w Prusach Zachodnich. To ślad zainteresowania drzewami. Nie wystarcza do przypisania mu projektu parku. [11](https://dipp.info.pl/baza-dipp/pomorskie/powiat-czluchowski/gmina-czarne/palac-loza) [29](https://www.zobodat.at/pdf/Mitt-Deutschen-dendrol-Ges_17_0234-0279.pdf#page=20)
+
+Dr Gause prowadził też interesy. 27 listopada 1905 roku sąd w Czarnem wpisał do rejestru firmę „Max Gause, Loosen”. Czym się zajmowała, ogłoszenie nie mówi. Najpewniej chodziło o krochmalnię. [228](https://www.deutsche-digitale-bibliothek.de/newspaper/item/DAPAQ6RERTUAXLFGA3DKCZRWRVNBYN56?issuepage=19)
+
+Wiejska kasa oszczędnościowo-pożyczkowa skończyła działalność dwa miesiące później. Członkowie rozwiązali ją uchwałą z 28 stycznia 1906 roku. Jej sprawy mieli zamknąć Spohn z Raciniewa i Mühlenbeck z Łoży. [229](https://www.deutsche-digitale-bibliothek.de/newspaper/item/5W3O3UIOFL5JTXU6XKX4UHGJKDGPV4IS?issuepage=37) Książka adresowa z tego roku jeszcze ją wymienia, najpewniej według starszych danych. [61](https://archive.org/details/Posen/1906%20Deutsches%20Reichs%20Adre%C3%9Fbuch%20Pommern%2C%20Posen%2C%20Ostpreu%C3%9Fen%2C%20Westpreu%C3%9Fen)
 
 ### Transformator w Łoży i drugi w Grünhofie
 
@@ -515,11 +529,11 @@ Wiadomość z grudnia 1911 roku dotyczy wydziału powiatowego, po niemiecku Krei
 
 W 1907 roku dr Max Gause był na liście ziemian, którzy wybierali z okręgu posła do Izby Panów, wyższej izby pruskiego parlamentu. Zapisano przy nim Łożę, 906 hektarów i 7500 marek dochodu. Przy większości nazwisk podano, od kiedy majątek należy do rodziny. Przy Łoży to miejsce zostało puste. [176](https://miastochojnice.pl/zeszyty-chojnickie/pdfs/zeszyty-chojnickie-41.pdf#page=45)
 
-20 sierpnia 1908 roku pruski dziennik urzędowy ogłosił nadanie szlachectwa. Wykaz podaje pełne imiona: **Gustav Philipp Max Gause**. Był doktorem prawa, dawnym asesorem sądowym i rotmistrzem rezerwy pułku dragonów. Zapisano go już jako pana fideikomisu Loosen, czyli majątku niepodzielnego i dziedziczonego w jednej linii. Fideikomis istniał więc już w sierpniu 1908 roku. Imię Gustav łączy go z berlińskim mistrzem murarskim i z architektem Carlem, który w całości nazywał się Gustav Georg Carl. To poszlaka, nie dowód pokrewieństwa. [95](https://de.wikipedia.org/wiki/Carl_Gause) [94](https://archive.org/details/archiv-fur-stamm-und-wappenkunde-10-r-11-r/page/n31/mode/1up)
+20 sierpnia 1908 roku pruski dziennik urzędowy ogłosił nadanie szlachectwa. Wykaz podaje pełne imiona: **Gustav Philipp Max Gause**. Był doktorem prawa, dawnym asesorem sądowym i rotmistrzem rezerwy pułku dragonów. Zapisano go już jako pana fideikomisu Loosen, czyli majątku niepodzielnego i dziedziczonego w jednej linii. Fideikomis istniał więc już w sierpniu 1908 roku. W lutym 1909 roku katolicka gazeta z Arnsbergu napisała, że Gause postawił w nim warunek. Gdyby któryś spadkobierca był katolikiem, majątek miał przejść na najbliższego protestanta. [230](https://www.deutsche-digitale-bibliothek.de/newspaper/item/QTI2WZ6IOO2K266DYBJBUINU7G6BSHM6?issuepage=2) Samego aktu nie widzieliśmy. Imię Gustav łączy go z berlińskim mistrzem murarskim i z architektem Carlem, który w całości nazywał się Gustav Georg Carl. To poszlaka, nie dowód pokrewieństwa. [95](https://de.wikipedia.org/wiki/Carl_Gause) [94](https://archive.org/details/archiv-fur-stamm-und-wappenkunde-10-r-11-r/page/n31/mode/1up)
 
 W wykazie towarzystwa dendrologicznego z 1908 roku stoi jeszcze samo „Gause, Dr.”. W grudniu 1911 roku gazeta pisze już „Dr. von Gause”. W 1916 roku wybrano go zastępcą członka komisji odwoławczej podatku dochodowego w rejencji kwidzyńskiej. Toruńska gazeta także nazwała go wtedy właścicielem fideikomisu. [29](https://www.zobodat.at/pdf/Mitt-Deutschen-dendrol-Ges_17_0234-0279.pdf#page=20) [31](https://kpbc.umk.pl/Content/166460/PDF/KM_01427_1911_II_298.pdf#page=6) [63](https://archive.org/details/kpbc.umk.pl.KM_01427_1916_I_054_169620)
 
-Przyrodą interesował się dłużej. W maju 1914 roku „von Gause, Loosen Wpr.” był członkiem Zachodniopruskiego Towarzystwa Botaniczno-Zoologicznego w Gdańsku. W 1922 roku do towarzystwa dendrologicznego wstąpił z kolei Tassilo von Gause, właściciel dóbr Zawadda koło [Przechlewa](https://adamzorib.github.io/przechlewo/) w tym samym powiecie. To samo nazwisko i ten sam powiat czynią pokrewieństwo prawdopodobnym, a wzmacnia je lista strat z 1914 roku. Wprost żadne znane nam źródło go nie potwierdza. [105](https://archive.org/details/berichtdeswestpr3619west/page/n48/mode/1up) [106](https://archive.org/details/mitteilungenderd3133deut/page/n839/mode/1up)
+Przyrodą interesował się dłużej. W maju 1914 roku „von Gause, Loosen Wpr.” był członkiem Zachodniopruskiego Towarzystwa Botaniczno-Zoologicznego w Gdańsku. W 1922 roku do towarzystwa dendrologicznego wstąpił z kolei Tassilo von Gause, właściciel dóbr Zawadda koło [Przechlewa](https://adamzorib.github.io/przechlewo/) w tym samym powiecie. To samo nazwisko i ten sam powiat czynią pokrewieństwo prawdopodobnym, a wzmacnia je lista strat z 1914 roku. Potwierdza je gazeta z Halle z listopada 1929 roku. Napisała, że ojciec Thassila von Gausego ma fideikomis Loosen, 4000 mórg. O Zawaddzie nie wspomniała, ale najpewniej chodzi o tego samego człowieka. Od 1926 roku był on mężem Edith Müller, pasierbicy ziemianina von Wollanka. [231](https://www.deutsche-digitale-bibliothek.de/newspaper/item/6JLRKGHV7RFF2UF4AY3HNTHGABIQXKID?issuepage=5) [105](https://archive.org/details/berichtdeswestpr3619west/page/n48/mode/1up) [106](https://archive.org/details/mitteilungenderd3133deut/page/n839/mode/1up)
 
 ![Szlachectwo dla właściciela Łoży, 1908](assets/szlachectwo08.webp)
 
@@ -969,11 +983,17 @@ Wybierz datę, żeby przejść do odpowiedniego miejsca w kronice.
 
 **3 i 5 VII 1900** — Zapowiedziane ostre strzelanie dwóch pułków artylerii. [224](https://archive.org/details/kpbc.umk.pl.KM_02475_1900_151_260825/page/n3)
 
+**3 II 1901** — W Łoży przemawia antysemicki wydawca Bruhn. [226](https://www.deutsche-digitale-bibliothek.de/newspaper/item/PK5TS6UN5CGV4C3AQWGGILN5PG4DJBT7?issuepage=3)
+
 **1901–1903** — Dr Gause w Związku Floty i jako kandydat konserwatystów do sejmu. [154](https://www.digitale-sammlungen.de/de/view/bsb12041646?page=116) [155](https://www.digitale-sammlungen.de/de/view/bsb00000907?page=283)
 
 **1903** — Spis majątku wymienia krochmalnię i 557 owiec. [27](https://archive.org/details/WestPrussia-AddressBooks/Westpreussisches%20Gueter-Adressbuch-%201903/page/n179/mode/1up)
 
 **1905–1910** — Liczba mieszkańców wsi i dóbr łącznie spada z 340 do 308. [28](https://kpbc.umk.pl/dlibra/publication/20642/edition/31688) [30](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3)
+
+**27 XI 1905** — Firma Max Gause w rejestrze sądu w Czarnem. [228](https://www.deutsche-digitale-bibliothek.de/newspaper/item/DAPAQ6RERTUAXLFGA3DKCZRWRVNBYN56?issuepage=19)
+
+**28 I 1906** — Koniec kasy oszczędnościowo-pożyczkowej w Łoży. [229](https://www.deutsche-digitale-bibliothek.de/newspaper/item/5W3O3UIOFL5JTXU6XKX4UHGJKDGPV4IS?issuepage=37)
 
 **ok. 1906** — Plan linii elektrowni nad Gwdą pokazuje transformatory w Łoży i Grünhofie. [109](https://archive.org/details/elektrotechnische-zeitschrift-28.1907/page/n1054/mode/1up)
 
@@ -2042,6 +2062,27 @@ Daty publikacji odróżniamy od dat opisanych wydarzeń. Przy jednostkach oznacz
 
 224. [„Der Gesellige”, Grudziądz, nr 151, 1 VII 1900](https://archive.org/details/kpbc.umk.pl.KM_02475_1900_151_260825/page/n3) · DE  
    Ogłoszenie z Czarnego z 29 czerwca 1900 roku: ostre strzelanie 3 i 5 lipca. W wykazie miejscowości jest Loosen. — Odczyt ze skanu · XII 2026
+
+225. [Berliner Neueste Nachrichten, 28 XII 1900](https://www.deutsche-digitale-bibliothek.de/newspaper/item/HACHMNQTAPEH46QDYNYPYBWCVVP6SDDU?issuepage=4) · DE  
+   S. 4, zawiadomienie Maxa i Marie Gause o narodzinach córki, „Rittergut Loosen W. Pr., den 23 XII. 1900”. — Odczyt ze skanu · XII 2026
+
+226. [Staatsbürger-Zeitung, 5 II 1901](https://www.deutsche-digitale-bibliothek.de/newspaper/item/PK5TS6UN5CGV4C3AQWGGILN5PG4DJBT7?issuepage=3) · DE  
+   S. 3, wiadomość z Człuchowa z 4 lutego o zebraniu w Loosen. Gazeta antysemicka. — Odczyt ze skanu · XII 2026
+
+227. [Wikipedia niemiecka, Wilhelm Bruhn (Politiker)](https://de.wikipedia.org/wiki/Wilhelm_Bruhn_(Politiker)) · DE  
+   Wydawca „Staatsbürger-Zeitung”, kłamstwo o zabójstwie w Chojnicach, wyrok z 1902 roku. — Sprawdzone · XII 2026
+
+228. [Deutscher Reichsanzeiger, 6 XII 1905](https://www.deutsche-digitale-bibliothek.de/newspaper/item/DAPAQ6RERTUAXLFGA3DKCZRWRVNBYN56?issuepage=19) · DE  
+   S. 19, rejestr handlowy w Hammerstein, wpis 35 z 27 XI 1905: firma Max Gause, Loosen. — Odczyt ze skanu · XII 2026
+
+229. [Deutscher Reichsanzeiger, 14 IV 1906](https://www.deutsche-digitale-bibliothek.de/newspaper/item/5W3O3UIOFL5JTXU6XKX4UHGJKDGPV4IS?issuepage=37) · DE  
+   S. 37, rejestr spółdzielni w Hammerstein: kasa z Loosen rozwiązana uchwałą z 28 I 1906. — Odczyt ze skanu · XII 2026
+
+230. [Central-Volksblatt, Arnsberg, 11 II 1909](https://www.deutsche-digitale-bibliothek.de/newspaper/item/QTI2WZ6IOO2K266DYBJBUINU7G6BSHM6?issuepage=2) · DE  
+   S. 2, wiadomość z Prus Zachodnich z 8 lutego o fideikomisie Loosen. Gazeta katolicka. — Tekst rozpoznany maszynowo · XII 2026
+
+231. [Hallesche Zeitung, 3 XI 1929](https://www.deutsche-digitale-bibliothek.de/newspaper/item/6JLRKGHV7RFF2UF4AY3HNTHGABIQXKID?issuepage=5) · DE  
+   S. 5, o rodzinie Wollanków: Edith Müller od 1926 roku jest żoną Thassila von Gausego, syna właściciela Loosen. — Tekst rozpoznany maszynowo · XII 2026
 
 ## O opracowaniu
 
