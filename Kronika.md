@@ -727,9 +727,13 @@ Na początku lipca 1965 roku Franciszek Klorek, pracownik PGR Łoża, znalazł n
 
 W połowie lat sześćdziesiątych do Łoży przyjeżdżał teatr amatorski z Olszanowa. Prowadziła go nauczycielka Teresa Rosińska. Zespół miał około trzech premier w roku i grał też w Bińczu, Gwieździnie i Wyczechach. Za zarobione pieniądze kupiono do szkoły w Olszanowie telewizor. [194](https://bibliotekacyfrowa.eu/Content/66133/PDF/72308.pdf#page=7)
 
-Kto w Łoży uprawiał ziemię? W 1970 roku prawie wyłącznie państwo. Z 567 hektarów pól rolnicy indywidualni mieli 33. Były wśród nich dwa hektary klasy IVa, reszta była słabsza. Z 52 hektarów najlepszej tutejszej ziemi, klasy IIIa, nie mieli nic. [212](https://polona.pl/preview/41e6c0da-290b-4c9e-8b2b-4c0c01683100)
+Pracownicy folwarku w Łoży robili zakupy w Wyczechach. W lipcu 1967 roku tamtejszy sklep był zamknięty już drugi tydzień, bo rozliczano sklepową. Po podstawowe towary trzeba było jeździć do Czarnego. [232](https://bibliotekacyfrowa.eu/dlibra/publication/edition/66687) Więcej o tym pisze [kronika Wyczech](https://adamzorib.github.io/wyczechy/#sklep67).
+
+Kto w Łoży uprawiał ziemię? W 1970 roku prawie wyłącznie państwo. Z 567 hektarów pól rolnicy indywidualni mieli 33. Były wśród nich dwa hektary klasy IVa, reszta była słabsza. Z 52 hektarów najlepszej tutejszej ziemi, klasy IIIa, nie mieli nic. [212](https://polona.pl/preview/41e6c0da-290b-4c9e-8b2b-4c0c01683100)
 
 Ten sam rocznik pokazuje, jak się wtedy mieszkało. Gromada Wyczechy, do której należała Łoża, miała 345 mieszkań. Bieżącą wodę miały 84, a ustęp spłukiwany 14. [212](https://polona.pl/preview/41e6c0da-290b-4c9e-8b2b-4c0c01683100) Osobnych liczb dla samej Łoży nie podano.
+
+W maju 1971 roku, najpewniej w czwartek 20 maja, palił się las w Leśnictwie Łoża. Ogień zniszczył ponad pół hektara poszycia w czterdziestoletnim lesie. Drzewa rosły tam więc mniej więcej od 1931 roku. Czy było to przy samej wsi, nie wiemy. [233](https://bibliotekacyfrowa.eu/dlibra/publication/edition/70980)
 
 Od 1 stycznia 1972 roku rolnicy indywidualni z Łoży i z całej dotychczasowej gromady Wyczechy mieli płacić obniżony podatek gruntowy. Stawka wynosiła 135 złotych od hektara gruntów ornych, liczonego według urzędowego przelicznika. Obniżkę dostały miejsca, w których wcześniej rolnicy mieli mniejsze obowiązkowe dostawy zboża, ziemniaków i zwierząt rzeźnych. [163](https://archive.org/details/jbc.bj.uj.edu.pl.0011_NDIGCZAS038527_106118411/page/n1/mode/1up)
 
@@ -780,6 +784,8 @@ Pierwsze znane nam ogłoszenie, z 28 marca 2000 roku, zapowiadało na 14 kwietni
 ### Piechotą do autobusu
 
 8 lutego 2002 roku „Głos Pomorza” opisał drogę osiemnaściorga uczniów z Łoży. Młodsi szli do podstawówki w Wyczechach. Starsi docierali tam na autobus do gimnazjum w Czarnem. O dowóz upominał się radny Dariusz Kojnecki. Burmistrz Jan Zieniuk mówił, że nie znalazł chętnego do przewozu dzieci mikrobusem za cenę, którą gmina mogła zaakceptować. [91](https://bibliotekacyfrowa.eu/Content/15407/15106-0001.pdf#page=7)
+
+W grudniu 2002 roku gazeta wydrukowała list burmistrza o planach gminy. Burmistrz zapowiedział, że w następnych latach będzie remont drogi w Bińczu, Kijnie i Łoży. Terminu nie podał. [234](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67440)
 
 Jesienią 2008 roku nad Łożą przeleciał balon. Przywiózł go do Czarnego Mariusz Mozol, który od dziecka chciał zobaczyć okolicę z góry. Lot prowadził też nad Raciniewem, Zalesiem i Rzeczenicą. Była mgła i załoga chwilami widziała wokół siebie tylko biel. [195](https://bibliotekacyfrowa.eu/Content/82586/89884.pdf#page=12)
 
@@ -1061,6 +1067,8 @@ Wybierz datę, żeby przejść do odpowiedniego miejsca w kronice.
 
 **31 XII 1966** — Pięć dróg lokalnych w Łoży w urzędowym spisie. [126](https://archive.org/details/jbc.bj.uj.edu.pl.0003_NDIGCZAS038477_107665341/page/n7/mode/1up)
 
+**VII 1967** — Sklep w Wyczechach, z którego korzysta folwark w Łoży, zamknięty drugi tydzień. [232](https://bibliotekacyfrowa.eu/dlibra/publication/edition/66687)
+
 **XI 1967** — Tekla Zawrotiuk, organizatorka powojennej szkoły w Łoży, dostaje Krzyż Kawalerski Orderu Odrodzenia Polski. [192](https://bibliotekacyfrowa.eu/Content/66994/PDF/72807.pdf#page=3)
 
 **1970** — Rolnicy indywidualni uprawiają w Łoży 33 z 567 hektarów. [212](https://polona.pl/preview/41e6c0da-290b-4c9e-8b2b-4c0c01683100)
@@ -1078,6 +1086,8 @@ Wybierz datę, żeby przejść do odpowiedniego miejsca w kronice.
 **V–VI 2000** — Dwa ogłoszenia przetargowe. Grunty w trzech obrębach. [89](https://bibliotekacyfrowa.eu/Content/15506/PDF/8609-0001.pdf#page=12) [90](https://www.bibliotekacyfrowa.eu/Content/15558/PDF/8637-0001.pdf#page=10)
 
 **8 II 2002** — Rodzice zabiegają o dowóz dzieci do Wyczech. [91](https://bibliotekacyfrowa.eu/Content/15407/15106-0001.pdf#page=7)
+
+**XII 2002** — Burmistrz zapowiada remont drogi w Łoży w następnych latach. [234](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67440)
 
 **XII 2006** — Po miesiącach bez wody w Łoży powstaje studnia głęboka na 66,5 metra. [201](https://bibliotekacyfrowa.eu/Content/81646/89258.pdf#page=7)
 
@@ -2083,6 +2093,15 @@ Daty publikacji odróżniamy od dat opisanych wydarzeń. Przy jednostkach oznacz
 
 231. [Hallesche Zeitung, 3 XI 1929](https://www.deutsche-digitale-bibliothek.de/newspaper/item/6JLRKGHV7RFF2UF4AY3HNTHGABIQXKID?issuepage=5) · DE  
    S. 5, o rodzinie Wollanków: Edith Müller od 1926 roku jest żoną Thassila von Gausego, syna właściciela Loosen. — Tekst rozpoznany maszynowo · XII 2026
+
+232. [„Głos Koszaliński”, objazd gospodarstw przed żniwami](https://bibliotekacyfrowa.eu/dlibra/publication/edition/66687) · PL  
+   20 VII 1967, nr 173, s. 3. Akapit o PGR Wyczechy i jedynym sklepie. Nazwę wsi wydrukowano „w Łozach”. — Tekst rozpoznany maszynowo · XII 2026
+
+233. [„Głos Koszaliński”, kronika pożarów](https://bibliotekacyfrowa.eu/dlibra/publication/edition/70980) · PL  
+   22 V 1971, nr 142, s. 9. Pożary lasów „w miniony czwartek”, wśród nich w Leśnictwie Łoża. — Tekst rozpoznany maszynowo · XII 2026
+
+234. [„Dziennik Człuchowski”, list burmistrza Czarnego do mieszkańców](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67440) · PL  
+   6 XII 2002, s. 18. Plany gminy, wśród nich remonty dróg. — Tekst rozpoznany maszynowo · XII 2026
 
 ## O opracowaniu
 
