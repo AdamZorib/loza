@@ -387,7 +387,9 @@ Strona 74, czwarty wiersz od dołu. Nr 247, Loosen. W kolumnach 9 i 10 osobno ch
 
 W 1885 roku pod młotek poszło niewielkie gospodarstwo we wsi. Należało do handlarza bydła Augusta Scheunemanna i miało niespełna trzy hektary. Sąd w Czarnem wyznaczył przymusową sprzedaż na 3 marca 1885 roku. Kto je kupił, nie wiemy. [173](https://www.digitale-sammlungen.de/de/view/bsb11575911?page=57)
 
-W lipcu 1889 roku toruńska gazeta doniosła, że dobra rycerskie Loosen pod Czarnem zostaną 13 września zlicytowane na wniosek jednego ze spadkobierców. Liczba hektarów stoi w zagięciu strony i jest słabo czytelna, zapewne 853. Wyniku licytacji nie znaleźliśmy. [56](https://archive.org/details/kpbc.umk.pl.KM_01427_1889_161_154375)
+Na początku kwietnia 1889 roku gazeta z Chojnic podała, kto będzie zbierał podatki od gminy Łoża. Wybrano Herzberga, który był już naczelnikiem gminy, czyli sołtysem. Wybór zatwierdzono. [238](https://bibliotekacyfrowa.eu/dlibra/publication/edition/84977)
+
+W lipcu 1889 roku toruńska gazeta doniosła, że dobra rycerskie Loosen pod Czarnem zostaną 13 września zlicytowane na wniosek jednego ze spadkobierców. Liczba hektarów stoi w zagięciu strony i jest słabo czytelna, zapewne 853. Wyniku licytacji nie znaleźliśmy. [56](https://archive.org/details/kpbc.umk.pl.KM_01427_1889_161_154375)
 
 Mniej więcej wtedy z Łoży wyjechał Rieck. W październiku 1888 roku był tu przełożonym obszaru dworskiego i został zastępcą urzędnika stanu cywilnego. Zajął miejsce Schmidta, poprzedniego przełożonego, który opuścił powiat. 17 grudnia 1889 roku ogłoszono, że Riecka zastąpił Grunenwald, bo Rieck wyprowadził się z Łoży. Imienia Riecka druki nie podają. Nie mówią też, czy majątek należał do niego. [151](https://www.digitale-sammlungen.de/de/view/bsb11575914?page=797) [152](https://www.digitale-sammlungen.de/de/view/bsb11575915?page=457)
 
@@ -827,11 +829,11 @@ W lipcu 2024 roku grupa mieszkańców złożyła wniosek o podział wspólnego s
 
 Wspólne sołectwo ma oparcie w statucie z 2007 roku. Jego pierwszy paragraf wymienia dwie miejscowości, Wyczechy i Łożę. Na sesji padły też liczby, których nie ma w urzędowym ogłoszeniu wyników. Według wypowiedzi zapisanych w protokole w Łoży uprawnione do głosowania były 72 osoby, w Wyczechach 536. Z Łoży głosowały 24 osoby, z Wyczech 58. To łącznie 82 z 608 uprawnionych, czyli 13,5 procent. [71](https://bip.czarne.pl/dokumenty/5638) [49](https://rada.czarne.pl/pliki/czarne/zalaczniki/340/protokol-z-obrad-xvii-sesji-rm-w-czarnem.pdf#page=5)
 
-We wrześniu 2009 roku wspólne sołectwo Wyczechy–Łoża zdobyło najwięcej punktów w turnieju wsi. Odbył się on podczas gminnych dożynek w Wyczechach. Kobiety z sołectw lepiły pierogi i ujeżdżały mechanicznego byka, a sołtysi w kolorowych perukach wspinali się na dmuchaną zjeżdżalnię. [202](https://bibliotekacyfrowa.eu/Content/82456/89586.pdf#page=8)
+Podane przez radio liczby głosów za i przeciw sumują się do 78. Liczby podane przez radnego Ireneusza Raplisa dają łącznie 82 uczestników. Różnicy czterech osób nie da się wyjaśnić samym porównaniem tych liczb. [49](https://rada.czarne.pl/pliki/czarne/zalaczniki/340/protokol-z-obrad-xvii-sesji-rm-w-czarnem.pdf#page=5) [50](https://weekendfm.pl/?n=120540&slug=wyczechy-i-oza-w-gminie-czarne-nadal-beda-tworzyc-jedno-soectwo-radni-nie-zgodzili-sie-na-podzia)
 
-Osobne sołectwo nie było nowym pomysłem. Już przed wyborami w listopadzie 2010 roku kandydatka na burmistrza Grażyna Kolbusz zapowiadała utworzenie sołectw Łoża i Wronkowo. Obiecywała też remont drogi do Łoży. [203](https://bibliotekacyfrowa.eu/Content/82659/89822.pdf#page=6)
+We wrześniu 2009 roku wspólne sołectwo Wyczechy–Łoża zdobyło najwięcej punktów w turnieju wsi. Odbył się on podczas gminnych dożynek w Wyczechach. Kobiety z sołectw lepiły pierogi i ujeżdżały mechanicznego byka, a sołtysi w kolorowych perukach wspinali się na dmuchaną zjeżdżalnię. [202](https://bibliotekacyfrowa.eu/Content/82456/89586.pdf#page=8)
 
-Podane przez radio liczby głosów za i przeciw sumują się do 78. Liczby podane przez radnego Ireneusza Raplisa dają łącznie 82 uczestników. Różnicy czterech osób nie da się wyjaśnić samym porównaniem tych liczb. [49](https://rada.czarne.pl/pliki/czarne/zalaczniki/340/protokol-z-obrad-xvii-sesji-rm-w-czarnem.pdf#page=5) [50](https://weekendfm.pl/?n=120540&slug=wyczechy-i-oza-w-gminie-czarne-nadal-beda-tworzyc-jedno-soectwo-radni-nie-zgodzili-sie-na-podzia)
+Osobne sołectwo nie było nowym pomysłem. Już przed wyborami w listopadzie 2010 roku kandydatka na burmistrza Grażyna Kolbusz zapowiadała utworzenie sołectw Łoża i Wronkowo. Obiecywała też remont drogi do Łoży. [203](https://bibliotekacyfrowa.eu/Content/82659/89822.pdf#page=6)
 
 21 maja 2025 roku w Wyczechach radni spotkali się z mieszkańcami obu wsi. Przewodniczący rady Andrzej Jerzy Wit naliczył w sumie 33 uczestników. Jak później relacjonował, wśród poruszanych tematów znalazły się możliwość założenia koła gospodyń wiejskich i dostęp do funduszy. Jego zdaniem utworzenie koła było możliwe również we wspólnym sołectwie. [49](https://rada.czarne.pl/pliki/czarne/zalaczniki/340/protokol-z-obrad-xvii-sesji-rm-w-czarnem.pdf#page=5)
 
@@ -962,6 +964,8 @@ Wybierz datę, żeby przejść do odpowiedniego miejsca w kronice.
 **1886–1887** — Nabór nauczyciela i wykaz szkoły z dwiema klasami. [20](https://pbc.gda.pl/Content/75749/Nr_022.pdf#page=8) [21](https://dlibra.bibliotekaelblaska.pl/Content/10211/PDF/34856_300.pdf#page=133)
 
 **30 X 1887** — Pierwsze zebranie wędrownego towarzystwa nauczycieli odbywa się w Łoży. [205](https://bibliotekacyfrowa.eu/Content/84423/90220.pdf#page=2)
+
+**2 IV 1889** — Sołtys Herzberg zostaje poborcą podatków w gminie Łoża. [238](https://bibliotekacyfrowa.eu/dlibra/publication/edition/84977)
 
 **13 IX 1889** — Termin licytacji dóbr na wniosek spadkobiercy. [56](https://archive.org/details/kpbc.umk.pl.KM_01427_1889_161_154375)
 
@@ -1131,7 +1135,9 @@ Wybierz datę, żeby przejść do odpowiedniego miejsca w kronice.
 | 1867 | 342 | 220 we wsi i 122 w dobrach. [223](https://www.digitale-sammlungen.de/de/view/bsb11182547?page=498) |
 | 1871 | 318 | 31 domów. 215 we wsi i 103 w dobrach, w tym 6 w folwarku Grünhof. [223](https://www.digitale-sammlungen.de/de/view/bsb11182547?page=498) |
 | 1885 | 343 | 220 we wsi i 123 w dobrach. [19](https://pbc.gda.pl/dlibra/publication/11472/edition/7504) |
-| 1905 | 340 | 192 we wsi i 148 w dobrach. [28](https://kpbc.umk.pl/dlibra/publication/20642/edition/31688) |
+| 1890 | 299 | 180 we wsi i 119 w dobrach. [185](https://polona.pl/preview/84e3a6fc-bc58-47f0-b424-81021bd988c4) |
+| 1895 | 320 | 195 we wsi i 125 w dobrach. [208](https://www.digitale-sammlungen.de/de/view/bsb11865511?page=172) |
+| 1905 | 340 | 192 we wsi i 148 w dobrach. [28](https://kpbc.umk.pl/dlibra/publication/20642/edition/31688) |
 | 1910 | 308 | 147 we wsi i 161 w dobrach. [30](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3) |
 | 1925 | 295 | Spis podany w granicach z późniejszego wykazu. [33](https://www.wbc.poznan.pl/dlibra/publication/edition/126785) |
 | 1933 | 243 | Gmina Loosen u Rademachera. [36](https://www.eirenicon.com/rademacher/www.verwaltungsgeschichte.de/schlochau.html) |
@@ -1175,7 +1181,7 @@ Wybierz datę, żeby przejść do odpowiedniego miejsca w kronice.
 
 **Borne, Petrus i Markus** — Bracia, dziedzice Sierpowa, świadkowie około 1569 roku.
 
-**Tulichius, Jakob** — Pastor z Koszalina, ordynowany w 1586 roku.
+**Tulichius, Jakob** — Pastor z Koszalina, w 1586 roku ordynowany dla Łoży i Krzemieniewa.
 
 **Borne, Johann** — Ordynowany dla dwóch kościołów w 1589 roku.
 
@@ -1215,7 +1221,7 @@ Wybierz datę, żeby przejść do odpowiedniego miejsca w kronice.
 
 **Lipiński, Wojciech** — Według katalogu dworów miał część Łoży.
 
-**Manteuffel Kiełpiński, de** — Podpułkownik królewski, wpisany przy Łoży w 1722 roku.
+**Manteuffel-Kiełpiński, Piotr Ewald** — W 1718 roku zawarł ugodę z wdową po Puttkammerze. Najpewniej to on jest podpułkownikiem wpisanym przy Łoży w 1722 roku.
 
 **Manteuffel, Franz von** — Ojciec i syn w wykazie wasali.
 
@@ -1225,7 +1231,9 @@ Wybierz datę, żeby przejść do odpowiedniego miejsca w kronice.
 
 **Neumann, George** — W innym zapisie Neuman.
 
-**Puttkammer, Joachim Gottfried von** — Właściciel z 1700 roku według maszynopisu z 1979 roku. Trop.
+**Puttkammer, Joachim Gottfried von** — Królewski rotmistrz, właściciel Łoży i Wyczech. Zmarł przed jesienią 1709 roku.
+
+**Born, Elżbieta, ze Stolińskich** — Wdowa po Puttkammerze. W 1723 roku zeznawała o swoich pieniądzach zapisanych na Łoży i Wyczechach.
 
 **Przytarski, Paweł** — Domniemany nabywca dóbr w 1804 r. Nazwisko wymaga potwierdzenia.
 
@@ -1248,8 +1256,6 @@ Wybierz datę, żeby przejść do odpowiedniego miejsca w kronice.
 **Sommer, Louis** — Robotnik wymieniony w ogłoszeniu z 1892 roku.
 
 **Tabach, Heynrich von** — Komtur człuchowski, świadek przywileju.
-
-**Tulichius, Jakob** — Ordynowany dla Łoży i Krzemieniewa w 1586 roku.
 
 **Tylike von Anclam** — Odbiorca nadania z 1360 roku.
 
@@ -1303,13 +1309,13 @@ Tych rzeczy nie udało się ustalić albo znamy je tylko z drugiej ręki. Każda
 
 1. Preußisches Urkundenbuch, t. V, s. 493–494: drugie wydanie przywileju z 1360 roku z odczytem nagłówka. Tu rozstrzygnie się brzmienie *adir Lozen* i imię odbiorcy. [2](https://rcin.org.pl/ijp/dlibra/publication/15432/edition/2844)
 
-2. Źródła, z których „Nazwy miejscowe Polski” biorą formy Losin (1437), von Losen (1453) i Loszan (1511–1512). Ostatnia pochodzi z wizytacji gnieźnieńskiej i może zawierać najstarszy opis kościoła. [2](https://rcin.org.pl/ijp/dlibra/publication/15432/edition/2844)
+2. Źródła, z których „Nazwy miejscowe Polski” biorą formy Losin (1437), von Losen (1453) i Loszan (1511–1512). Ostatnia może pochodzić ze spisu dziesięcin arcybiskupa z lat 1510–1511, który już znamy. Jest w nim liczba łanów, a kościoła nie opisano. Trzeba sprawdzić, czy to ten sam rękopis. [2](https://rcin.org.pl/ijp/dlibra/publication/15432/edition/2844) [209](https://www.digitale-sammlungen.de/de/view/bsb11486970?page=109)
 
 3. Ks. Jakub Fankidejski, „Utracone kościoły i kaplice w dzisiejszej dyecezyi chełmińskiej”, Pelplin 1880, s. 334–336. Tę książkę już przeczytaliśmy. Zostają akta, z których korzystał autor: wizytacja z 1653 roku i papiery parafii w Czarnem. [184](https://polona.pl/preview/9d91be6d-bc8e-441a-a428-af594d191155) [7](https://dir.icm.edu.pl/pl/Slownik_geograficzny/Tom_V/762) [6](https://poewangelicku.pl/przewodnik/dziedzictwo/de/loza-cmentarz.html)
 
 4. Rękopis katastru z lat 1772–1773: liczba gospodarzy i 19 wierszy „Loosen/Gotzkau”. [8](https://www.odessa3.org/collections/land/wprussia/)
 
-5. Właściciele: Puttkammer w 1700 roku, sprzedaż z 1804 roku i Rieck zaraz po 1827 roku. Znamy ich tylko z maszynopisu z 1979 roku i z noty w internetowej bazie. [69](https://zabytek.pl/pl/obiekty/park-palacowy-862979) [11](https://dipp.info.pl/baza-dipp/pomorskie/powiat-czluchowski/gmina-czarne/palac-loza) Gerdesa potwierdzają już ogłoszenia z 1823 i 1825 roku. Nie wiemy, kiedy kupił Łożę ani kto wygrał licytację w 1827 roku. [147](https://www.digitale-sammlungen.de/de/view/bsb10014897?page=341) [146](https://www.digitale-sammlungen.de/de/view/bsb10014899?page=265) [142](https://www.digitale-sammlungen.de/de/view/bsb10795738?page=62)
+5. Właściciele: Puttkammera potwierdza zeznanie jego wdowy z 1723 roku. [179](https://www.digitale-sammlungen.de/de/view/bsb11842295?page=460) Nie wiemy jednak, kiedy i od kogo dostał Łożę. Sprzedaż z 1804 roku i Riecka zaraz po 1827 roku znamy tylko z maszynopisu z 1979 roku i z noty w internetowej bazie. [69](https://zabytek.pl/pl/obiekty/park-palacowy-862979) [11](https://dipp.info.pl/baza-dipp/pomorskie/powiat-czluchowski/gmina-czarne/palac-loza) Gerdesa potwierdzają już ogłoszenia z 1823 i 1825 roku. Nie wiemy, kiedy kupił Łożę ani kto wygrał licytację w 1827 roku. [147](https://www.digitale-sammlungen.de/de/view/bsb10014897?page=341) [146](https://www.digitale-sammlungen.de/de/view/bsb10014899?page=265) [142](https://www.digitale-sammlungen.de/de/view/bsb10795738?page=62)
 
 6. Wynik licytacji z 13 września 1889 roku, akt kupna dóbr przez Gausego i związek Gustava Gausego z dr. Maxem von Gause. [56](https://archive.org/details/kpbc.umk.pl.KM_01427_1889_161_154375) [57](https://archive.org/details/dlibra.bibliotekaelblaska.pl.136.9427811) [60](https://archive.org/details/sim_abendpost-sonntagpost_1899-06-25_26)
 
@@ -1393,7 +1399,7 @@ Im Steuerregister von 1570 heißt das Dorf Loiisen. Es hatte eine Kirche. Matthi
 
 Im Vasallenverzeichnis von 1774–1776 ist Franz von Manteuffel als Besitzer von Loosen und Geglenfelde verzeichnet. Der Siebzigjährige wohnte bei seiner Tochter in Schlochau. Goldbeck zählte 1789 in Loosen neunzehn Feuerstellen. [9](https://digital.martin-opitz-bibliothek.de/detailseite/id/3321/page/33) [10](https://archive.org/details/10000859bsb/page/n272/mode/1up)
 
-Bis 1830 kam der katholische Pfarrer aus Hammerstein gewöhnlich jeden dritten Sonntag zum Gottesdienst. 1837 stürzte eine Wand der Kirche ein. Für die evangelische Schule sind 1887 zwei Klassen und 182 Kinder verzeichnet. Neben dem Hauptlehrer Wilhelm Kramm war eine zweite Stelle vorgesehen. Sie war damals unbesetzt. [7](https://dir.icm.edu.pl/pl/Slownik_geograficzny/Tom_V/762) [21](https://dlibra.bibliotekaelblaska.pl/Content/10211/PDF/34856_300.pdf#page=133)
+Bis 1830 kam der katholische Pfarrer aus Hammerstein gewöhnlich jeden dritten Sonntag zum Gottesdienst. Nach einem späteren Bericht stürzte um 1837 eine Wand der Kirche ein. Für die evangelische Schule sind 1887 zwei Klassen und 182 Kinder verzeichnet. Neben dem Hauptlehrer Wilhelm Kramm war eine zweite Stelle vorgesehen. Sie war damals unbesetzt. [7](https://dir.icm.edu.pl/pl/Slownik_geograficzny/Tom_V/762) [21](https://dlibra.bibliotekaelblaska.pl/Content/10211/PDF/34856_300.pdf#page=133)
 
 1910 lebten 147 Menschen in der Landgemeinde und 161 im Gutsbezirk. Am 30. September 1928 wurde der Gutsbezirk in die Landgemeinde eingegliedert. Für die Familienforschung sind die evangelischen Kirchspiele Elsenau und Ruthenberg, die katholische Pfarrei Hammerstein und das Standesamt Loosen wichtige Anlaufstellen. Im Juni 1890 brannte das Herrenhaus des Ritterguts ab. Besitzer war damals der Berliner Ratsmaurermeister Gause. [57](https://archive.org/details/dlibra.bibliotekaelblaska.pl.136.9427811) [54](https://archive.org/details/WestPrussia-AddressBooks/Statistisch%20Topographisches%20Adress-Handbuch%20von%20Westpreussen%201858/page/n346/mode/1up) [30](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3) [15](https://www.territorial.de/pommern/schlocha/loosen.htm) [33](https://www.wbc.poznan.pl/dlibra/publication/edition/126785) [17](https://westpreussen.de/pages/forschungshilfen/standesamtsregister/quellen.php?ID=354)
 
@@ -2117,6 +2123,9 @@ Daty publikacji odróżniamy od dat opisanych wydarzeń. Przy jednostkach oznacz
 
 237. [Deutscher Reichsanzeiger, 18 IV 1931](https://www.deutsche-digitale-bibliothek.de/newspaper/item/3R5HSC57HSW5O23YR4AKYYLIH7IHME53?issuepage=19) · DE  
    S. 19: rejestr handlowy sądu w Czarnem, 2 IV 1931, firma „Max Gause, Loosen” wygasła. — Odczyt ze skanu · XII 2026
+
+238. [„Konitzer Tageblatt”, Poborca podatków w Łoży](https://bibliotekacyfrowa.eu/dlibra/publication/edition/84977) · DE  
+   2 IV 1889, nr 78, s. 2. Wiadomość z Człuchowa z 31 marca: naczelnik gminy Herzberg wybrany i zatwierdzony na poborcę. — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
