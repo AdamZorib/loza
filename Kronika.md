@@ -1127,7 +1127,7 @@ Wybierz datę, żeby przejść do odpowiedniego miejsca w kronice.
 | 1822 | 46 | Słownik Mützella i Kruga, liczba najpewniej niepełna. [101](https://archive.org/details/10000947bsb/page/n133/mode/1up) |
 | 1846 | 180 | Leksykon Huhna, rok wydania tomu. Wieś, 21 domów. [112](https://archive.org/details/11416182bsb/page/n181/mode/1up) |
 | 1858 | 316 | Wieś i dobra razem w podręczniku adresowym. [54](https://archive.org/details/WestPrussia-AddressBooks/Statistisch%20Topographisches%20Adress-Handbuch%20von%20Westpreussen%201858/page/n346/mode/1up) |
-| przed 1867 | 320 | Wieś i dobra. Druk z 1868 roku, liczby z nieco wcześniejszego spisu. [14](https://upload.wikimedia.org/wikipedia/commons/f/f8/Topographisch-statistisches_Handbuch_f%C3%BCr_den_Regierungsbezirk_Marienwerder._Nach_amtlichen_Quellen_im_Auftrage_der_K%C3%B6niglichen_Regierung_%28IA_bub_gb_cQMrAQAAMAAJ%29.pdf#page=222) |
+| 1864 | 320 | Wieś i dobra. Druk z 1868 roku, liczby ze spisu z 3 grudnia 1864 roku. [14](https://upload.wikimedia.org/wikipedia/commons/f/f8/Topographisch-statistisches_Handbuch_f%C3%BCr_den_Regierungsbezirk_Marienwerder._Nach_amtlichen_Quellen_im_Auftrage_der_K%C3%B6niglichen_Regierung_%28IA_bub_gb_cQMrAQAAMAAJ%29.pdf#page=222) |
 | 1867 | 342 | 220 we wsi i 122 w dobrach. [223](https://www.digitale-sammlungen.de/de/view/bsb11182547?page=498) |
 | 1871 | 318 | 31 domów. 215 we wsi i 103 w dobrach, w tym 6 w folwarku Grünhof. [223](https://www.digitale-sammlungen.de/de/view/bsb11182547?page=498) |
 | 1885 | 343 | 220 we wsi i 123 w dobrach. [19](https://pbc.gda.pl/dlibra/publication/11472/edition/7504) |
