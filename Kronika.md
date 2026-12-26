@@ -489,9 +489,9 @@ U góry powierzchnia, zwierzęta i krochmalnia. U dołu właściciel, poczta, pa
 
 Z dawnego zespołu dworskiego internetowa baza dworów i pałaców opisuje park krajobrazowy i oficynę z końca XIX wieku. Jej elewację wykonano z cegły licowej i ozdobiono ceramiką. Na liście członków niemieckiego towarzystwa dendrologicznego z 1908 roku pojawia się dr Gause z Loosen w Prusach Zachodnich. To ślad zainteresowania drzewami. Nie wystarcza do przypisania mu projektu parku. [11](https://dipp.info.pl/baza-dipp/pomorskie/powiat-czluchowski/gmina-czarne/palac-loza) [29](https://www.zobodat.at/pdf/Mitt-Deutschen-dendrol-Ges_17_0234-0279.pdf#page=20)
 
-Dr Gause prowadził też interesy. 27 listopada 1905 roku sąd w Czarnem wpisał do rejestru firmę „Max Gause, Loosen”. Czym się zajmowała, ogłoszenie nie mówi. Najpewniej chodziło o krochmalnię. [228](https://www.deutsche-digitale-bibliothek.de/newspaper/item/DAPAQ6RERTUAXLFGA3DKCZRWRVNBYN56?issuepage=19)
+Dr Gause prowadził też interesy. 27 listopada 1905 roku sąd w Czarnem wpisał do rejestru firmę „Max Gause, Loosen”. Czym się zajmowała, ogłoszenie nie mówi. Najpewniej chodziło o krochmalnię. Firmę wykreślono 2 kwietnia 1931 roku. [237](https://www.deutsche-digitale-bibliothek.de/newspaper/item/3R5HSC57HSW5O23YR4AKYYLIH7IHME53?issuepage=19) [228](https://www.deutsche-digitale-bibliothek.de/newspaper/item/DAPAQ6RERTUAXLFGA3DKCZRWRVNBYN56?issuepage=19)
 
-Wiejska kasa oszczędnościowo-pożyczkowa skończyła działalność dwa miesiące później. Członkowie rozwiązali ją uchwałą z 28 stycznia 1906 roku. Jej sprawy mieli zamknąć Spohn z Raciniewa i Mühlenbeck z Łoży. [229](https://www.deutsche-digitale-bibliothek.de/newspaper/item/5W3O3UIOFL5JTXU6XKX4UHGJKDGPV4IS?issuepage=37) Książka adresowa z tego roku jeszcze ją wymienia, najpewniej według starszych danych. [61](https://archive.org/details/Posen/1906%20Deutsches%20Reichs%20Adre%C3%9Fbuch%20Pommern%2C%20Posen%2C%20Ostpreu%C3%9Fen%2C%20Westpreu%C3%9Fen)
+Wiejska kasa oszczędnościowo-pożyczkowa miała statut z 27 listopada 1898 roku. Przewodniczył jej pastor Dieckmann z [Olszanowa](https://adamzorib.github.io/olszanowo/), a zastępował go gospodarz Gustav Mühlenbeck z Łoży. W zarządzie byli też stolarz Emil Knitsch i ogrodnik Carl Fielitz z Łoży oraz Albert Schewe, właściciel cegielni z [Raciniewa](https://adamzorib.github.io/raciniewo/). [235](https://www.deutsche-digitale-bibliothek.de/newspaper/item/3HQMQ4ZICUQKPMOJJ5VAIFTH3YLULPUR?issuepage=32) Kasa działała siedem lat. Członkowie rozwiązali ją uchwałą z 28 stycznia 1906 roku, dwa miesiące po wpisaniu firmy Gausego. Jej sprawy mieli zamknąć Spohn z Raciniewa i Mühlenbeck z Łoży. [229](https://www.deutsche-digitale-bibliothek.de/newspaper/item/5W3O3UIOFL5JTXU6XKX4UHGJKDGPV4IS?issuepage=37) Książka adresowa z tego roku jeszcze ją wymienia, najpewniej według starszych danych. [61](https://archive.org/details/Posen/1906%20Deutsches%20Reichs%20Adre%C3%9Fbuch%20Pommern%2C%20Posen%2C%20Ostpreu%C3%9Fen%2C%20Westpreu%C3%9Fen) W grudniu 1907 roku majątek kasy był już podzielony i sąd zamknął sprawę. [236](https://www.deutsche-digitale-bibliothek.de/newspaper/item/ZBSYUAML4JIJNWJ7WNLHVJOY2HJZ7ORY?issuepage=27)
 
 ### Transformator w Łoży i drugi w Grünhofie
 
@@ -984,6 +984,8 @@ Wybierz datę, żeby przejść do odpowiedniego miejsca w kronice.
 **19 VII 1897** — Zapowiedziane ostre strzelanie artylerii w pobliżu wsi. [102](https://archive.org/details/pbc.gda.pl.X_533_2_1897_nr161/page/n8/mode/1up)
 
 **X 1897** — Na drodze z Gockowa do Łoży ginie robotnik Friedrich Michalke. [123](https://archive.org/details/kpbc.umk.pl.KM_02475_1897_256_264783/page/n1/mode/1up)
+
+**27 XI 1898** — Statut kasy oszczędnościowo-pożyczkowej w Łoży. [235](https://www.deutsche-digitale-bibliothek.de/newspaper/item/3HQMQ4ZICUQKPMOJJ5VAIFTH3YLULPUR?issuepage=32)
 
 **10 VI 1899** — Telegraf i publiczny telefon przy agencji pocztowej. [59](https://archive.org/details/pbc.gda.pl.Nr_024_72988)
 
@@ -2106,6 +2108,15 @@ Daty publikacji odróżniamy od dat opisanych wydarzeń. Przy jednostkach oznacz
 
 234. [„Dziennik Człuchowski”, list burmistrza Czarnego do mieszkańców](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67440) · PL  
    6 XII 2002, s. 18. Plany gminy, wśród nich remonty dróg. — Tekst rozpoznany maszynowo · XII 2026
+
+235. [Deutscher Reichsanzeiger, 13 XII 1898](https://www.deutsche-digitale-bibliothek.de/newspaper/item/3HQMQ4ZICUQKPMOJJ5VAIFTH3YLULPUR?issuepage=32) · DE  
+   S. 32: rejestr spółdzielni sądu w Czarnem, 3 XII 1898, kasa w Loosen, statut z 27 XI 1898 i pierwszy zarząd. — Odczyt ze skanu · XII 2026
+
+236. [Deutscher Reichsanzeiger, 14 XII 1907](https://www.deutsche-digitale-bibliothek.de/newspaper/item/ZBSYUAML4JIJNWJ7WNLHVJOY2HJZ7ORY?issuepage=27) · DE  
+   S. 27: rejestr spółdzielni sądu w Czarnem, 5 XII 1907, majątek kasy z Loosen podzielony, koniec sprawy. — Odczyt ze skanu · XII 2026
+
+237. [Deutscher Reichsanzeiger, 18 IV 1931](https://www.deutsche-digitale-bibliothek.de/newspaper/item/3R5HSC57HSW5O23YR4AKYYLIH7IHME53?issuepage=19) · DE  
+   S. 19: rejestr handlowy sądu w Czarnem, 2 IV 1931, firma „Max Gause, Loosen” wygasła. — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
