@@ -172,7 +172,7 @@ W internetowej bazie dworów i pałaców podwójne nazwisko Manteuffel-Kiełpiń
 
 27 września 1772 roku w Malborku szlachta przejętych ziem składała hołd królowi pruskiemu. Na liście jest Franz von Manteuffel-Kiełpiński, asesor sądu ziemskiego w Człuchowie. To najpewniej starszy Franz, właściciel Łoży i Wyczech. Sam nie pojechał. Hołd złożył za niego Franz Ewald z Olszanowa, najpewniej jego syn. Przy obu wpisano herb Rogala. Lista potwierdza więc podwójne nazwisko także dla czasów pierwszego rozbioru. [183](https://www.digitale-sammlungen.de/de/view/bsb11825837?page=60)
 
-Według tej samej noty Kiełpińscy mieli sprzedać majątek w 1804 roku Pawłowi Przytarskiemu z Raciniewa. Wypisy Maxa Bära dla sąsiedniego Raciniewa przynoszą nazwisko Przywidzki, a przy innej posiadłości w powiecie także Przywicki. To wskazówka do poszukiwań. Brakuje aktu sprzedaży Łoży, który potwierdzałby imię, nazwisko kupującego oraz datę transakcji. [11](https://dipp.info.pl/baza-dipp/pomorskie/powiat-czluchowski/gmina-czarne/palac-loza) [93](https://digital.martin-opitz-bibliothek.de/detailseite/id/3321/page/139)
+Według noty o pałacu w Łoży Kiełpińscy mieli sprzedać majątek w 1804 roku Pawłowi Przytarskiemu z Raciniewa. Wypisy Maxa Bära dla sąsiedniego Raciniewa przynoszą nazwisko Przywidzki, a przy innej posiadłości w powiecie także Przywicki. To wskazówka do poszukiwań. Brakuje aktu sprzedaży Łoży, który potwierdzałby imię, nazwisko kupującego oraz datę transakcji. [11](https://dipp.info.pl/baza-dipp/pomorskie/powiat-czluchowski/gmina-czarne/palac-loza) [93](https://digital.martin-opitz-bibliothek.de/detailseite/id/3321/page/139)
 
 ### Wojsko w okolicy, 1807 i 1813
 
@@ -769,7 +769,7 @@ Pierwsze znane nam ogłoszenie, z 28 marca 2000 roku, zapowiadało na 14 kwietni
 
 Jesienią 2008 roku nad Łożą przeleciał balon. Przywiózł go do Czarnego Mariusz Mozol, który od dziecka chciał zobaczyć okolicę z góry. Lot prowadził też nad Raciniewem, Zalesiem i Rzeczenicą. Była mgła i załoga chwilami widziała wokół siebie tylko biel. [195](https://bibliotekacyfrowa.eu/Content/82586/89884.pdf#page=12)
 
-Na drogę z Wyczech do Łoży narzekano także osiem lat później. W grudniu 2010 roku jeden z radnych nazwał jej stan katastrofalnym. [196](https://bibliotekacyfrowa.eu/Content/82664/89827.pdf#page=7)
+Na drogę z Wyczech do Łoży narzekano także w grudniu 2010 roku. Jeden z radnych nazwał jej stan katastrofalnym. [196](https://bibliotekacyfrowa.eu/Content/82664/89827.pdf#page=7)
 
 W tej samej kadencji w radzie zasiadał mieszkaniec Łoży, Marek Kuśta. Zapowiadał, że zadba o wygląd wsi i warunki życia mieszkańców. Radny z Wyczech Krzysztof Kozioł chciał doprowadzić do remontu asfaltu na drodze do Łoży. [197](https://bibliotekacyfrowa.eu/Content/82666/89829.pdf#page=8)
 
