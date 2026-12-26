@@ -99,7 +99,7 @@ Pozycje 54 i 64 w druku z 1913 r. Łoża jako Lesen i Losen. [111](https://archi
 
 Dwa wpisy z końca XVI wieku w omówieniu słupskich ordynacji. Krzemieniewo występuje pod nazwą Krummensee. [4](https://dlibra.bibliotekaelblaska.pl/Content/49813/PDF/Heft48.pdf#page=78)
 
-Zaledwie pokolenie później ślad miejscowej świątyni prowadzi do źródeł katolickich. W 1617 roku arcybiskup Gembicki uwzględnił ją wśród dziewiętnastu kościołów nowego dekanatu w Czarnem. Nie zachowała się w tych wzmiankach odpowiedź na pytanie, czy obie wspólnoty korzystały kolejno z tego samego budynku. [6](https://poewangelicku.pl/przewodnik/dziedzictwo/de/loza-cmentarz.html)
+Zaledwie pokolenie później ślad miejscowej świątyni prowadzi do źródeł katolickich. W 1617 roku arcybiskup Gembicki uwzględnił ją wśród dziewiętnastu kościołów nowego dekanatu w Czarnem. Nie zachowała się w tych wzmiankach odpowiedź na pytanie, czy obie wspólnoty korzystały kolejno z tego samego budynku. [100](https://archive.org/details/dlibra.bibliotekaelblaska.pl.Heft74.25892327/page/n157/mode/1up)
 
 Historyk Lech Łbik uważa, że kościół w Łoży zbudowali luteranie. Zalicza go do osiemnastu nowych kościołów ewangelickich, które powstały w powiecie w drugiej połowie XVI wieku. Cztery z nich, w tym łoski, przejęli w XVII wieku katolicy. Tak samo sądził w 1925 roku ksiądz Paweł Panske, który badał reformację w okolicy. Dowodu dla samej Łoży Panske nie podał. [186](https://polona.pl/preview/1ea2c11f-f62a-484f-9037-7c07e0f70cb3) Pasuje do tego jednak milczenie przywileju z 1360 roku. Ksiądz Stanisław Kujot zauważył w 1903 roku, że nie ma w nim ani słowa o kościele. [187](https://polona.pl/preview/0a632ebf-f34e-430a-9ec3-66e1595dda70) [159](https://archive.org/details/kpbc.umk.pl.EOD_OPEN_010_13_242955/page/n68/mode/1up)
 
@@ -127,7 +127,7 @@ O tym, jak mieszkańcy kilku wsi utrzymywali miejscowy kościół, opowiada pó�
 
 ### Dwa zapisy Christiana Donnera
 
-Po pierwszym rozbiorze w 1772 roku Łoża znalazła się pod władzą pruską. Urzędnikom potrzebne były wiadomości o gruntach i ludziach, od których można było pobierać podatki. Dla dzisiejszego czytelnika jedną z najcenniejszych pozostałości tej pracy jest indeks katastru z lat 1772–1773. [6](https://poewangelicku.pl/przewodnik/dziedzictwo/de/loza-cmentarz.html) [8](https://www.odessa3.org/collections/land/wprussia/)
+Po pierwszym rozbiorze w 1772 roku Łoża znalazła się pod władzą pruską. Urzędnikom potrzebne były wiadomości o gruntach i ludziach, od których można było pobierać podatki. Dla dzisiejszego czytelnika jedną z najcenniejszych pozostałości tej pracy jest indeks katastru z lat 1772–1773. [6](https://poewangelicku.pl/przewodnik/dziedzictwo/de/loza-cmentarz.html) [8](https://www.odessa3.org/collections/land/wprussia/) Kilka zdań z samego katastru streszcza atlas. 17 marca 1773 roku właścicielem Łoży był starosta von Manteuffel. Przy pytaniu o wyznanie stoi jedno słowo: „Catholisch”. Urzędnik nie wyjaśnił, czy chodzi o właściciela, czy o mieszkańców. Ziemi kościelnej we wsi już nie było. [6](https://poewangelicku.pl/przewodnik/dziedzictwo/de/loza-cmentarz.html)
 
 W indeksie znaleźliśmy 42 wiersze, w których obok siebie występują *Loosen*, *Hammerstein* i *Schlochau*. W pierwszej serii, oznaczonej numerem filmu 6039, znajdujemy Christiana Donnera na stronie 120. W drugiej, na filmie 6041, wraca on na stronie 35. To samo dzieje się z Christianem Bleckiem oraz z dwoma mężczyznami o nazwisku Balso, Lohrentzem i Michelem. [8](https://www.odessa3.org/collections/land/wprussia/)
 
@@ -879,7 +879,7 @@ Wybierz datę, żeby przejść do odpowiedniego miejsca w kronice.
 
 **3 IV 1589** — Ordynacja Johanna Bornego dla tych samych kościołów. [111](https://archive.org/details/archiv-fur-reformationsgeschichte-10/page/n382/mode/1up)
 
-**1617** — Kościół w spisie nowego dekanatu w Czarnem. [6](https://poewangelicku.pl/przewodnik/dziedzictwo/de/loza-cmentarz.html)
+**1617** — Kościół w spisie nowego dekanatu w Czarnem. [100](https://archive.org/details/dlibra.bibliotekaelblaska.pl.Heft74.25892327/page/n157/mode/1up)
 
 **8 VI 1718** — Piotr Ewald Manteuffel-Kiełpiński zawiera ugodę z wdową po poprzednim właścicielu Łoży. [179](https://www.digitale-sammlungen.de/de/view/bsb11842295?page=460)
 
