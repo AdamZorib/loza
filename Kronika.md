@@ -559,6 +559,8 @@ Polegli i zmarli urodzeni w Łoży. W nawiasie data wydania listy: [107](http
 
 Rodziny czekały na druk nieraz latami. O śmierci Karla Gietza z grudnia 1914 roku lista doniosła dopiero w lipcu 1917. Przy Paulu Priedöhlu druki sobie przeczą. W marcu 1917 roku podano, że został ranny 24 lipca 1915 roku, a trzy tygodnie później, że poległ 29 sierpnia 1914 roku. Data urodzenia jest w obu miejscach ta sama. Która wiadomość jest prawdziwa, nie wiemy. [107](https://des.genealogy.net/eingabe-verlustlisten/search)
 
+W indeksie są jeszcze zabici, przy których stoi samo „Loosen”, bez powiatu. Dwaj z nich pochodzili najpewniej z Łoży, bo wcześniej byli na listach rannych z tą samą wsią, naszym powiatem i tym samym pułkiem. Theodor Kraatz z 9. pułku grenadierów jest wśród zabitych na liście z 14 października 1915 roku. Wilhelm Gietz z 93. rezerwowego pułku piechoty jest na liście z 20 listopada 1916 roku. Do naszych liczb ich nie wliczyliśmy. Te dwa wpisy znamy tylko z indeksu. [107](https://des.genealogy.net/eingabe-verlustlisten/search)
+
 #### Dwaj Paulowie i dwaj von Gause
 
 Paul Dennin był na listach dwa razy, ale to dwaj różni ludzie. Jeden urodził się 23 października, drugi 10 marca. Wilhelm Knop najpierw służył w 3. pułku gwardii i w kwietniu 1915 roku był na liście lekko rannych. Rok później zginął jako lotnik. Stopień wicefeldfebla jest w obu wpisach, więc to najpewniej ten sam człowiek. [107](https://des.genealogy.net/eingabe-verlustlisten/search)
