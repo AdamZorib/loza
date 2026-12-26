@@ -443,6 +443,8 @@ Gdańska gazeta wymienia miejscowości wokół zagrożonego terenu, wśród nich
 
 Rok później zapowiedź się powtórzyła. 15 sierpnia 1898 roku miał strzelać pułk nr 36, od piątej do jedenastej rano, a lista wsi była ta sama. O tym, jak mieszkańcy radzili sobie w takie dni i czy były szkody, gazeta nie pisze. [103](https://archive.org/details/pbc.gda.pl.X_533_2_1898_nr188/page/n9/mode/1up)
 
+W 1900 roku zapowiedziano strzelanie na dwa dni, 3 i 5 lipca, od siódmej do dziesiątej rano. Miały strzelać dwa pułki, siedemnasty i pięćdziesiąty trzeci. Łoża znowu była wśród wsi na skraju terenu. Tym razem gazeta podała też zasady. Teren miały zamykać warty. Pocisków, które nie wybuchły, nie wolno było dotykać. Trzeba było je zgłaszać. [224](https://archive.org/details/kpbc.umk.pl.KM_02475_1900_151_260825/page/n3)
+
 ## 1900–1944 · Krochmalnia, młyn i telefon 134
 
 Jak dotrzeć do człowieka, który na początku XX wieku prowadził majątek w Łoży? W styczniu 1900 roku można było przeczytać o nim w gazecie z Torunia. W 1942 roku książka telefoniczna podawała przy tym samym nazwisku numer 134. [25](https://kpbc.umk.pl/Content/163280/PDF/KM_01427_1900_015.pdf#page=2) [41](https://archive.org/details/rtb-1-aach-berlichingen/RTB_4_Karbow-Quittainen/page/n585/mode/1up)
@@ -964,6 +966,8 @@ Wybierz datę, żeby przejść do odpowiedniego miejsca w kronice.
 **12 VII 1899** — Asesor dr Gause przeniesiony z Berlina do sądu w Czarnem. [99](https://archive.org/details/kpbc.umk.pl.KM_02475_1899_161_259406/page/n4/mode/1up)
 
 **1899–1900** — Wybór dr. Gausego do sejmiku powiatowego. [25](https://kpbc.umk.pl/Content/163280/PDF/KM_01427_1900_015.pdf#page=2)
+
+**3 i 5 VII 1900** — Zapowiedziane ostre strzelanie dwóch pułków artylerii. [224](https://archive.org/details/kpbc.umk.pl.KM_02475_1900_151_260825/page/n3)
 
 **1901–1903** — Dr Gause w Związku Floty i jako kandydat konserwatystów do sejmu. [154](https://www.digitale-sammlungen.de/de/view/bsb12041646?page=116) [155](https://www.digitale-sammlungen.de/de/view/bsb00000907?page=283)
 
@@ -2035,6 +2039,9 @@ Daty publikacji odróżniamy od dat opisanych wydarzeń. Przy jednostkach oznacz
 
 223. [Die Gemeinden und Gutsbezirke der Provinz Preussen, spis z 1 grudnia 1871 roku](https://www.digitale-sammlungen.de/de/view/bsb11182547?page=498) · DE  
    Königliches Statistisches Bureau, Berlin 1874. S. 484–485, nr 55, i s. 488–489, nr 143 „Loosen”: wieś 215 osób, dobra 103, razem 31 domów; w 1867 roku 220 i 122 osoby. Dobra stoją na obrazie 502. — Odczyt ze skanu · XII 2026
+
+224. [„Der Gesellige”, Grudziądz, nr 151, 1 VII 1900](https://archive.org/details/kpbc.umk.pl.KM_02475_1900_151_260825/page/n3) · DE  
+   Ogłoszenie z Czarnego z 29 czerwca 1900 roku: ostre strzelanie 3 i 5 lipca. W wykazie miejscowości jest Loosen. — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
