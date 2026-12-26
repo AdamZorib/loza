@@ -531,6 +531,10 @@ W 1907 roku dr Max Gause był na liście ziemian, którzy wybierali z okręgu po
 
 20 sierpnia 1908 roku pruski dziennik urzędowy ogłosił nadanie szlachectwa. Wykaz podaje pełne imiona: **Gustav Philipp Max Gause**. Był doktorem prawa, dawnym asesorem sądowym i rotmistrzem rezerwy pułku dragonów. Zapisano go już jako pana fideikomisu Loosen, czyli majątku niepodzielnego i dziedziczonego w jednej linii. Fideikomis istniał więc już w sierpniu 1908 roku. W lutym 1909 roku katolicka gazeta z Arnsbergu napisała, że Gause postawił w nim warunek. Gdyby któryś spadkobierca był katolikiem, majątek miał przejść na najbliższego protestanta. [230](https://www.deutsche-digitale-bibliothek.de/newspaper/item/QTI2WZ6IOO2K266DYBJBUINU7G6BSHM6?issuepage=2) Samego aktu nie widzieliśmy. Imię Gustav łączy go z berlińskim mistrzem murarskim i z architektem Carlem, który w całości nazywał się Gustav Georg Carl. To poszlaka, nie dowód pokrewieństwa. [95](https://de.wikipedia.org/wiki/Carl_Gause) [94](https://archive.org/details/archiv-fur-stamm-und-wappenkunde-10-r-11-r/page/n31/mode/1up)
 
+![Warunek w Łoży](assets/warunek1909r.webp)
+
+Cała wiadomość z Prus Zachodnich z 8 lutego 1909 roku. „Loosen” to Łoża. [230](https://www.deutsche-digitale-bibliothek.de/newspaper/item/QTI2WZ6IOO2K266DYBJBUINU7G6BSHM6?issuepage=2)
+
 W wykazie towarzystwa dendrologicznego z 1908 roku stoi jeszcze samo „Gause, Dr.”. W grudniu 1911 roku gazeta pisze już „Dr. von Gause”. W 1916 roku wybrano go zastępcą członka komisji odwoławczej podatku dochodowego w rejencji kwidzyńskiej. Toruńska gazeta także nazwała go wtedy właścicielem fideikomisu. [29](https://www.zobodat.at/pdf/Mitt-Deutschen-dendrol-Ges_17_0234-0279.pdf#page=20) [31](https://kpbc.umk.pl/Content/166460/PDF/KM_01427_1911_II_298.pdf#page=6) [63](https://archive.org/details/kpbc.umk.pl.KM_01427_1916_I_054_169620)
 
 Przyrodą interesował się dłużej. W maju 1914 roku „von Gause, Loosen Wpr.” był członkiem Zachodniopruskiego Towarzystwa Botaniczno-Zoologicznego w Gdańsku. W 1922 roku do towarzystwa dendrologicznego wstąpił z kolei Tassilo von Gause, właściciel dóbr Zawadda koło [Przechlewa](https://adamzorib.github.io/przechlewo/) w tym samym powiecie. To samo nazwisko i ten sam powiat czynią pokrewieństwo prawdopodobnym, a wzmacnia je lista strat z 1914 roku. Potwierdza je gazeta z Halle z listopada 1929 roku. Napisała, że ojciec Thassila von Gausego ma fideikomis Loosen, 4000 mórg. O Zawaddzie nie wspomniała, ale najpewniej chodzi o tego samego człowieka. Od 1926 roku był on mężem Edith Müller, pasierbicy ziemianina von Wollanka. [231](https://www.deutsche-digitale-bibliothek.de/newspaper/item/6JLRKGHV7RFF2UF4AY3HNTHGABIQXKID?issuepage=5) [105](https://archive.org/details/berichtdeswestpr3619west/page/n48/mode/1up) [106](https://archive.org/details/mitteilungenderd3133deut/page/n839/mode/1up)
@@ -2089,7 +2093,7 @@ Daty publikacji odróżniamy od dat opisanych wydarzeń. Przy jednostkach oznacz
    S. 37, rejestr spółdzielni w Hammerstein: kasa z Loosen rozwiązana uchwałą z 28 I 1906. — Odczyt ze skanu · XII 2026
 
 230. [Central-Volksblatt, Arnsberg, 11 II 1909](https://www.deutsche-digitale-bibliothek.de/newspaper/item/QTI2WZ6IOO2K266DYBJBUINU7G6BSHM6?issuepage=2) · DE  
-   S. 2, wiadomość z Prus Zachodnich z 8 lutego o fideikomisie Loosen. Gazeta katolicka. — Tekst rozpoznany maszynowo · XII 2026
+   S. 2, wiadomość z Prus Zachodnich z 8 lutego o fideikomisie Loosen. Gazeta katolicka. — Odczyt ze skanu · XII 2026
 
 231. [Hallesche Zeitung, 3 XI 1929](https://www.deutsche-digitale-bibliothek.de/newspaper/item/6JLRKGHV7RFF2UF4AY3HNTHGABIQXKID?issuepage=5) · DE  
    S. 5, o rodzinie Wollanków: Edith Müller od 1926 roku jest żoną Thassila von Gausego, syna właściciela Loosen. — Tekst rozpoznany maszynowo · XII 2026
