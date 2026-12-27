@@ -6,6 +6,8 @@ Kronika lokalna wsi w gminie Czarne. Kopia tekstu strony, utworzona skryptem `na
 
 Pierwszy kłopot z odnalezieniem Łoży pojawia się już w pierwszym dokumencie. Nad tekstem przywileju wydawca umieścił słowo *Loosen*. Kilka wierszy niżej, tam gdzie mowa o nadawanej ziemi, czytamy *Bircholcze*. [1](https://kpbc.umk.pl/dlibra/publication/4307/edition/10318) [2](https://rcin.org.pl/ijp/dlibra/publication/15432/edition/2844)
 
+[Cały dokument po polsku i w oryginale](https://adamzorib.github.io/czarne/przywileje-w-calosci.html#nr-73)
+
 ### Kurhany na wschód od Czarnego
 
 Ludzie bywali tu na długo przed przywilejem. Major Kasiski badał w XIX wieku stare groby wokół Szczecinka i w powiecie człuchowskim. Napisał, że w tym powiecie kurhany pojawiają się pasami. Zaczynają się milę na wschód od Hammersteinu, dzisiejszego Czarnego, „bei Losen und bei Gotzkau”. Losen to najpewniej Łoża, a Gotzkau to [Gockowo](https://adamzorib.github.io/gockowo/). Liczby grobów pod Łożą jednak nie podał. W jego spisie z powiatu człuchowskiego jest jedenaście grup, a żadnej nie opisano przy Łoży. [108](https://archive.org/details/schriftendernatu312natu/page/n385/mode/1up)
@@ -18,7 +20,7 @@ W XIII wieku ta ziemia należała najpewniej do okręgu kasztelana ze [Szczytna]
 
 ### Nagłówek w księdze przywilejów
 
-Że Loosen i Bircholcze to ta sama wieś, wiadomo z nagłówka odpisu. Przywilej znamy z księgi przywilejów komturii człuchowskiej. Według wstępu wydawcy spisano ją nie wcześniej niż 25 lipca 1397 roku. Nad odpisem zestawiono obie nazwy, a między nimi stoi krótkie *adir*, czyli „albo”. Tak czyta ten nagłówek hasło o Łoży w opracowaniu Instytutu Języka Polskiego PAN. Powołuje się przy tym na drugie wydanie dokumentu, w piątym tomie Preußisches Urkundenbuch. Tego tomu nie oglądaliśmy. Z Loosen łączył też nadanie historyk języka Friedrich Lorentz. Według niego odbiorcą był Tylike von Anclam. [2](https://rcin.org.pl/ijp/dlibra/publication/15432/edition/2844) [1](https://kpbc.umk.pl/dlibra/publication/4307/edition/10318) [3](https://dlibra.bibliotekaelblaska.pl/Content/49831/PDF/Heft66.pdf#page=56)
+Że Loosen i Bircholcze to ta sama wieś, wiadomo z nagłówka odpisu. Przywilej znamy z księgi przywilejów komturii człuchowskiej. Według wstępu wydawcy spisano ją nie wcześniej niż 25 lipca 1397 roku. Nad odpisem zestawiono obie nazwy, a między nimi stoi krótkie *adir*, czyli „albo”. Panske przytoczył ten nagłówek we wstępie, na stronie X: „Bircholcz adir lozen”. Tak samo czyta go hasło o Łoży w opracowaniu Instytutu Języka Polskiego PAN. Powołuje się przy tym na drugie wydanie dokumentu, w piątym tomie Preußisches Urkundenbuch. Tego tomu nie oglądaliśmy. Z Loosen łączył też nadanie historyk języka Friedrich Lorentz. Według niego odbiorcą był Tylike von Anclam. [2](https://rcin.org.pl/ijp/dlibra/publication/15432/edition/2844) [1](https://kpbc.umk.pl/dlibra/publication/4307/edition/10318) [3](https://dlibra.bibliotekaelblaska.pl/Content/49831/PDF/Heft66.pdf#page=56)
 
 Sam przywilej wystawiono w [Człuchowie](https://adamzorib.github.io/czluchow/) **22 kwietnia 1360 roku**. Wielki mistrz krzyżacki Winrich von Kniprode przekazał Tylikemu i jego prawowitym spadkobiercom 44 włóki na prawie chełmińskim. Granice gruntów pokazali wcześniej bracia zakonni. Dokument nie mówi, kiedy przybyli tu pierwsi mieszkańcy. [1](https://kpbc.umk.pl/dlibra/publication/4307/edition/10318)
 
@@ -33,7 +35,7 @@ Początek dokumentu nr 73 w wydaniu Paula Panskego. Nad tekstem Loosen, w treśc
 
 Wystawca przywileju wprost przyznał, że rola jest słaba. Tym uzasadnił ulgę. Każdego roku w dzień św. Marcina należało oddać jako płużne, czyli daninę od uprawianej ziemi, po jednym szeflu owsa z każdej **zasiedlonej** włóki. Bez wiadomości o tym, ile włók już obsadzono, nie da się ustalić, ile ziarna trafiało do zakonu. [1](https://kpbc.umk.pl/dlibra/publication/4307/edition/10318) Szefel to dawna miara objętości zboża, a włóka to około 17 hektarów.
 
-Do tego dochodziły funt wosku i denar koloński na znak uznania zwierzchności. Zamiast denara kolońskiego można było dać pięć pruskich. Odbiorcy nadania mieli też stawiać się na wezwanie do służby i do pracy przy wznoszeniu, naprawie lub rozbiórce zamków. W gronie świadków znalazł się człuchowski komtur Heynrich von Tabach. [1](https://kpbc.umk.pl/dlibra/publication/4307/edition/10318)
+Do tego dochodziły funt wosku i denar koloński na znak uznania zwierzchności. Zamiast denara kolońskiego można było dać pięć pruskich. Odbiorcy nadania byli też winni zakonowi jedną służbę w zbroi. Na wezwanie mieli stawać na wyprawy wojenne i do obrony kraju, a także do pracy przy wznoszeniu, naprawie lub rozbiórce zamków. W gronie świadków znalazł się człuchowski komtur Heynrich von Tabach. [1](https://kpbc.umk.pl/dlibra/publication/4307/edition/10318)
 
 ![Co należało oddać zakonowi](assets/akt87.webp)
 
@@ -42,6 +44,8 @@ Dalszy ciąg przywileju na s. 87. Uzasadnienie ulgi, termin płatności, wosk i 
 W pierwszej połowie XV wieku zakon spisywał swoje dochody i ludzi winnych mu służbę. Lotar Weber zestawił z takich ksiąg majątki komturii człuchowskiej. Łoża stoi wśród dóbr lennych, czyli takich, których posiadacze służyli zakonowi. Wsie płacące czynsz mają osobną listę. Ważnym źródłem był spis z lat 1437–1438, lecz przy samych nazwach Weber nie podaje daty. [124](https://archive.org/details/kpbc.umk.pl.EOD_OPEN_021_06_255251/page/n380/mode/1up)
 
 Pierwsza połowa XV wieku była złym czasem. W 1433 roku kraj niszczyli husyci, a po nich wpadali Pomorzanie. Cztery lata później we wsiach należących do samego zakonu zajęta była niewiele ponad jedna czwarta gospodarstw. Historyk Karl Kasiske przypuszcza, że dobra rycerskie ucierpiały podobnie. Liczb dla Łoży nie podaje i my ich nie znamy. [125](https://archive.org/details/dlibra.bibliotekaelblaska.pl.35313.24054815/page/n51/mode/1up)
+
+Z 1453 roku znamy za to dwóch ludzi, najpewniej stąd. Jesienią sąd ziemski z okręgu człuchowskiego pisał, że Pauel von Losen, czyli z Łoży, kupił dobra w [Raciniewie](https://adamzorib.github.io/raciniewo/#losen1453) od Nickela Horna. [241](https://www.deutsche-digitale-bibliothek.de/item/NJGTTMHZFXVE47HZJMKEHHCQI46C5RFN) W grudniu spierał się z sędzią ziemskim z okręgu tczewskiego o służbę z czterech łanów w tej wsi. W liście o sporze wymieniono też Grunawa von Losen. [242](https://www.deutsche-digitale-bibliothek.de/item/GDJBUMBY24UQ2MULTCRSS47ZWMEAFUJ6) Znamy te pisma tylko [z opisów w katalogu archiwum w Berlinie](https://adamzorib.github.io/czarne/listy-z-zamku.html#oba-12592). Czy Pauel miał całą Łożę, nie mówią. Ale siedemdziesiąt trzy lata później pan Łoży miał w Raciniewie właśnie cztery łany.
 
 ### Henning i jego czterej bracia
 
@@ -523,6 +527,8 @@ D. oznacza Dorf, wieś, a Rg. to Rittergut, dobra rycerskie. Dalej wymieniono Do
 
 W 1907 roku dr Max Gause był na liście ziemian, którzy wybierali z okręgu posła do Izby Panów, wyższej izby pruskiego parlamentu. Zapisano przy nim Łożę, 906 hektarów i 7500 marek dochodu. Przy większości nazwisk podano, od kiedy majątek należy do rodziny. Przy Łoży to miejsce zostało puste. [176](https://miastochojnice.pl/zeszyty-chojnickie/pdfs/zeszyty-chojnickie-41.pdf#page=45)
 
+W marcu tego samego roku Gause założył z dziesięcioma wspólnikami spółkę. Kierował nią razem z Adalbertem von Münchowem z Gockowa. [239](https://www.deutsche-digitale-bibliothek.de/newspaper/item/7JV2UB27O5OXYINVAPNBTEMPKEN5D2KN?issuepage=38) Należała do niej potem wielka rzeźnia w [Ględowie](https://adamzorib.github.io/gledowo/#rzeznia1910). Interes się nie udał i Gause stracił na nim 120 tysięcy marek. [240](https://www.deutsche-digitale-bibliothek.de/newspaper/item/FBNAEWT7PPSMQNUI6NXOO47ZZZBZZTBO?issuepage=7)
+
 20 sierpnia 1908 roku pruski dziennik urzędowy ogłosił nadanie szlachectwa. Wykaz podaje pełne imiona: **Gustav Philipp Max Gause**. Był doktorem prawa, dawnym asesorem sądowym i rotmistrzem rezerwy pułku dragonów. Zapisano go już jako pana fideikomisu Loosen, czyli majątku niepodzielnego i dziedziczonego w jednej linii. Fideikomis istniał więc już w sierpniu 1908 roku. W lutym 1909 roku katolicka gazeta z Arnsbergu napisała, że Gause postawił w nim warunek. Gdyby któryś spadkobierca był katolikiem, majątek miał przejść na najbliższego protestanta. [230](https://www.deutsche-digitale-bibliothek.de/newspaper/item/QTI2WZ6IOO2K266DYBJBUINU7G6BSHM6?issuepage=2) Samego aktu nie widzieliśmy. Imię Gustav łączy go z berlińskim mistrzem murarskim i z architektem Carlem, który w całości nazywał się Gustav Georg Carl. To poszlaka, nie dowód pokrewieństwa. [95](https://de.wikipedia.org/wiki/Carl_Gause) [94](https://archive.org/details/archiv-fur-stamm-und-wappenkunde-10-r-11-r/page/n31/mode/1up)
 
 ![Szlachectwo dla właściciela Łoży, 1908](assets/szlachectwo08.webp)
@@ -865,6 +871,10 @@ Wybierz datę, żeby przejść do odpowiedniego miejsca w kronice.
 
 **XV wiek** — Loosen wśród dóbr lennych komturii człuchowskiej. [124](https://archive.org/details/kpbc.umk.pl.EOD_OPEN_021_06_255251/page/n380/mode/1up)
 
+**po 11 XI 1453** — Sąd ziemski pisze, że Pauel von Losen kupił dobra w Raciniewie. [241](https://www.deutsche-digitale-bibliothek.de/item/NJGTTMHZFXVE47HZJMKEHHCQI46C5RFN)
+
+**10 XII 1453** — Pauel i Grunaw von Losen w liście o sporze o cztery łany. [242](https://www.deutsche-digitale-bibliothek.de/item/GDJBUMBY24UQ2MULTCRSS47ZWMEAFUJ6)
+
 **1510–1511** — Łoża płaci arcybiskupowi dziesięcinę od siedmiu łanów. [209](https://www.digitale-sammlungen.de/de/view/bsb11486970?page=109)
 
 **21 VI 1526** — Zygmunt Stary daje Henningowi de Wolde nowy przywilej na całą Łożę. [129](http://agadd2.home.net.pl/metrykalia/MK/0040/PL_1_4_1-040_0104.html)
@@ -879,7 +889,7 @@ Wybierz datę, żeby przejść do odpowiedniego miejsca w kronice.
 
 **13 II 1586** — Ordynacja Jakoba Tulichiusa dla Krzemieniewa i Łoży. [111](https://archive.org/details/archiv-fur-reformationsgeschichte-10/page/n382/mode/1up)
 
-**3 IV 1589** — Ordynacja Johanna Bornego dla tych samych kościołów. [111](https://archive.org/details/archiv-fur-reformationsgeschichte-10/page/n382/mode/1up)
+**3 IV 1589** — Ordynacja Johanna Bornego dla Krzemieniewa i Łoży. [111](https://archive.org/details/archiv-fur-reformationsgeschichte-10/page/n382/mode/1up)
 
 **1617** — Kościół w spisie nowego dekanatu w Czarnem. [100](https://archive.org/details/dlibra.bibliotekaelblaska.pl.Heft74.25892327/page/n157/mode/1up)
 
@@ -1281,9 +1291,9 @@ W Archiwum Federalnym w Niemczech (Bundesarchiv), w zespole Ost-Dok 3, są te
 
 Tych rzeczy nie udało się ustalić albo znamy je tylko z drugiej ręki. Każda wymaga wizyty w archiwum lub bibliotece.
 
-1. Preußisches Urkundenbuch, t. V, s. 493–494: drugie wydanie przywileju z 1360 roku z odczytem nagłówka. Tu rozstrzygnie się brzmienie *adir Lozen* i imię odbiorcy. [2](https://rcin.org.pl/ijp/dlibra/publication/15432/edition/2844)
+1. Preußisches Urkundenbuch, t. V, s. 493–494: drugie wydanie przywileju z 1360 roku z odczytem nagłówka. Panske na stronie X czyta nagłówek „Bircholcz adir lozen”, a w tekście imię „Tyliken von Anclem”. Warto porównać z tym drugie wydanie. [2](https://rcin.org.pl/ijp/dlibra/publication/15432/edition/2844)
 
-2. Źródła, z których „Nazwy miejscowe Polski” biorą formy Losin (1437), von Losen (1453) i Loszan (1511–1512). Ostatnia może pochodzić ze spisu dziesięcin arcybiskupa z lat 1510–1511, który już znamy. Jest w nim liczba łanów, a kościoła nie opisano. Trzeba sprawdzić, czy to ten sam rękopis. [2](https://rcin.org.pl/ijp/dlibra/publication/15432/edition/2844) [209](https://www.digitale-sammlungen.de/de/view/bsb11486970?page=109)
+2. Źródła, z których „Nazwy miejscowe Polski” biorą formy Losin (1437) i Loszan (1511–1512). Forma „von Losen” z 1453 roku jest w dwóch listach krzyżackich. Ostatnia może pochodzić ze spisu dziesięcin arcybiskupa z lat 1510–1511, który już znamy. Jest w nim liczba łanów, a kościoła nie opisano. Trzeba sprawdzić, czy to ten sam rękopis. [2](https://rcin.org.pl/ijp/dlibra/publication/15432/edition/2844) [209](https://www.digitale-sammlungen.de/de/view/bsb11486970?page=109)
 
 3. Ks. Jakub Fankidejski, „Utracone kościoły i kaplice w dzisiejszej dyecezyi chełmińskiej”, Pelplin 1880, s. 334–336. Tę książkę już przeczytaliśmy. Zostają akta, z których korzystał autor: wizytacja z 1653 roku i papiery parafii w Czarnem. [184](https://polona.pl/preview/9d91be6d-bc8e-441a-a428-af594d191155) [7](https://dir.icm.edu.pl/pl/Slownik_geograficzny/Tom_V/762) [6](https://poewangelicku.pl/przewodnik/dziedzictwo/de/loza-cmentarz.html)
 
@@ -1388,7 +1398,7 @@ Am 1. Mai 1927 besuchten 18 Jungen und 39 Mädchen die Schule in Loosen. Wer die
 Daty publikacji odróżniamy od dat opisanych wydarzeń. Przy jednostkach oznaczonych „Akta” znamy ich opisy katalogowe. Treści teczek wymagają jeszcze sprawdzenia w archiwach. Przy każdym źródle podajemy, co udało się odczytać. Zielony znacznik może oznaczać także odczyt samego inwentarza. Pomarańczowym wyróżniono odsyłacz do katalogu map, który wymaga ponownego sprawdzenia.
 
 1. [Paul Panske, Handfesten der Komturei Schlochau](https://kpbc.umk.pl/dlibra/publication/4307/edition/10318) · DE  
-   Gdańsk 1921, nr 73, s. 86–87 (obrazy 104–105). Dokument datowany w Człuchowie na 22 IV 1360. Kujawsko-Pomorska Biblioteka Cyfrowa. Wstęp wydawcy, s. IX–X, o księdze przywilejów komturii znamy tylko z tekstu rozpoznanego maszynowo. — Tekst rozpoznany maszynowo porównano z wycinkami w czytelni · XII 2026
+   Gdańsk 1921, nr 73, s. 86–87 (obrazy 104–105). Dokument datowany w Człuchowie na 22 IV 1360. Kujawsko-Pomorska Biblioteka Cyfrowa. Datę księgi przywilejów (wstęp wydawcy, s. IX) i nagłówek „Bircholcz adir lozen” (s. X) sprawdzono na obrazie strony. — Tekst rozpoznany maszynowo porównano z wycinkami w czytelni · XII 2026
 
 2. [Nazwy miejscowe Polski. Historia, pochodzenie, zmiany](https://rcin.org.pl/ijp/dlibra/publication/15432/edition/2844) · PL  
    Instytut Języka Polskiego PAN, t. VI, L–Ma, s. 379–380, hasło Łoża, gm. Czarne. Formy od XIV w. i hipotezy o pochodzeniu nazwy. Tom pod red. Kazimierza Rymuta, Kraków 2005. Hasło podpisane „WK”. Nagłówek odpisu cytuje za Preußisches Urkundenbuch V, s. 493–494. — Odczytano XII 2026 · tekst rozpoznany maszynowo, bez porównania z obrazem strony
@@ -2101,6 +2111,18 @@ Daty publikacji odróżniamy od dat opisanych wydarzeń. Przy jednostkach oznacz
 238. [„Konitzer Tageblatt”, Poborca podatków w Łoży](https://bibliotekacyfrowa.eu/dlibra/publication/edition/84977) · DE  
    2 IV 1889, nr 78, s. 2. Wiadomość z Człuchowa z 31 marca: naczelnik gminy Herzberg wybrany i zatwierdzony na poborcę. — Odczyt ze skanu · XII 2026
 
+239. [Deutscher Reichsanzeiger, 30 IV 1907](https://www.deutsche-digitale-bibliothek.de/newspaper/item/7JV2UB27O5OXYINVAPNBTEMPKEN5D2KN?issuepage=38) · DE  
+   S. 38: spółka rzeźni pod Człuchowem, jedenastu wspólników. Kierują nią Adalbert von Münchow i Max Gause z Łoży. — Odczyt ze skanu · XII 2026
+
+240. [„Deutsche Tageszeitung”, Berlin, 8 V 1911](https://www.deutsche-digitale-bibliothek.de/newspaper/item/FBNAEWT7PPSMQNUI6NXOO47ZZZBZZTBO?issuepage=7) · DE  
+   S. 7: proces w Chojnicach i dzieje rzeźni w Ględowie. Gause, w druku „von Ganse”, stracił 120 000 marek. — Odczyt ze skanu · XII 2026
+
+241. [Geheimes Staatsarchiv PK, XX. HA, OBA, Nr. 12514](https://www.deutsche-digitale-bibliothek.de/item/NJGTTMHZFXVE47HZJMKEHHCQI46C5RFN) · DE  
+   Pismo sądu ziemskiego okręgu człuchowskiego do wielkiego mistrza, po 11 XI 1453: Pauel von Losen kupił dobra „Rautenberg” od Nickela Horna. — Opis w katalogu archiwum · XII 2026
+
+242. [Geheimes Staatsarchiv PK, XX. HA, OBA, Nr. 12592](https://www.deutsche-digitale-bibliothek.de/item/GDJBUMBY24UQ2MULTCRSS47ZWMEAFUJ6) · DE  
+   List komtura z Człuchowa do wielkiego mistrza, 10 XII 1453: spór Pawla von Losen z sędzią ziemskim okręgu tczewskiego o służbę z czterech łanów w „Rautenbergu”. Wśród nazwisk Grunaw von Losen. — Opis w katalogu archiwum · XII 2026
+
 ## O opracowaniu
 
-**O opracowaniu** · Wydanie trzecie, 20 grudnia 2026 To niezależna kronika lokalna. Tekst opracowano z pomocą sztucznej inteligencji na podstawie wymienionych materiałów. W trzecim wydaniu dodaliśmy pełne strony spisów, wpis o szkole z 1927 roku, sygnatury powojennych akt oraz wiadomości z prasy o gospodarstwie, poczcie i dojazdach do szkoły. W opisach zaznaczamy, czy podstawą był skan, odczyt maszynowy, opracowanie czy inwentarz archiwalny. Obraz otwierający stronę powstał z pomocą AI. To wyobrażenie okolicy inspirowane opisami alei klonowej i ceglanej oficyny. Układ budynków i dróg jest fikcyjny. Schemat okolicy opracowano na podstawie dawnej mapy. W czytelni zamieszczono fragmenty druków, rękopisu, mapy i dokumentów urzędowych. Szczegóły pochodzenia podano w bibliografii. Pisownię objaśniono w tekście. Strona zlicza odwiedziny anonimowo, bez ciasteczek (GoatCounter).
+**O opracowaniu** · Wydanie trzecie, 20 grudnia 2026 To niezależna kronika lokalna. Tekst opracowano z pomocą sztucznej inteligencji na podstawie wymienionych materiałów. W trzecim wydaniu dodaliśmy pełne strony spisów, wpis o szkole z 1927 roku, sygnatury powojennych akt oraz wiadomości z prasy o gospodarstwie, poczcie i dojazdach do szkoły. W opisach zaznaczamy, czy podstawą był skan, odczyt maszynowy, opracowanie czy inwentarz archiwalny. Obraz otwierający stronę powstał z pomocą AI. To wyobrażenie okolicy inspirowane opisami alei klonowej i ceglanej oficyny. Układ budynków i dróg jest fikcyjny. Schemat okolicy opracowano na podstawie dawnej mapy. W czytelni zamieszczono fragmenty druków, rękopisu, mapy i dokumentów urzędowych. Szczegóły pochodzenia podano w bibliografii. Pisownię objaśniono w tekście. Strona zlicza odwiedziny anonimowo, bez ciasteczek (GoatCounter).**Jak zacytować** · A. Birosz, Kronika Łoży, w: Ziemia Czarne, https://adamzorib.github.io/loza/ (dostęp: data). Każdy rozdział ma własny adres. Otwórz rozdział ze spisu treści i skopiuj adres z paska przeglądarki. Jeśli cytujesz fakt, sprawdź go najpierw w źródle, do którego prowadzi numer.
